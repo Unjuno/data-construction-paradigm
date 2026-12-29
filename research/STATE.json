@@ -1,14 +1,35 @@
 {
- "research_goal":"Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
- "current_phase":"A-C",
- "last_completed_experiment":"R05",
- "current_hypotheses":["Future sensor supervision changes frozen transfer"],
- "supported_findings":["Encoding affects fixed-update error in R01"],
- "failed_hypotheses":["R05 greedy switching beats full fixed search"],
- "unresolved_questions":["Does sensor supervision transfer across families?"],
- "known_limitations":["R05 uses one scene split"],
- "next_experiments":["R06"],
- "artifacts":["docs/RESULTS.md"],
- "reproduction_commands":["See individual archived READMEs, use scratch copies"],
- "remaining_work":["Unseen mechanisms, autonomous construction, temporal and computational extrapolation"]
+  "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
+  "current_phase": "A-C",
+  "last_completed_experiment": "R06",
+  "current_hypotheses": [
+    "Does kinetic supervision beat random and shuffled on velocity?"
+  ],
+  "supported_findings": [
+    "Encoding affects fixed-update error in R01",
+    "Velocity to strain uncertain at 64 shots"
+  ],
+  "failed_hypotheses": [
+    "R05 greedy switching beats full fixed search"
+  ],
+  "unresolved_questions": [
+    "Does sensor supervision transfer across families?"
+  ],
+  "known_limitations": [
+    "R05 uses one scene split"
+  ],
+  "next_experiments": [
+    "Does kinetic supervision beat random and shuffled on velocity?"
+  ],
+  "artifacts": [
+    "docs/RESULTS.md",
+    "experiments/R06/report.md"
+  ],
+  "reproduction_commands": [
+    "See individual archived READMEs, use scratch copies",
+    "cd experiments/R06 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+  ],
+  "remaining_work": [
+    "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
+  ]
 }
