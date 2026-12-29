@@ -96,3 +96,5 @@ R77 motivates using the observations within the label-generation process while m
 [R81](../experiments/R81/report.md) Confirmed opposite label and transfer rankings on average. Lowest budget reverses target effect.
 
 [R82](../experiments/R82/report.md) Matched occupancy preserved the reversal between minimum and higher read budgets.
+
+[R83](../experiments/R83/report.md) Forced zero probes improved risk by 12.044e−6 at L=22 and matched the source population choice.

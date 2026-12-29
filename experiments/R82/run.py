@@ -18,13 +18,13 @@ def permute(ids,rng):
     return shuffled
 
 
-def select(first):
+def select(first,ratios=RATIOS):
     rows = []
     keys = np.arange(195).reshape(65,3)
     for seed in range(first,first+32):
         rng = np.random.default_rng(seed)
         paths = np.random.default_rng([seed,82])
-        for r in RATIOS:
+        for r in ratios:
             start = perf_counter()
             pred,lead,p,order,t = validate(rng,64*r,return_predictions=True)
             y,ids = label(paths,p,order,keys)
