@@ -1,0 +1,6 @@
+## R51 sparse order observation under a read budget
+H. At L=32, trading two ordinary pair observations for one fully observed pair improves odd-barrier probability prediction.
+T. R50 worlds and uniform independent k and order, odd barrier. Budget B=8L² single-state reads on independent reset pairs. Inspect r pairs at both times, B−2r at endpoint only, r=0,1,2,4,8,16,32. Each pair starts at zero. Estimate by exact-model posterior mean from total up count and a ternary order indicator (known up-first, known down-first, unresolved). Compute finite sums over the count and the event of no mixed pair among r. Keep latent k uncertainty. Include free order oracle and known-k controls. L=4,8,16,32,64. Replay r=0 against marginal binomial and validate small cases by independent enumeration. Track reads and primitive transitions separately.
+D. At L=32 risk r=0 minus risk r=1 > .00001 PASS, below FAIL, UNCERTAIN within 1e-10 or normalization discrepancy above 1e-8.
+C. More order probes reduce ambiguity while increasing drift uncertainty. Assumes perfect observations, model knowledge and free resets. Report exploratory best r for each size.
+U. Numerical sums and one prior. These read budgets do not match physical transition counts. No sampling uncertainty.
