@@ -196,3 +196,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R127](../experiments/R127/report.md) Short inverse-size fit reduced mean total MSE by .002931 over frozen short tables without target outcomes.
 
 [R128](../experiments/R128/report.md) Sampled short outcomes reduced total MSE by .004473 at 1936 and 2304 steps vs frozen short estimates.
+
+[R129](../experiments/R129/report.md) The affine gain reversed at all three unseen strengths. At .3 affine lost by .007090.

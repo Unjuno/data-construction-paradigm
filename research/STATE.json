@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R128",
+  "last_completed_experiment": "R129",
   "current_hypotheses": [
-    "R129: test a hidden persistence value between the two training laws"
+    "R130: interpolate hidden-state support with acquisition held fixed"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -129,7 +129,8 @@
     "Normalized variance improved over source by .002884 at 64 but lost to half split and reversed at 256.",
     "Short labels with deployment observations lost to normalized allocation in 14/16 cells.",
     "Short inverse-size fit reduced mean total MSE by .002931 over frozen short tables without target outcomes.",
-    "Sampled short outcomes reduced total MSE by .004473 at 1936 and 2304 steps vs frozen short estimates."
+    "Sampled short outcomes reduced total MSE by .004473 at 1936 and 2304 steps vs frozen short estimates.",
+    "The affine gain reversed at all three unseen strengths. At .3 affine lost by .007090."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -157,10 +158,11 @@
     "R109: dispersion scaling failed at fixed 256-step observation count.",
     "R120: 256 worlds gave 5/32 exact recoveries, below 75 percent.",
     "R123: complementary equal split did not meet .0003 improvement at 64 probes.",
-    "R126: L=8 probability scores increased mean deployment MSE by .000270 vs normalized selection."
+    "R126: L=8 probability scores increased mean deployment MSE by .000270 vs normalized selection.",
+    "R129: affine extrapolation failed at unseen persistence .3."
   ],
   "unresolved_questions": [
-    "R129: test a hidden persistence value between the two training laws"
+    "R130: interpolate hidden-state support with acquisition held fixed"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -181,7 +183,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R129: test a hidden persistence value between the two training laws"
+    "R130: interpolate hidden-state support with acquisition held fixed"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -307,7 +309,8 @@
     "experiments/R125/report.md",
     "experiments/R126/report.md",
     "experiments/R127/report.md",
-    "experiments/R128/report.md"
+    "experiments/R128/report.md",
+    "experiments/R129/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -433,7 +436,8 @@
     "cd experiments/R125 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R126 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R127 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R128 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R128 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R129 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
