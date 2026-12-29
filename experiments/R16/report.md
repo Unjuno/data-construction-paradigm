@@ -1,0 +1,5 @@
+## R16 independent confirmation
+PASS. Pool mean minus selected .01943 [.01463,.02423]. Mean error .020186 uniform, .000759 selected, .000003565 hand prior. Median-candidate contrast .00534 [.00420,.00647]. Selection beat pool mean and median in all 48 draws and hand in none. No nonfinite outputs. Search .453 s plus audit 5.537 s across seeds. Audit includes fitting the hand comparator, test reference generation and evaluating 13 models. Both exclude initial training data generation. One standalone uniform choice would avoid the 12-fit search.
+
+Self-audit. The audited winner is determined by source validation loss before any test predictions. IDs and time are absent from features. This measures selection within a fixed grammar. The human bounded transform was outside the pool and resembles this particular law. R15 remains uncertain under its separate decision rule. Test a law with a decreasing large-displacement correction before generalizing.
+R12 environment. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. Archived pools.csv contains per-candidate rows, index 12 is the outside comparator. Timings shared across rows of a seed.

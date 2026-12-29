@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "E-F: source-only selection and temporal transfer",
-  "last_completed_experiment": "R15",
+  "last_completed_experiment": "R16",
   "current_hypotheses": [
-    "R16: independent confirmation against uniform pool mean"
+    "R17: refit selection on a decaying correction law"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -16,16 +16,18 @@
     "One-step velocity labels suffice with supplied thermal physics to beat passive diffusion",
     "Cubic transfer fails at 4x with 3381 nonfinite scenes out of 12288",
     "Bounded features beat uncorrected spring without observed nonfinite outputs",
-    "Pilot selection vs random uncertain and 0/16 wins vs hand prior"
+    "Pilot selection vs random uncertain and 0/16 wins vs hand prior",
+    "Source-only selection beats expected uniform choice but loses to hand bounded"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
     "Matched marginal energy distributions suffice for equal velocity transfer in R08",
     "Any equally predictable rotated auxiliary suffices in R11",
-    "Cubic advantage survives fourfold mechanical amplitude shift"
+    "Cubic advantage survives fourfold mechanical amplitude shift",
+    "R16 selected transform beats external bounded prior (0/48 descriptive wins)"
   ],
   "unresolved_questions": [
-    "Does source-only selection beat expected uniform draw on independent pools?"
+    "Does the human prior still win under a different nonlinear force?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -36,7 +38,7 @@
     "R15 uses a narrow human-defined grammar and known thermal physics"
   ],
   "next_experiments": [
-    "R16: independent confirmation against uniform pool mean"
+    "R17: refit selection on a decaying correction law"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -49,7 +51,8 @@
     "experiments/R12/report.md",
     "experiments/R13/report.md",
     "experiments/R14/report.md",
-    "experiments/R15/report.md"
+    "experiments/R15/report.md",
+    "experiments/R16/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -62,7 +65,8 @@
     "cd experiments/R12 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R13 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R14 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R15 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R15 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R16 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
