@@ -144,3 +144,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R101](../experiments/R101/report.md) Threshold −1.25 lowered accuracy to .663 but reduced target regret by 4.420e−9 over zero threshold.
 
 [R102](../experiments/R102/report.md) Independent diagnostic histories confirmed accuracy loss .08796 and MSE reduction 3.686e−9 with frozen thresholds.
+
+[R103](../experiments/R103/report.md) Selected vs zero advantage reversed at 2.573% auxiliary family mismatch. At 10% selected lost by 12.757e−9.

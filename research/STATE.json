@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R102",
+  "last_completed_experiment": "R103",
   "current_hypotheses": [
-    "R103: test imperfect linkage between auxiliary and deployment mechanisms"
+    "R104: bounded-mismatch robust signal design including abstention"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -103,7 +103,8 @@
     "At .90 signal accuracy adaptive gain over equally informed fixed actions was 0.040238e\u22126. None at .75.",
     "Constructed bit accuracy .749605 at 64 auxiliary worlds gave no switching gain despite substantial cost.",
     "Threshold \u22121.25 lowered accuracy to .663 but reduced target regret by 4.420e\u22129 over zero threshold.",
-    "Independent diagnostic histories confirmed accuracy loss .08796 and MSE reduction 3.686e\u22129 with frozen thresholds."
+    "Independent diagnostic histories confirmed accuracy loss .08796 and MSE reduction 3.686e\u22129 with frozen thresholds.",
+    "Selected vs zero advantage reversed at 2.573% auxiliary family mismatch. At 10% selected lost by 12.757e\u22129."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -126,10 +127,11 @@
     "R92: 35 resets did not preserve the R91 threshold with 25% common flips across calibration blocks.",
     "R93: redistributing eight-block episodes to four did not reduce supplied-law risk.",
     "R96: first classify the mechanism then allocate did not beat both fixed groupings.",
-    "R100: a MAP diagnostic from 64 auxiliary worlds did not induce useful switching."
+    "R100: a MAP diagnostic from 64 auxiliary worlds did not induce useful switching.",
+    "R103: selected threshold lost to zero at 10% collection-level mismatch."
   ],
   "unresolved_questions": [
-    "R103: test imperfect linkage between auxiliary and deployment mechanisms"
+    "R104: bounded-mismatch robust signal design including abstention"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -150,7 +152,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R103: test imperfect linkage between auxiliary and deployment mechanisms"
+    "R104: bounded-mismatch robust signal design including abstention"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -250,7 +252,8 @@
     "experiments/R99/report.md",
     "experiments/R100/report.md",
     "experiments/R101/report.md",
-    "experiments/R102/report.md"
+    "experiments/R102/report.md",
+    "experiments/R103/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -350,7 +353,8 @@
     "cd experiments/R99 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R100 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R101 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R102 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R102 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R103 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
