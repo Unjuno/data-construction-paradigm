@@ -1,0 +1,6 @@
+## R149 soft routing
+PASS. Hard minus soft MSE .000527 [.000420,.000634]. Equal minus soft .000137 [.000039,.000235]. Soft .024361, hard .024887, equal .024498, known routing .024163. A substantial part of the improvement is available without calibration. Mean individual-head sample minus R147 integrated risk ranged .000040 to .000089.
+
+Self-audit. Auxiliary and deployment streams independent. Same paired deployment views for both heads, including common per-view permutations. Weights depend only on auxiliary observations. The exact first-two-moment identity matched a direct Cartesian product. Invariant head predictions agree across permutations. Initial execution passed an extra orientation argument to the count simulator and stopped before writing observations. Retained failed_header.csv, removed the argument and added a deployment smoke test. No condition changed.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. blend.csv replay setup 7.096 s, diagnostic simulation .670 s, test generation .623 s, paired predictions .948 s. Both routing methods add 384 calibration transitions per sensor condition. Soft and equal evaluate two heads (64 input bit slots vs hard 32) from the same 96 deployment transitions. Equal needs no calibration. No cost dominance established.

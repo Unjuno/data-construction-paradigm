@@ -228,3 +228,5 @@ R77 motivates using the observations within the label-generation process while m
 [R147](../experiments/R147/report.md) Sorting improved scrambled MSE by .004208 but worsened aligned by .002638. Augmentation recovered only readout loss.
 
 [R148](../experiments/R148/report.md) 64-world hard routing gain .000303 [.000102,.000504] uncertain at .0005 margin. 256 needed 1536 calibration steps.
+
+[R149](../experiments/R149/report.md) Soft routing beat hard by .000527 but equal blending without calibration trailed soft by only .000137.
