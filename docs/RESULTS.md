@@ -134,3 +134,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R96](../experiments/R96/report.md) Hidden-family adaptation lost to fixed four by 0.5204e−6 despite beating fixed eight.
 
 [R97](../experiments/R97/report.md) Adaptive choices tied fixed four in all sampled histories. Registered result UNCERTAIN.
+
+[R98](../experiments/R98/report.md) All 495 reachable R97 prefix types favored four. No switching benefit within this class.
