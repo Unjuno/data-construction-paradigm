@@ -35,3 +35,6 @@ R24 showed near-oracle average risk with a law-specific proxy. R25 will examine 
 The independent-flip assumption in R24 motivated a law pair indistinguishable from reset observations. Synchronization was a hidden condition for short endpoint success. R27 sensitivity to externally imposed window scaling led to R28. The latter separates limiting risks but leaves finite-size corrections open. All probabilities refer to synthetic switch processes with efficient exact recurrence.
 
 R29 contributions preserved their signs in both orders. Law-specific corrections cannot be deployed. R30 will test paired phase choices without access to the law.
+
+## R30–35
+Charging shift cost revealed that splitting helps mainly for short intervals. Coarsening fixed observations isolated a useful joint flag, then imperfect repetition overturned the result. The paired-search failure led to a controlled intervention on what source views share. R35 improved low-redraw risk with identical single-view distributions. Next verify finite-sample selection before extending to new laws or tasks.

@@ -52,3 +52,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R25](../experiments/R25/report.md) derived the reset ambiguity floor. [R26](../experiments/R26/report.md) exposed hidden-phase sensitivity. [R27](../experiments/R27/report.md) paired selection was uncertain. [R28](../experiments/R28/report.md) found a scale-dependent reversal and derived limiting counter distributions.
 
 [R29](../experiments/R29/report.md) decomposed the observed reversal into offset and IID grouping costs using law-specific diagnostic interventions.
+
+[R30](../experiments/R30/report.md) shifted one observation batch. [R31](../experiments/R31/report.md) isolated joint presence. [R32](../experiments/R32/report.md) and [R33](../experiments/R33/report.md) found a failure under imperfect repetition. [R34](../experiments/R34/report.md) paired MI preferred a single phase at low redraw. [R35](../experiments/R35/report.md) recovered target-optimal codes on the tested grid by independently pairing phases.
