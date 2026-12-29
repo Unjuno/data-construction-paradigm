@@ -29,6 +29,10 @@ A representation derived solely from an existing observation cannot distinguish 
 
 See [experimental protocol](docs/EXPERIMENT_PLAN.md) for the initial design.
 
+## Central research target
+
+Investigate whether learning from modalities constructible within polynomial time can generalize to target modalities whose direct generation requires superpolynomial time under a specified computational process. Study the construction, partition, composition, and transfer of observations of the same phenomenon. See [research direction](docs/RESEARCH_DIRECTION.md).
+
 ## Status
 
-Research proposal. No experimental results or performance claims have been established. License selection is pending.
+Preliminary experiments EXP-001–007 and R01–R05 are recorded in [experiment results](docs/RESULTS.md). The cross-modality computational extrapolation hypothesis remains unverified. License selection is pending.

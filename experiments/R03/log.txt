@@ -1,0 +1,13 @@
+free relu [26  5 44 32 53] [ 0.692 -0.722  0.33   0.944]
+free tanh [26  5 19 55 32] [ 0.692 -0.722  0.33   0.944]
+spring relu [40 24 10  5 58] [ 0.561 -0.828  0.198 -0.98 ]
+spring tanh [58 40 10  5 24] [ 0.526 -0.85  -0.875  0.484]
+drag relu [13  6 29 17  0] [ 0.456 -0.89  -0.167  0.986]
+drag tanh [13  6 17 29 24] [ 0.456 -0.89  -0.167  0.986]
+tested free relu
+tested free tanh
+tested spring relu
+tested spring tanh
+tested drag relu
+tested drag tanh
+elapsed 45.31464653399962

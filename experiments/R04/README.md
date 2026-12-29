@@ -1,0 +1,6 @@
+# DCP R04
+Linux fork, Python 3.12.16, NumPy 2.3.5, OpenBLAS 1 thread per worker, 7 workers.
+Run python run.py > log.txt then python summary.py then python control.py > control.txt.
+Six discs in a dimensionless unit box. Same initial conditions in each world. Velocity retention and central attraction: free (1,0), spring (1,.008), drag (.85,.003).
+At step 20 input current positions and a second channel. raw uses step 16. linear uses coefficient times current minus past. Other channels use componentwise displacement over these four steps divided by .06. tanh suffix is gain, power is sign-preserving exponent, round is quantization interval. Standardize using training columns only. Target disc 0 displacement to step 32. Error is mean Euclidean distance in box widths.
+Train/validation/test 8192/2048/4096. Adam .002 batch 128. search.csv: lowest mean error across seeds 0-2 at step 150 determines selected and family winners in summary.csv. test.csv: seeds 100-104 at 150 and 600. Gains in percent are paired error reductions relative to raw or validation-best linear. Median, min, max and count strictly positive. A self-comparison has zero wins. log.txt final rankings use 600-step test medians for description only. control is post hoc zero second channel in drag. No independent simulation seeds or wall-time speedup estimates.

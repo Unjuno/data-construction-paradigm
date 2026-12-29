@@ -1,0 +1,31 @@
+# Experiment record (2026-12-29)
+
+Archived empirical pilots, not confirmatory findings. Source and original measured outputs are retained; this archive update did not rerun the experiments. The early discrete-world pilots use PyTorch where applicable; R-series uses NumPy on CPU. See each script and log for parameters and conditions.
+
+## Finite-world pilots
+
+| Experiment | Scope | Artifacts |
+|---|---|---|
+| EXP-001 | Finite-world information checks | [code](../experiments/exp001.py) |
+| EXP-002 | Matched-information audit | [code](../experiments/exp002.py) |
+| EXP-003 | Matched 16-bit information, reversible encodings | [code](../experiments/exp003.py), [results](../experiments/exp003.json) |
+| EXP-004 | Masked modality prediction under direct, derived and mixed observation | [code](../experiments/exp004.py), [results](../experiments/exp004.json) |
+| EXP-005 | Next-state prediction with incomplete observations | [code](../experiments/exp005.py), [results](../experiments/exp005.json) |
+| EXP-006 | Temporal observations and identifiability | [code](../experiments/exp006.py), [results](../experiments/exp006.json) |
+| EXP-007 | Held-out long horizons on finite-state laws | [code](../experiments/exp007.py), [results](../experiments/exp007.json) |
+
+EXP-004/006/007 files are the available Library revisions. EXP-007 uses reference laws with efficient exact methods; it does not test a proven superpolynomial computational problem.
+
+## Simulation pilots
+
+| Experiment | Main result and limitation | Artifacts |
+|---|---|---|
+| R01 | Equal-information history vs difference: median errors 0.09928 vs 0.07892 at 600 updates. Linear extrapolation baseline 0.05286 is better. | [code](../experiments/R01/run.py), [results](../experiments/R01/results.txt) |
+| R02 | Automated linear search selected a transform with median 0.07842 vs raw 0.10027 and manual 0.07855. Superiority over manual transform is not established. | [code](../experiments/R02/run.py), [results](../experiments/R02/results.txt) |
+| R03 | Candidate-rank correlation changes across worlds; Free vs Drag ReLU correlation -0.405. Activation changes within worlds preserve much of the ranking. | [protocol](../experiments/R03/README.md), [summary](../experiments/R03/summary.txt) |
+| R04 | 3 worlds, MLP/Transformer/RNN, 13 transforms. At 150 updates selected candidates beat raw on all 45 paired model-seed conditions. Drag selected a constant-zero second input, verified by an explicit control. | [protocol](../experiments/R04/README.md), [summary](../experiments/R04/summary.csv), [control](../experiments/R04/control.txt) |
+| R05 | 14 candidates including Off, switching every 50 updates. At 600 updates dynamic vs early fixed: 17 wins, 50 ties, 5 losses. Dynamic vs full fixed search: 8 wins, 29 ties, 35 losses. This greedy switching rule failed to outperform full fixed search. | [protocol](../experiments/R05/README.md), [summary](../experiments/R05/summary.txt), [paths](../experiments/R05/paths.csv), [all scores](../experiments/R05/scores.csv) |
+
+R01–R05 are mainly displacement prediction studies. They do not demonstrate generalization to unknown modality families or computationally hard targets. R04 and R05 each use one simulation generation seed; model seeds are not independent world draws. Update-matched error improvements are not runtime speedups. R05 matches total candidate update budgets for dynamic and full fixed search; early fixed has lower search cost.
+
+To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiprocessing). Run from the individual experiment directory; R03–R05 include individual README instructions. Logs and CSV files are historical measurements. The EXP-003–007 sources and JSON files are preserved in the experiments directory; see code for dependency and invocation details.

@@ -24,5 +24,11 @@ Measure mutual information and conditional entropy exactly where feasible; disti
 ## Decision rules
 Pre-register primary metrics, practical effect thresholds, compute budgets, sample sizes and multiplicity correction after a separate pilot and before confirmatory evaluation. PASS: confidence interval lower bound exceeds the specified benefit threshold; FAIL: upper bound below it; otherwise UNCERTAIN. Report adverse effects, negative results, and per-world outcomes. No claim of equivalence from a nonsignificant result.
 
+## Next phase (proposed)
+
+R06: construct diverse direct and derived observation families of the same simulated phenomenon. Hold out complete families and compare zero-shot (target operator specified) with few-shot adaptation. Keep target labels out of pretraining, compare equal-budget controls, and audit shared source information. Measure the transfer matrix and its asymmetry.
+
+Subsequent phase: choose an explicitly defined family of computational targets with expensive direct generation. Use only polynomial-time source modality generation under a declared size parameter. Compare scale-dependent accuracy and total cost with appropriate reference algorithms. Distinguish an expensive chosen algorithm from a proven complexity lower bound. See [research direction](RESEARCH_DIRECTION.md).
+
 ## Status
-Proposed, not executed. Hardware, exact world rules, observation operators, model sizes and confirmatory thresholds remain to be selected. Public results must distinguish proven conditional statements from empirical hypotheses.
+Initial protocol retained; preliminary experiments are archived in [results](RESULTS.md). The next phase is not executed. Confirmatory thresholds remain to be preregistered. Public results must distinguish proven conditional statements from empirical hypotheses.
