@@ -14,3 +14,6 @@ Next R09 should hold out an entire heat flux family, separate specification-assi
 The nonlinear spring tests a boundary of R08. Temperature plus velocity beat temperature alone, motivating a matched-label shuffle. Since the shuffle removes predictability, R11 used an equally structured counterfactual. Each primary contrast passed its own registered criterion. These are sequential questions, with no family-wide significance claim. All three archived CSV files reproduced byte for byte. R09 checks and four core tests passed.
 
 R12 candidate: hold out temperature and flux supervision together. Compare predicted mechanical work and thermal exchange across multiple horizons with a simple physics baseline. Separate externally supplied laws from estimated fields. Track full generation and inference costs before efficiency claims.
+
+## R12–13
+Replaced future temperature supervision by a learned local velocity step and specified thermal evolution. Cubic gains led to a scale stress test. Rare failures at 2x and widespread failures at 4x motivate testing bounded nonlinear features before sensor search. Preserve all failure rows. The research goal continues across experiment and session boundaries.

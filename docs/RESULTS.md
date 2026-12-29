@@ -36,3 +36,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 
 ## Nonlinear wave follow-up
 [R09](../experiments/R09/report.md) compares specified heat current composition and 32-shot readout. [R10](../experiments/R10/report.md) and [R11](../experiments/R11/report.md) separately test shuffled and predictable auxiliary controls. Aligned velocity improved specified current error in both. No evidence here for identifying an unspecified sensor or beating direct simulation.
+
+[R12](../experiments/R12/report.md) removed future thermal supervision but retained thermal physics. [R13](../experiments/R13/report.md) found a reversal under amplitude shift with severe cubic rollout failures.
