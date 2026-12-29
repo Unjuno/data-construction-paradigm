@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R68",
+  "last_completed_experiment": "R69",
   "current_hypotheses": [
-    "R69: two-stage acquisition based on early direction evidence"
+    "R70: complete static grid under cap 32"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -69,7 +69,8 @@
     "Soft forecasts help at assumed switch rate but hurt at faster rates",
     "Evidence mixture gain below threshold at held-out rates",
     "Count has negligible standalone mechanism MI yet helps interpret signed lead",
-    "At fixed reads 32 probes beat eight despite higher drift uncertainty"
+    "At fixed reads 32 probes beat eight despite higher drift uncertainty",
+    "Lead-three checkpoint beats fixed 8,16,32 under known mixture"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -88,7 +89,7 @@
     "R67 count and lead exceed twice the mechanism information of lead alone"
   ],
   "unresolved_questions": [
-    "Does conditional acquisition beat static depths without mechanism metadata?"
+    "Does the two-stage gain survive a complete static comparator grid?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -108,7 +109,7 @@
     "R65 two-state filter depends on a supplied hazard; measured gains are small"
   ],
   "next_experiments": [
-    "R69: two-stage acquisition based on early direction evidence"
+    "R70: complete static grid under cap 32"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -174,7 +175,8 @@
     "experiments/R65/report.md",
     "experiments/R66/report.md",
     "experiments/R67/report.md",
-    "experiments/R68/report.md"
+    "experiments/R68/report.md",
+    "experiments/R69/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -240,7 +242,8 @@
     "cd experiments/R65 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R66 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R67 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R68 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R68 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R69 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

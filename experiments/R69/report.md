@@ -1,0 +1,6 @@
+## R69 two-stage acquisition
+PASS. Stopping when the absolute lead reaches three at the first checkpoint reduced risk by .0000020401 relative to fixed 32, the best of 8,16,32. Risk .004521792, stop probability .40118, expected probes 22.37. Expected transitions 16339.26 vs 16320 for fixed 32, both 8192 reads. Threshold three was also the retrospective grid minimum. This comparison does not exclude a better untested fixed depth.
+
+Conditional on total positive, negative and absent reports in a fixed batch, their locations are exchangeable. The multivariate hypergeometric probabilities of early counts therefore multiply each fixed-depth risk term. Stopped and continuing histories partition the sample space, including shared within-deployment noise. Small exhaustive paths, first-stage mass agreement and both R68 endpoint policies verified.
+
+Self-audit. The gate is supplied and the exact decoder knows the noise prior. Physical transitions differ. Next compare against all fixed depths under the same cap. R25 environment. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. initial.csv had rounding above one at threshold zero (2.2e-16); gates.csv normalizes stop probabilities by total mass. Risk columns identical.
