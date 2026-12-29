@@ -1,0 +1,6 @@
+## R24 short-view decoder
+H. Given the same source-selected four-bit counter, learning a decoder from independent paired short counts lowers long-horizon risk relative to shuffled decoder training.
+T. 32 fresh seeds 2400–2431. R23 selection on 4096 pairs at n=16. Separate 4096 calibration pairs. First view produces the selected counter; from second count C compute proxy (1−(1−2/64)^C)/2. Regress by code means, empty code fallback global mean. Compare same training with permuted proxy, constant mean, and oracle decoder. Test using exact R22 state likelihood at n=1024 only after locking readouts. Log costs and proxy calibration. Verify proxy expectation for each k by finite sums.
+D. Shuffled minus paired terminal MSE, two-sided paired seed 95% t lower > .001 PASS, upper < .001 FAIL else UNCERTAIN.
+C. The proxy embeds parity, known rate scaling and source exposure. For C binomial(1024,k/128), the probability generating function gives E[(1−2/64)^C]=(1−2k/8192)^1024. This supplies an unbiased label in expectation without individual rate access, not autonomous discovery. Counter distributions may shift.
+U. Single known scaling family, no prior change. Source calibration uses full counts, only deployment uses four bits. Report oracle gap separately.
