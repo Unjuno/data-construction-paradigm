@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R65",
+  "last_completed_experiment": "R66",
   "current_hypotheses": [
-    "R66: unknown switch hazard mixture with held-out frequencies"
+    "R67: population identifiability of mechanism vs switch frequency"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -66,7 +66,8 @@
     "Dedicated diagnosis loses at small deployment groups and beats both fixed methods at 4096",
     "Causal reuse modestly beats prediction averaging under a stable mechanism",
     "Cumulative hard selection reverses sign under unannounced switches",
-    "Soft forecasts help at assumed switch rate but hurt at faster rates"
+    "Soft forecasts help at assumed switch rate but hurt at faster rates",
+    "Evidence mixture gain below threshold at held-out rates"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -80,10 +81,11 @@
     "R42 learned shrinkage beats coarse at one realized label",
     "R47 midpoint advantage survives unit marginal read price",
     "R48 reallocation restores joint advantage at unit read cost",
-    "R64 stable reuse advantage extends to periodic shifts"
+    "R64 stable reuse advantage extends to periodic shifts",
+    "R66 mixture beats fixed hazard by more than 1e-8"
   ],
   "unresolved_questions": [
-    "Can the learner infer observation persistence without receiving the switch rate?"
+    "How informative are current observation summaries about mechanism and switching?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -103,7 +105,7 @@
     "R65 two-state filter depends on a supplied hazard; measured gains are small"
   ],
   "next_experiments": [
-    "R66: unknown switch hazard mixture with held-out frequencies"
+    "R67: population identifiability of mechanism vs switch frequency"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -166,7 +168,8 @@
     "experiments/R62/report.md",
     "experiments/R63/report.md",
     "experiments/R64/report.md",
-    "experiments/R65/report.md"
+    "experiments/R65/report.md",
+    "experiments/R66/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -229,7 +232,8 @@
     "cd experiments/R62 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R63 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R64 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R65 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R65 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R66 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

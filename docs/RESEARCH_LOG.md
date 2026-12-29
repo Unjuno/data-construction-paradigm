@@ -70,3 +70,5 @@ R60 shifts dependence rather than the report marginal. Test if unlabeled order r
 
 ## R61–65
 Extra diagnosis reads required substantial amortization. Passive reuse avoided those reads but depended on stable observation laws. Probabilistic forecasts mitigated the failure at a matched switch rate. Next compare a mixture over time scales at unseen intermediate rates. Distinguish marginal likelihood of source reports from terminal transfer.
+
+R66 weak gains warrant an information audit before any larger filter search. Inspect what identifies the mechanism in a single deployment and what identifies a switching rate across deployments. Do not infer history-level entropy from a mean posterior alone.

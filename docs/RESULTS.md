@@ -80,3 +80,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R60](../experiments/R60/report.md) confirmed a relative ranking reversal under an unseen change in error persistence at matched marginal error.
 
 [R61](../experiments/R61/report.md) diagnosed shifts using unlabeled observations. [R62](../experiments/R62/report.md) charged the extra reads. [R63](../experiments/R63/report.md) reused earlier reports. [R64](../experiments/R64/report.md) showed negative transfer after switches. [R65](../experiments/R65/report.md) tested probabilistic combination and exposed sensitivity to switch frequency.
+
+[R66](../experiments/R66/report.md) held out switching frequencies. A causal mixture showed positive mean gain below the prespecified magnitude and failed at the fastest test rate relative to fixed averaging.
