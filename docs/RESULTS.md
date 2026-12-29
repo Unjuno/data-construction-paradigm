@@ -42,3 +42,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R14](../experiments/R14/report.md) bounded residuals prevented the observed cubic failures on new scenes. [R15](../experiments/R15/report.md) selection vs one random draw was uncertain. [R16](../experiments/R16/report.md) independently confirmed an advantage over expected uniform choice but lost to the human prior in 48/48 pools.
 
 [R17](../experiments/R17/report.md) missed the practical threshold. [R18](../experiments/R18/report.md) confirmed a directional law interaction with matched pools. [R19](../experiments/R19/report.md) tests rare-event exposure for an exponential reference enumeration with a polynomial exact alternative.
+
+[R20](../experiments/R20/report.md) finds higher Bayes risk after temporal grouping at fixed transition count and verifies numerical sums by simulation.

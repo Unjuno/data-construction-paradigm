@@ -23,3 +23,5 @@ R14 confirmed a strong hand prior and triggered a search with only one-step mech
 
 ## R17–19
 Separated R17 practical failure from R18 paired directional interaction. For the first computational observation study chose a process with independently verifiable exact labels instead of a hard unknown reference. R19 exposed severe missed events with fixed samples. Next hold the primitive transition budget fixed to distinguish observation construction from sample count.
+
+R20 separates primitive exposure from what is retained. The remaining bit-budget difference motivates a fixed-width comparison using only source counts.
