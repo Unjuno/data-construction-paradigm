@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R20",
+  "last_completed_experiment": "R21",
   "current_hypotheses": [
-    "R21: compare four-bit source count encodings"
+    "R22: source-only design of streaming counters"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -21,7 +21,8 @@
     "R17 selected beats hand 23/24 but misses practical threshold",
     "Hand vs automatic ranking reversed in 30/32 matched pairs",
     "Fixed exposure missed flips in 30/32 at n=1024. Scaling exposure reduced error",
-    "At equal exposure half-horizon endpoint counts increased Bayes MSE by .00045162"
+    "At equal exposure half-horizon endpoint counts increased Bayes MSE by .00045162",
+    "Four-bit quantile favors flip counts but clipping reverses order"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -32,7 +33,7 @@
     "R17 mean hand minus selected exceeds .002 on decaying correction"
   ],
   "unresolved_questions": [
-    "Does temporal grouping still cost accuracy at matched transmitted bit width?"
+    "Can source-only design mitigate saturation with four internal counter bits?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -43,7 +44,7 @@
     "R19 supplies the transition family and has an efficient exact alternative given the rate"
   ],
   "next_experiments": [
-    "R21: compare four-bit source count encodings"
+    "R22: source-only design of streaming counters"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -61,7 +62,8 @@
     "experiments/R17/report.md",
     "experiments/R18/report.md",
     "experiments/R19/report.md",
-    "experiments/R20/report.md"
+    "experiments/R20/report.md",
+    "experiments/R21/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -79,7 +81,8 @@
     "cd experiments/R17 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R18 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R19 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R20 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R20 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R21 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
