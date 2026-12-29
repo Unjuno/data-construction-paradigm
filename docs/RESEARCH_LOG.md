@@ -3,3 +3,9 @@
 EXP001/002 check partitions only. EXP003 changes encoding under the same affine target. EXP004 changes the masked targets themselves and permits copying repeated registers. EXP005 loses independent registers, confounding information and provenance. In EXP006 the two history snapshots concatenate to the original state, with period 15 in the archive. EXP007 trains on 1–16 and includes decay already saturated at 16. None isolates transfer to a new sensor.
 
 Recomputed 600-update medians from curves for R01 history/difference (.09928/.07892) and R02 original/winner/manual (.10027/.07842/.07855). R01 linear extrapolation remains a strong control. Regenerated R03 summary.txt, R04 summary.csv and R05 summary.txt and paths.csv in disposable copies with identical contents. R03 transfers coefficients across laws, R04 drag can discard history, R05 dynamic loses 35 vs 8 wins against full fixed with 29 ties. The R05 run.py header still says R04. Branch selection uses validation, with repeated reuse and shared scenes. No historical training rerun.
+
+## R06–08 decisions
+
+Chose a periodic lattice over additional disc transforms to separate propagation from dissipation and permit an exact overlap control. Frozen probes avoid conflating head reuse with representation transfer. Raw ridge intentionally differs in capacity to test linear sufficiency. Chose independent confirmation after exploratory selection, then a distribution-preserving intervention over more seeds on the same comparison. Protocol commits precede results. See each report for checks, counterexamples and limitations.
+
+Next R09 should hold out an entire heat flux family, separate specification-assisted zero-shot from adaptation, compare frozen and full retraining and vary the coupling law. Check whether a direct analytical predictor dominates. Preserve the long-term computational target separately.

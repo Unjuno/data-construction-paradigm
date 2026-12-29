@@ -29,3 +29,7 @@ EXP-004/006/007 files are the available Library revisions. EXP-007 uses referenc
 R01–R05 are mainly displacement prediction studies. They do not demonstrate generalization to unknown modality families or computationally hard targets. R04 and R05 each use one simulation generation seed; model seeds are not independent world draws. Update-matched error improvements are not runtime speedups. R05 matches total candidate update budgets for dynamic and full fixed search; early fixed has lower search cost.
 
 To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiprocessing). Run from the individual experiment directory; R03–R05 include individual README instructions. Logs and CSV files are historical measurements. The EXP-003–007 sources and JSON files are preserved in the experiments directory; see code for dependency and invocation details.
+
+## Follow-up on linked sensor supervision
+
+[R06](../experiments/R06/report.md) mapped six sensor targets. [R07](../experiments/R07/report.md) confirmed improved frozen velocity readout after kinetic supervision relative to random and shuffled controls, with raw ridge still superior. [R08](../experiments/R08/report.md) found negative transfer for an orthogonal sensor with the same population label distribution. These are few-shot probes of full initial states. No zero-shot, computational extrapolation or runtime advantage established.

@@ -1,0 +1,9 @@
+## R08 overlap intervention
+
+Same environment and commands as R06 with overlap.csv for archived analysis. From this directory run `OPENBLAS_NUM_THREADS=1 python run.py fresh.csv` then `python analyze.py fresh.csv`. Weight fraction rows use the mse field for a ratio, shots 0 means before fitting the probe. Timing includes map construction and checks.
+
+With row inputs X drawn from isotropic Gaussian, future velocity XA has covariance AᵀA. Complete QR gives A=QR (thin factors) and eight complementary columns U. Set B=UR. Then AᵀB=0 and BᵀB=AᵀA. Thus XA, X(A+B)/√2 and XB have identical population distributions, including after componentwise squaring. XA and XB are independent by joint Gaussianity. Their paired finite samples differ. Simulator agreement, Gram equality, orthogonality and unique inputs checked each draw. Only initial training inputs enter label generation for the synthetic controls. The aligned condition deliberately uses the squared target as source on separate scenes.
+
+PASS. Orthogonal minus aligned 64-shot MSE .37703 [.34588,.40818]. Aligned, halfway, orthogonal yield .36705, .55662, .74408 against random .61371. Corresponding fractions of squared encoder weights in the velocity span are .50681, .37135, .24119 against .32771 random. The orthogonal condition shows adverse transfer even with the same label distribution.
+
+Self-audit. This isolates dependence on the input-label relationship in one controlled family. Fixed training, probe and simulator. Weights suggest alignment, without identifying a unique learning mechanism. Human-designed axes exploit the exact linear map, so discovery and unseen-mechanism generalization remain open. Neither input information nor the label marginal alone explains these results. Repeat with nonlinear dynamics and a genuinely held-out heat flux operator.

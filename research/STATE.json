@@ -1,36 +1,42 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "A-C",
-  "last_completed_experiment": "R07",
+  "last_completed_experiment": "R08",
   "current_hypotheses": [
-    "Does overlap with velocity axes matter at matched label distribution?"
+    "R09: Can wave supervision transfer to held-out heat flux under nonlinear coupling?"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
     "Velocity to strain uncertain at 64 shots",
-    "Kinetic beats random and shuffled for velocity but loses to raw ridge"
+    "Kinetic beats random and shuffled for velocity but loses to raw ridge",
+    "Orthogonal energy hurt velocity readout relative to random"
   ],
   "failed_hypotheses": [
-    "R05 greedy switching beats full fixed search"
+    "R05 greedy switching beats full fixed search",
+    "Matched marginal energy distributions suffice for equal velocity transfer in R08"
   ],
   "unresolved_questions": [
-    "Does sensor supervision transfer across families?"
+    "Does transfer persist for a held-out sensor family or nonlinear law?"
   ],
   "known_limitations": [
-    "R05 uses one scene split"
+    "R05 uses one scene split",
+    "Linear velocity, full initial state, related labels, frozen probes only",
+    "No test of computational extrapolation"
   ],
   "next_experiments": [
-    "Does overlap with velocity axes matter at matched label distribution?"
+    "R09: Can wave supervision transfer to held-out heat flux under nonlinear coupling?"
   ],
   "artifacts": [
     "docs/RESULTS.md",
     "experiments/R06/report.md",
-    "experiments/R07/report.md"
+    "experiments/R07/report.md",
+    "experiments/R08/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
     "cd experiments/R06 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R07 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R07 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R08 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
