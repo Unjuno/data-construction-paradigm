@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R98",
+  "last_completed_experiment": "R99",
   "current_hypotheses": [
-    "R99: test a noisy auxiliary observation of sensor identity"
+    "R100: generate a mechanism bit from separate unlabelled calibration worlds"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -99,7 +99,8 @@
     "Independent raw simulation confirmed opposite allocation rankings with simultaneous intervals excluding zero.",
     "Hidden-family adaptation lost to fixed four by 0.5204e\u22126 despite beating fixed eight.",
     "Adaptive choices tied fixed four in all sampled histories. Registered result UNCERTAIN.",
-    "All 495 reachable R97 prefix types favored four. No switching benefit within this class."
+    "All 495 reachable R97 prefix types favored four. No switching benefit within this class.",
+    "At .90 signal accuracy adaptive gain over equally informed fixed actions was 0.040238e\u22126. None at .75."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -124,7 +125,7 @@
     "R96: first classify the mechanism then allocate did not beat both fixed groupings."
   ],
   "unresolved_questions": [
-    "R99: test a noisy auxiliary observation of sensor identity"
+    "R100: generate a mechanism bit from separate unlabelled calibration worlds"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -145,7 +146,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R99: test a noisy auxiliary observation of sensor identity"
+    "R100: generate a mechanism bit from separate unlabelled calibration worlds"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -241,7 +242,8 @@
     "experiments/R95/report.md",
     "experiments/R96/report.md",
     "experiments/R97/report.md",
-    "experiments/R98/report.md"
+    "experiments/R98/report.md",
+    "experiments/R99/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -337,7 +339,8 @@
     "cd experiments/R95 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R96 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R97 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R98 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R98 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R99 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

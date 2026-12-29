@@ -136,3 +136,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R97](../experiments/R97/report.md) Adaptive choices tied fixed four in all sampled histories. Registered result UNCERTAIN.
 
 [R98](../experiments/R98/report.md) All 495 reachable R97 prefix types favored four. No switching benefit within this class.
+
+[R99](../experiments/R99/report.md) At .90 signal accuracy adaptive gain over equally informed fixed actions was 0.040238e−6. None at .75.
