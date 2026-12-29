@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R119",
+  "last_completed_experiment": "R120",
   "current_hypotheses": [
-    "R120: independent low-budget recovery and population optimum"
+    "R121: redistribute 512 short observations over fewer worlds"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -120,7 +120,8 @@
     "A 129-point unseen prior preserved the MSE/MAE reversal. Coarse prior support alone was insufficient to explain it.",
     "Independent two-step resets cannot reveal persistence. Equal-prior ambiguity at L=32 is .016084 even given drift and order.",
     "Eight four-step equality bits removed 62.35% of isolated-reset ambiguity with drift and order given.",
-    "All 32 paired seeds selected equality, shuffled 0. Registered t decision uncertain for identical outcomes."
+    "All 32 paired seeds selected equality, shuffled 0. Registered t decision uncertain for identical outcomes.",
+    "Only 5/32 recovered equality at 256 worlds despite a unique population optimum."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -145,10 +146,11 @@
     "R96: first classify the mechanism then allocate did not beat both fixed groupings.",
     "R100: a MAP diagnostic from 64 auxiliary worlds did not induce useful switching.",
     "R103: selected threshold lost to zero at 10% collection-level mismatch.",
-    "R109: dispersion scaling failed at fixed 256-step observation count."
+    "R109: dispersion scaling failed at fixed 256-step observation count.",
+    "R120: 256 worlds gave 5/32 exact recoveries, below 75 percent."
   ],
   "unresolved_questions": [
-    "R120: independent low-budget recovery and population optimum"
+    "R121: redistribute 512 short observations over fewer worlds"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -169,7 +171,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R120: independent low-budget recovery and population optimum"
+    "R121: redistribute 512 short observations over fewer worlds"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -286,7 +288,8 @@
     "experiments/R116/report.md",
     "experiments/R117/report.md",
     "experiments/R118/report.md",
-    "experiments/R119/report.md"
+    "experiments/R119/report.md",
+    "experiments/R120/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -403,7 +406,8 @@
     "cd experiments/R116 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R117 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R118 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R119 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R119 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R120 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

@@ -178,3 +178,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R118](../experiments/R118/report.md) Eight four-step equality bits removed 62.35% of isolated-reset ambiguity with drift and order given.
 
 [R119](../experiments/R119/report.md) All 32 paired seeds selected equality, shuffled 0. Registered t decision uncertain for identical outcomes.
+
+[R120](../experiments/R120/report.md) Only 5/32 recovered equality at 256 worlds despite a unique population optimum.
