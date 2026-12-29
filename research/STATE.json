@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R126",
+  "last_completed_experiment": "R127",
   "current_hypotheses": [
-    "R127: extrapolate hit tables and separate decoder error from allocation regret"
+    "R128: replace exact short tables with independent hit samples"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -127,7 +127,8 @@
     "Equal split partner 95 beat best single by only .00001867. Even the oracle partner missed .0003.",
     "At 64 probes source transferred six equality reads vs target optimum 39. Even optimal gain was only .00007534.",
     "Normalized variance improved over source by .002884 at 64 but lost to half split and reversed at 256.",
-    "Short labels with deployment observations lost to normalized allocation in 14/16 cells."
+    "Short labels with deployment observations lost to normalized allocation in 14/16 cells.",
+    "Short inverse-size fit reduced mean total MSE by .002931 over frozen short tables without target outcomes."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -158,7 +159,7 @@
     "R126: L=8 probability scores increased mean deployment MSE by .000270 vs normalized selection."
   ],
   "unresolved_questions": [
-    "R127: extrapolate hit tables and separate decoder error from allocation regret"
+    "R128: replace exact short tables with independent hit samples"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -179,7 +180,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R127: extrapolate hit tables and separate decoder error from allocation regret"
+    "R128: replace exact short tables with independent hit samples"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -303,7 +304,8 @@
     "experiments/R123/report.md",
     "experiments/R124/report.md",
     "experiments/R125/report.md",
-    "experiments/R126/report.md"
+    "experiments/R126/report.md",
+    "experiments/R127/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -427,7 +429,8 @@
     "cd experiments/R123 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R124 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R125 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R126 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R126 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R127 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
