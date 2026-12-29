@@ -1,0 +1,6 @@
+## R72 held-out size
+PASS. At L=24, 768 reads, threshold 3 risk .01787411 vs .01772222 for threshold zero (always stop after eight). Excess .00015189. At 4608 reads threshold 3 minimized risk .00456538; fixed eight and 32 gave .00459159 and .00456906. Risk regret difference .00015189. Physical transition counts for threshold 3 were 1491.25 and 9171.25 in expectation.
+
+Self-audit. Both budget schedules were identical in the source problem. The same transferred policy succeeded with constant reads per target step but failed under reduced exposure. This shows a dependency on budget, not a general scaling theorem. The short-world candidate family was fixed in advance; intervening on read budget changed the remaining number of endpoint samples. Next evaluate source selection at the same reads per target step, rather than always using 128 source reads.
+
+R25 environment. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. heldout.csv repeats reference timing .180 s and grid integration times .227 and 1.164 s across thresholds. Integer references checked by independent probability flow and even-barrier recurrence. Optional world injection in R53/R69 preserved byte-identical R69 output. No seeds.

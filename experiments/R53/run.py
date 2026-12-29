@@ -19,8 +19,8 @@ def fixed(p,B,r,h):
     return np.pad(base*comb(r,h)*(2*p*(1-p))**h,((h,h),(0,0)))
 
 
-def components(L,B,r,stop):
-    p,t = world(L)
+def components(L,B,r,stop,world_data=None):
+    p,t = world(L) if world_data is None else world_data
     mass = np.zeros(len(p))
     result = []
     for j in range(r+1):

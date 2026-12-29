@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R71",
+  "last_completed_experiment": "R72",
   "current_hypotheses": [
-    "R72: unseen L and read scaling stress test"
+    "R73: compare relative-exposure selection across sizes"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -72,7 +72,8 @@
     "At fixed reads 32 probes beat eight despite higher drift uncertainty",
     "Lead-three checkpoint beats fixed 8,16,32 under known mixture",
     "R69 gate survives complete fixed-depth audit through 32 at equal reads",
-    "Source L=4 and historical larger sizes selected the same conditional threshold"
+    "Source L=4 and historical larger sizes selected the same conditional threshold",
+    "Held-out threshold 3 loses at reduced reads but wins at matched exposure"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -91,7 +92,7 @@
     "R67 count and lead exceed twice the mechanism information of lead alone"
   ],
   "unresolved_questions": [
-    "Is the common threshold an artifact of reads scaling with target duration?"
+    "Can source read matching recover gate transfer across budgets?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -111,7 +112,7 @@
     "R65 two-state filter depends on a supplied hazard; measured gains are small"
   ],
   "next_experiments": [
-    "R72: unseen L and read scaling stress test"
+    "R73: compare relative-exposure selection across sizes"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -180,7 +181,8 @@
     "experiments/R68/report.md",
     "experiments/R69/report.md",
     "experiments/R70/report.md",
-    "experiments/R71/report.md"
+    "experiments/R71/report.md",
+    "experiments/R72/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -249,7 +251,8 @@
     "cd experiments/R68 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R69 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R70 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R71 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R71 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R72 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

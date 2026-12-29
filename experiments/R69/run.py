@@ -17,12 +17,12 @@ def split(d,h,u,early):
     return w
 
 
-def contributions(L,B,d,early):
+def contributions(L,B,d,early,world_data=None):
     mass = np.zeros((early+1,early+1))
     cost = np.zeros_like(mass)
     grid = GRIDS[2]
     p = .5+np.arange(-4,5)/(8*L)
-    for h,base,scale in components(L,B,d,False):
+    for h,base,scale in components(L,B,d,False,world_data):
         prob_h = binom.pmf(h,d,2*p*(1-p)).mean()
         a = binom.pmf(np.arange(h+1)[:,None],h,grid).mean(1)
         for u,(x,y) in enumerate(zip(a,a[::-1])):
@@ -32,9 +32,9 @@ def contributions(L,B,d,early):
     return mass,cost
 
 
-def gates(L,B,early,late):
-    mass,stop = contributions(L,B,early,early)
-    other,more = contributions(L,B,late,early)
+def gates(L,B,early,late,world_data=None):
+    mass,stop = contributions(L,B,early,early,world_data)
+    other,more = contributions(L,B,late,early,world_data)
     np.testing.assert_allclose(mass,other,atol=1e-12,rtol=0)
     assert abs(mass.sum()-1)<1e-12
     return mass,stop,more
