@@ -62,3 +62,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R41](../experiments/R41/report.md) used learned one-bit partitions to regularize four-bit readouts. It improved terminal risk but hurt original-phase risk relative to full bin means.
 
 [R42](../experiments/R42/report.md) found a reversal under binary labels. [R43](../experiments/R43/report.md) confirmed the value of repeats at matched calibration exposure. [R44](../experiments/R44/report.md) varied the duration of the input observations and quantified the resulting loss of information.
+
+[R45](../experiments/R45/report.md) found nearly lossless counting relative to uncompressed short endpoint streams after removing thinning, with substantial remaining loss relative to longer exposure.

@@ -48,3 +48,5 @@ R41 motivated removing privileged exact calibration labels. Compare label noise 
 
 ## R42–44
 Replacing privileged probabilities by realized labels reversed the preferred readout. With expensive inputs repeated outcomes helped. Reducing input duration lowered optimal repeats but left almost no predictive signal with fixed thinning. Next remove avoidable thinning and compare to the full event-count limit at the shortest duration.
+
+R45 isolated thinning from exposure. Over 71% of short raw observations contain no odd endpoints. Next instrument the intermediate state under the same primitive budget.

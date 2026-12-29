@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R44",
+  "last_completed_experiment": "R45",
   "current_hypotheses": [
-    "R45: compare retention and raw event limits under scarce observations"
+    "R46: split double events from odd events under four bits"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -45,7 +45,8 @@
     "Learned shrinkage beats full and coarse terminal estimates but hurts original vs full",
     "One terminal outcome reversed R41 advantage; 16 restored it",
     "Repeated labels beat more worlds under expensive inputs at fixed calibration budget",
-    "At lower physical exposure optimal repeats fell from 29 to 4 while full risk approached 1"
+    "At lower physical exposure optimal repeats fell from 29 to 4 while full risk approached 1",
+    "Removing thinning nearly matched short raw endpoints, still .40916 worse than long counter"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -59,7 +60,7 @@
     "R42 learned shrinkage beats coarse at one realized label"
   ],
   "unresolved_questions": [
-    "How much of the shortest-exposure loss is due to counter thinning rather than missing events?"
+    "How much is lost by observing parity only, especially for repeated double flips?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -76,7 +77,7 @@
     "R44 uses known deployment statistics for allocation and changes test exposure with training exposure"
   ],
   "next_experiments": [
-    "R45: compare retention and raw event limits under scarce observations"
+    "R46: split double events from odd events under four bits"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -118,7 +119,8 @@
     "experiments/R41/report.md",
     "experiments/R42/report.md",
     "experiments/R43/report.md",
-    "experiments/R44/report.md"
+    "experiments/R44/report.md",
+    "experiments/R45/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -160,7 +162,8 @@
     "cd experiments/R41 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R42 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R43 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R44 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R44 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R45 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
