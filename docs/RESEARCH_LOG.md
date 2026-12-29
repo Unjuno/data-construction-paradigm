@@ -224,3 +224,5 @@ R77 motivates using the observations within the label-generation process while m
 [R145](../experiments/R145/report.md) Mean absolute phase cost .000797 exceeded the small signed .000111, with 19 losses and 13 gains.
 
 [R146](../experiments/R146/report.md) Triple scrambling raised local MSE .006931, of which .005646 was conditional risk increase for the fixed summary. Reversal cost zero.
+
+[R147](../experiments/R147/report.md) Sorting improved scrambled MSE by .004208 but worsened aligned by .002638. Augmentation recovered only readout loss.

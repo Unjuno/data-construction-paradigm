@@ -1,0 +1,6 @@
+## R147 explicit invariance versus augmentation
+PASS. Scrambled ordinary minus invariant MSE .004208 [.003487,.004929]. Aligned ordinary minus invariant −.002638 [−.003304,−.001972]. Scrambled augmented minus invariant .002464 [.001976,.002953]. Mean seed worst MSE ordinary .029649, invariant .025440, augmented .027905. Invariant risk identical under both laws by construction. Augmentation reduced scrambled readout excess from .002335 to .000591 but left the same summary risk floor .027314.
+
+Self-audit. Prior knowledge of the permutation intervention allows sorting. It protects scrambled performance at the expense of temporal order. The learner still receives size and orientation. Preflight exposed a hardcoded 27-entry buffer in R140. Replaced it with the input length, replayed R141 defaults and R143 ordinary fits before running. Sorted groups and invariant masks checked for all permutations. Next distinguish sensor conditions without target labels.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. invariant.csv shared source and discovery 4.976 s, ordinary/invariant/augmented fits 1.340/1.160/1.278 s, audits .537 s. Same R143 samples and bits across arms, no added trajectories for augmentation.

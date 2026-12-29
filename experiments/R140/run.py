@@ -12,7 +12,7 @@ def transform(freq):
 
 
 def conditional(t,pool,freq):
-    mask = np.zeros(27,dtype=int)
+    mask = np.zeros(len(t),dtype=int)
     for val in (0,1):
         ix = np.flatnonzero(t==val)
         q = transform(freq[ix])
