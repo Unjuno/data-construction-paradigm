@@ -98,3 +98,5 @@ R77 motivates using the observations within the label-generation process while m
 [R82](../experiments/R82/report.md) Matched occupancy preserved the reversal between minimum and higher read budgets.
 
 [R83](../experiments/R83/report.md) Forced zero probes improved risk by 12.044e−6 at L=22 and matched the source population choice.
+
+[R84](../experiments/R84/report.md) Common flips changed mean excess MSE vs zero from −51.751 to +16.319 millionths with frozen decoding.
