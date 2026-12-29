@@ -212,3 +212,5 @@ R77 motivates using the observations within the label-generation process while m
 [R139](../experiments/R139/report.md) Overlap added .00424 bits about the latent state but reduced MSE only .000086. Random partners merited a stronger control.
 
 [R140](../experiments/R140/report.md) Conditional bit advantage uncertain. One imperfect first mask contributed most of the gain.
+
+[R141](../experiments/R141/report.md) Only 4/128 exact anchors at low exposure. Registered contrast uncertain, descriptive association .773.

@@ -21,9 +21,9 @@ def conditional(t,pool,freq):
     return mask
 
 
-def learn(seed):
+def learn(seed,n=1024):
     start = perf_counter()
-    x,y = [data([seed,L],L,n=1024)[0] for L in (4,8)]
+    x,y = [data([seed,L],L,n=n)[0] for L in (4,8)]
     a,b = covariance(x),covariance(y)
     t = spectral(projected(a,b))[0].astype(int)
     setup = perf_counter()-start
@@ -40,15 +40,19 @@ def learn(seed):
         yield seed,f'random{i}',t,rng.integers(2,size=27),setup,perf_counter()-start
 
 
-if __name__=='__main__':
-    locked = [r for seed in range(14000,14032) for r in learn(seed)]
+def execute(filename,first=14000,count=32,n=1024):
+    locked = [r for seed in range(first,first+count) for r in learn(seed,n)]
     laws = population(32)
     y = references(32).transpose(0,2,1).reshape(18,2)
     counts,mult = histogram(16,4)
-    with open(sys.argv[1],'x') as file:
+    with open(filename,'x') as file:
         out = csv.writer(file,lineterminator='\n')
         out.writerow('seed arm marginal full gain H_marg H_full I_marg I_full I_extra setup_s fit_s audit_s T D'.split())
         for seed,arm,t,d,setup,cost in locked:
             start = perf_counter()
             stats = analyze_pair(laws,t,d,16,y,counts,mult)
             out.writerow([seed,arm,*stats,setup,cost,perf_counter()-start,''.join(map(str,t)),''.join(map(str,d))])
+
+
+if __name__=="__main__":
+    execute(sys.argv[1])

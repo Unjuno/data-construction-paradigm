@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R140",
+  "last_completed_experiment": "R141",
   "current_hypotheses": [
-    "R141: stress first-mask reliability under limited source samples"
+    "R142: intervene on anchor quality with identical paired source data"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -141,7 +141,8 @@
     "Joint bit gain .000029 fell below .0005 with hidden drift.",
     "16-view Bayes gain .000278 offset by .000228 extra readout loss. A larger gain at 64 views remains exploratory.",
     "Overlap added .00424 bits about the latent state but reduced MSE only .000086. Random partners merited a stronger control.",
-    "Conditional bit advantage uncertain. One imperfect first mask contributed most of the gain."
+    "Conditional bit advantage uncertain. One imperfect first mask contributed most of the gain.",
+    "Only 4/128 exact anchors at low exposure. Registered contrast uncertain, descriptive association .773."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -175,7 +176,7 @@
     "R139: retaining overlap did not reduce MSE by .0002 for R137 masks."
   ],
   "unresolved_questions": [
-    "R141: stress first-mask reliability under limited source samples"
+    "R142: intervene on anchor quality with identical paired source data"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -196,7 +197,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R141: stress first-mask reliability under limited source samples"
+    "R142: intervene on anchor quality with identical paired source data"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -334,7 +335,8 @@
     "experiments/R137/report.md",
     "experiments/R138/report.md",
     "experiments/R139/report.md",
-    "experiments/R140/report.md"
+    "experiments/R140/report.md",
+    "experiments/R141/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -472,7 +474,8 @@
     "cd experiments/R137 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R138 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R139 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R140 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R140 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R141 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
