@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "E-F: source-only selection and temporal transfer",
-  "last_completed_experiment": "R17",
+  "last_completed_experiment": "R18",
   "current_hypotheses": [
-    "R18: paired law interaction"
+    "R19: short transition samples to exhaustive path aggregates"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -18,7 +18,8 @@
     "Bounded features beat uncorrected spring without observed nonfinite outputs",
     "Pilot selection vs random uncertain and 0/16 wins vs hand prior",
     "Source-only selection beats expected uniform choice but loses to hand bounded",
-    "R17 selected beats hand 23/24 but misses practical threshold"
+    "R17 selected beats hand 23/24 but misses practical threshold",
+    "Hand vs automatic ranking reversed in 30/32 matched pairs"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -29,7 +30,7 @@
     "R17 mean hand minus selected exceeds .002 on decaying correction"
   ],
   "unresolved_questions": [
-    "Does ranking reverse under paired changes of response law?"
+    "How must source observation count scale with duration for rare transitions?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -40,7 +41,7 @@
     "R15 uses a narrow human-defined grammar and known thermal physics"
   ],
   "next_experiments": [
-    "R18: paired law interaction"
+    "R19: short transition samples to exhaustive path aggregates"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -55,7 +56,8 @@
     "experiments/R14/report.md",
     "experiments/R15/report.md",
     "experiments/R16/report.md",
-    "experiments/R17/report.md"
+    "experiments/R17/report.md",
+    "experiments/R18/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -70,7 +72,8 @@
     "cd experiments/R14 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R15 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R16 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R17 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R17 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R18 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
