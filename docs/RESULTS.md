@@ -64,3 +64,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R42](../experiments/R42/report.md) found a reversal under binary labels. [R43](../experiments/R43/report.md) confirmed the value of repeats at matched calibration exposure. [R44](../experiments/R44/report.md) varied the duration of the input observations and quantified the resulting loss of information.
 
 [R45](../experiments/R45/report.md) found nearly lossless counting relative to uncompressed short endpoint streams after removing thinning, with substantial remaining loss relative to longer exposure.
+
+[R46](../experiments/R46/report.md) distinguished double flips from no events. [R47](../experiments/R47/report.md) charged intermediate reads. [R48](../experiments/R48/report.md) found that phase allocation could not restore the advantage at unit read price.
