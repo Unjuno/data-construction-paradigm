@@ -39,7 +39,7 @@ def probe(z, y, n):
     return np.mean((a[64:] @ fit-b[64:])**2)
 
 
-def trial(seed, sources=None):
+def trial(seed, sources=None, extend=None):
     rng = np.random.default_rng(seed)
     x = rng.normal(size=(1600,24))
     assert len(np.unique(x, axis=0)) == len(x)
@@ -48,6 +48,8 @@ def trial(seed, sources=None):
     head = rng.normal(size=(32,8))/np.sqrt(32)
     batches = rng.integers(1024, size=(200,64))
     inputs = {k:v[:1024] for k,v in obs.items()}
+    if extend is not None:
+        extend(inputs, rng)
     inputs['shuffle'] = rng.permutation(inputs['velocity'])
     enc = dict(random=features(x[1024:],w), raw=x[1024:], constant=np.zeros((576,1)))
     for name in sources or inputs:
