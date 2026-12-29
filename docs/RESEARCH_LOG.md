@@ -94,3 +94,5 @@ R77 motivates using the observations within the label-generation process while m
 [R80](../experiments/R80/report.md) Source hit loss selected the original partition 188/192 times. Order deletion may reverse label and transfer rankings.
 
 [R81](../experiments/R81/report.md) Confirmed opposite label and transfer rankings on average. Lowest budget reverses target effect.
+
+[R82](../experiments/R82/report.md) Matched occupancy preserved the reversal between minimum and higher read budgets.

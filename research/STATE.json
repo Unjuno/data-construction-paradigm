@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R81",
+  "last_completed_experiment": "R82",
   "current_hypotheses": [
-    "R82: permute order within count and fold at preserved occupancy"
+    "R83: forced abstention at ratio one against aligned labels and permutation at L=22"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -82,7 +82,8 @@
     "R78 mixed risk fell 7.245e-6 with conditional trajectory labels vs hits. Family advantage uncertain.",
     "R79 empirical path labels reduced mixed target risk 4.164e-6 vs hits, 64 seeds.",
     "R80 selected partitions beat uniform by 27.372e-6 but selected the designed partition 188/192 times.",
-    "R81 deleting order lowered label MSE .000698 but raised target MSE .00005237 on average. Ratio one reversed the target effect."
+    "R81 deleting order lowered label MSE .000698 but raised target MSE .00005237 on average. Ratio one reversed the target effect.",
+    "R82 occupancy-matched permutation improved minimum-budget risk 23.489e-6 but worsened higher-budget mean 70.460e-6."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -103,7 +104,7 @@
     "R74 mean conditional advantage across read regimes with mandatory eight probes"
   ],
   "unresolved_questions": [
-    "Does breaking order alignment at fixed table occupancy harm transfer beyond the minimum read budget?"
+    "Does explicitly abstaining at the minimum read budget transfer to L=22 without corrupting labels?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -124,7 +125,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R82: permute order within count and fold at preserved occupancy"
+    "R83: forced abstention at ratio one against aligned labels and permutation at L=22"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -203,7 +204,8 @@
     "experiments/R78/report.md",
     "experiments/R79/report.md",
     "experiments/R80/report.md",
-    "experiments/R81/report.md"
+    "experiments/R81/report.md",
+    "experiments/R82/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -282,7 +284,8 @@
     "cd experiments/R78 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R79 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R80 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R81 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R81 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R82 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
