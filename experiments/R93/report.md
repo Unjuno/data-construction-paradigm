@@ -1,0 +1,6 @@
+## R93 effect depends on the decoder
+FAIL. With supplied rho, switching from 8 to 4 blocks per episode increased target regret from 1.5254 [1.5235,1.5273] to 1.9151 [1.9103,1.9199] millionths. Frozen decoding improved from 7.5562 to 6.3858. Two-block episodes yielded 3.5557 supplied and 6.6508 frozen. No allocation met the threshold.
+
+Self-audit. All designs spend 320 transitions and 40 blocks. They use respectively 5,10,20 world initializations and 35,30,20 within-world resets for 8,4,2 blocks. Moving between worlds changes both orientation and fault grouping. More independent episodes do not automatically help. A decoder trained on an incorrect mechanism can prefer a different grouping. Next hold pairwise error statistics fixed while changing higher-order dependence.
+
+R25 CPU. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. redistribution.csv .457 s incremental. Conditional error is a squared sigmoid whose log derivative has magnitude at most two. Rounding n log ratios by at most half a step each gives multiplicative exp(n step) envelopes excluding floating point. Checked mass, negative FFT residual and R92 replay. R92 default block length preserved.

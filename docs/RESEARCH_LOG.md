@@ -116,3 +116,5 @@ R77 motivates using the observations within the label-generation process while m
 [R91](../experiments/R91/report.md) Source chose 35 resets and met the L=24 gap constraint. Post-lock target minimum in the menu was 21.
 
 [R92](../experiments/R92/report.md) At 25% common-mode calibration failures, excess MSE rose to 7.5562e−6 frozen and 1.5254e−6 supplied.
+
+[R93](../experiments/R93/report.md) Four blocks per episode helped frozen decoding but hurt supplied decoding at fixed total observations.

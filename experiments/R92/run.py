@@ -9,8 +9,8 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from R90.run import np,law
 
 
-def mechanisms(b):
-    dist = law(b,32//b)
+def mechanisms(b,length=None):
+    dist = law(b,32//b if length is None else length)
     independent,common = [],[]
     for h in range(b+1):
         mass = sum(dist[h,u] for u in range(h+1))
