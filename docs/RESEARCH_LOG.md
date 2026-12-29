@@ -200,3 +200,5 @@ R77 motivates using the observations within the label-generation process while m
 [R133](../experiments/R133/report.md) Raw categorical covariance recovered 86.6% TV on average and exact relation in 15/32 seeds.
 
 [R134](../experiments/R134/report.md) Raw TV retention fell to .094 at L=4 under shared drift. Supplied sign symmetry restored full retention.
+
+[R135](../experiments/R135/report.md) Across scales the learned exclusion retained .9997 TV and recovered the partition in 63/64 seeds.

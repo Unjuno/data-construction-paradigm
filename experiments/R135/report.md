@@ -1,0 +1,6 @@
+## R135 estimating a direction from two scales
+Joint PASS. Mean TV retention .999700 [ .999010,1.000389 ] (nominal 97.5% t, untruncated). Gain over unprojected pool .88247 [.86272,.90222]. Exact R132 partition 63/64 with exact binomial interval [.9044,.9998]. Retention pooled .1172, shuffled sizes .3591, given symmetry 1, random exclusion .1296 and L=8 alone .7873. Estimated bit risk .011517 vs .011512 given symmetry. Descriptive gain over L=8 alone .21244 [.13043,.29445].
+
+Self-audit. No orientation, drift, law, reversal rule or equality primitive entered the learned projection. It uses the known direction of scale change and aligned category identities across scales. Orthogonal projection and permutation-equivariance checks passed. Within-scale clustering is supplied. A strong temporal direction may not be the best predictor with drift hidden. The analytic evaluation uses true bit probabilities and long hit tables. Remove those next.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. multiscale.csv paired setup .472 s across seeds, projection and fit .023 s, L=8-only setup .475 s, all audits .285 s. Each fit gets 196608 training transitions. Controls share the sampled bank except the separate L=8 arm.
