@@ -1,0 +1,6 @@
+## R94 pairwise matching conceals a reversal
+PASS. Under beta noise, four-block supplied gap 2.1941 [2.1886,2.1996] vs eight-block 2.9773 [2.9736,2.9810] millionths. R93 favored eight under the matched common-mode mixture. Transferred mixture decoding under beta gave 2.7525 vs 8.0432. At two blocks both decoders gave 3.5557. Per-episode count total variation at eight was .1010 for low error and .2198 for high.
+
+Self-audit. Beta mixing gives E[P²]=.75e²+.25e matching a quarter shared flips. Fair orientation removes odd sign moments. Through three informative blocks observed probabilities match, but they differ at four. Gauss-Jacobi quadrature independently checked the beta-binomial probabilities, moments and equality boundary. Only the short calibration law changed. The transferred decoder has no beta information. The supplied decoder is a diagnostic comparator. Pairwise statistics alone did not predict the better grouping in this example.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. higher.csv incremental .243 s. Same resources and rounding limits as R93. Next confirm the interaction with independently generated raw episodes.

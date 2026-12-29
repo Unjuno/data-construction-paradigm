@@ -126,3 +126,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R92](../experiments/R92/report.md) At 25% common-mode calibration failures, excess MSE rose to 7.5562e−6 frozen and 1.5254e−6 supplied.
 
 [R93](../experiments/R93/report.md) Four blocks per episode helped frozen decoding but hurt supplied decoding at fixed total observations.
+
+[R94](../experiments/R94/report.md) Matched pairwise error laws preferred different groupings. Beta favored four, mixture eight.

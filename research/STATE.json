@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R93",
+  "last_completed_experiment": "R94",
   "current_hypotheses": [
-    "R94: change higher-order sensor dependence with identical pairwise statistics"
+    "R95: independently simulate raw calibration to confirm the grouping reversal"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -94,7 +94,8 @@
     "Full sign counts strictly improve 32 vs 16 blocks under R87 assumptions by a stochastic map. R89 reversal came from compression.",
     "Source chose 35 resets and met the L=24 gap constraint. Post-lock target minimum in the menu was 21.",
     "At 25% common-mode calibration failures, excess MSE rose to 7.5562e\u22126 frozen and 1.5254e\u22126 supplied.",
-    "Four blocks per episode helped frozen decoding but hurt supplied decoding at fixed total observations."
+    "Four blocks per episode helped frozen decoding but hurt supplied decoding at fixed total observations.",
+    "Matched pairwise error laws preferred different groupings. Beta favored four, mixture eight."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -118,7 +119,7 @@
     "R93: redistributing eight-block episodes to four did not reduce supplied-law risk."
   ],
   "unresolved_questions": [
-    "R94: change higher-order sensor dependence with identical pairwise statistics"
+    "R95: independently simulate raw calibration to confirm the grouping reversal"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -139,7 +140,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R94: change higher-order sensor dependence with identical pairwise statistics"
+    "R95: independently simulate raw calibration to confirm the grouping reversal"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -230,7 +231,8 @@
     "experiments/R90/report.md",
     "experiments/R91/report.md",
     "experiments/R92/report.md",
-    "experiments/R93/report.md"
+    "experiments/R93/report.md",
+    "experiments/R94/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -321,7 +323,8 @@
     "cd experiments/R90 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R91 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R92 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R93 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R93 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R94 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
