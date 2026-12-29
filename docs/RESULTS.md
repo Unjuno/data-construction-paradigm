@@ -33,3 +33,6 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 ## Follow-up on linked sensor supervision
 
 [R06](../experiments/R06/report.md) mapped six sensor targets. [R07](../experiments/R07/report.md) confirmed improved frozen velocity readout after kinetic supervision relative to random and shuffled controls, with raw ridge still superior. [R08](../experiments/R08/report.md) found negative transfer for an orthogonal sensor with the same population label distribution. These are few-shot probes of full initial states. No zero-shot, computational extrapolation or runtime advantage established.
+
+## Nonlinear wave follow-up
+[R09](../experiments/R09/report.md) compares specified heat current composition and 32-shot readout. [R10](../experiments/R10/report.md) and [R11](../experiments/R11/report.md) separately test shuffled and predictable auxiliary controls. Aligned velocity improved specified current error in both. No evidence here for identifying an unspecified sensor or beating direct simulation.

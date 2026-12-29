@@ -9,3 +9,8 @@ Recomputed 600-update medians from curves for R01 history/difference (.09928/.07
 Chose a periodic lattice over additional disc transforms to separate propagation from dissipation and permit an exact overlap control. Frozen probes avoid conflating head reuse with representation transfer. Raw ridge intentionally differs in capacity to test linear sufficiency. Chose independent confirmation after exploratory selection, then a distribution-preserving intervention over more seeds on the same comparison. Protocol commits precede results. See each report for checks, counterexamples and limitations.
 
 Next R09 should hold out an entire heat flux family, separate specification-assisted zero-shot from adaptation, compare frozen and full retraining and vary the coupling law. Check whether a direct analytical predictor dominates. Preserve the long-term computational target separately.
+
+## R09–11 decisions
+The nonlinear spring tests a boundary of R08. Temperature plus velocity beat temperature alone, motivating a matched-label shuffle. Since the shuffle removes predictability, R11 used an equally structured counterfactual. Each primary contrast passed its own registered criterion. These are sequential questions, with no family-wide significance claim. All three archived CSV files reproduced byte for byte. R09 checks and four core tests passed.
+
+R12 candidate: hold out temperature and flux supervision together. Compare predicted mechanical work and thermal exchange across multiple horizons with a simple physics baseline. Separate externally supplied laws from estimated fields. Track full generation and inference costs before efficiency claims.

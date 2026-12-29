@@ -1,0 +1,4 @@
+## R11 predictable auxiliary control
+Use [shared protocol](../R09/README.md) and rotation.csv. PASS. Rotated minus actual .04055 [.03643,.04467]. Actual .23320, counterfactual .27376, heat alone .25896. Rotation performed on training rows only, norm preservation checked.
+
+Self-audit. Both auxiliary signals are predictable and share marginal distributions in population. Rotating the initial mechanical state changes how supervision relates to temperature. This challenges a generic predictability explanation. Individual training difficulty may differ and shared gradients could interfere. This intervention identifies no unique internal mechanism. The counterfactual is an artificial control, not a second observation of the actual trajectory. Specified flux remains directly derivable from the temperature head. Next remove that head and test a sensor requiring multiple latent fields.
