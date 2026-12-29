@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R123",
+  "last_completed_experiment": "R124",
   "current_hypotheses": [
-    "R124: isolate allocation cost with locked channels and varying total budgets"
+    "R125: allocate by normalized short observation uncertainty"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -124,7 +124,8 @@
     "Only 5/32 recovered equality at 256 worlds despite a unique population optimum.",
     "Eight vs two views per world cut MSE by .002834 at fixed 512 observations.",
     "Equality within .000267 of best at 64 but gap .004302 at 256. Reflection obscures drift sign.",
-    "Equal split partner 95 beat best single by only .00001867. Even the oracle partner missed .0003."
+    "Equal split partner 95 beat best single by only .00001867. Even the oracle partner missed .0003.",
+    "At 64 probes source transferred six equality reads vs target optimum 39. Even optimal gain was only .00007534."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -154,7 +155,7 @@
     "R123: complementary equal split did not meet .0003 improvement at 64 probes."
   ],
   "unresolved_questions": [
-    "R124: isolate allocation cost with locked channels and varying total budgets"
+    "R125: allocate by normalized short observation uncertainty"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -175,7 +176,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R124: isolate allocation cost with locked channels and varying total budgets"
+    "R125: allocate by normalized short observation uncertainty"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -296,7 +297,8 @@
     "experiments/R120/report.md",
     "experiments/R121/report.md",
     "experiments/R122/report.md",
-    "experiments/R123/report.md"
+    "experiments/R123/report.md",
+    "experiments/R124/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -417,7 +419,8 @@
     "cd experiments/R120 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R121 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R122 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R123 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R123 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R124 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
