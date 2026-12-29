@@ -1,0 +1,6 @@
+## R152 coherent permutation recovery
+H. At 64 independent unlabeled diagnostic worlds, restoring a shared unknown permutation improves ordinary-head MSE over invariant-head MSE by >.001.
+T. R147 frozen heads, L=32. A uniformly sampled permutation of three count slots applies to every view and diagnostic world. Enumerate six permutations equally. Score each candidate inverse by L=12 empirical smoothed log probability as R148, symmetrized over reversal. Use one triple per auxiliary world. Resolve reversal-equivalent ties by the lowest candidate ID. Simulate 2048 calibration batches per condition and seed, namespace 152, nested 1,8,64,256. Integrate downstream losses exactly per resulting permutation via R146. Compare no correction, informed, invariant. Report center-position accuracy separately from full inversion and per-budget costs. Check reversal equivalence and permutation composition.
+D. Paired seed 95% t lower on invariant minus aligned at 64 >.001 PASS, upper below FAIL else UNCERTAIN.
+C. Reversal may leave latent likelihood invariant without restoring the exact path. Source and deployment frequencies differ. Classification does not guarantee predictive advantage. Shared sensor condition is a strong assumption.
+U. Reused heads, new mechanism, independent diagnostics. Calibration cost amortizable only when sensor persists.
