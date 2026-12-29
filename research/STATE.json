@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R64",
+  "last_completed_experiment": "R65",
   "current_hypotheses": [
-    "R65: soft filtering with learned report distributions"
+    "R66: unknown switch hazard mixture with held-out frequencies"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -65,7 +65,8 @@
     "Unlabeled diagnosis at 128 episodes beats both static methods before charging adaptation",
     "Dedicated diagnosis loses at small deployment groups and beats both fixed methods at 4096",
     "Causal reuse modestly beats prediction averaging under a stable mechanism",
-    "Cumulative hard selection reverses sign under unannounced switches"
+    "Cumulative hard selection reverses sign under unannounced switches",
+    "Soft forecasts help at assumed switch rate but hurt at faster rates"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -82,7 +83,7 @@
     "R64 stable reuse advantage extends to periodic shifts"
   ],
   "unresolved_questions": [
-    "Can soft causal combination beat a fixed average under stochastic mechanism change?"
+    "Can the learner infer observation persistence without receiving the switch rate?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -98,10 +99,11 @@
     "R38\u201340 finite calibration uses exact simulator probabilities as labels",
     "R44 uses known deployment statistics for allocation and changes test exposure with training exposure",
     "R51\u201354 use known priors and read budgets, with transition counts varying by policy",
-    "R59 uses labeled source orientation and supplied long-horizon drift model"
+    "R59 uses labeled source orientation and supplied long-horizon drift model",
+    "R65 two-state filter depends on a supplied hazard; measured gains are small"
   ],
   "next_experiments": [
-    "R65: soft filtering with learned report distributions"
+    "R66: unknown switch hazard mixture with held-out frequencies"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -163,7 +165,8 @@
     "experiments/R61/report.md",
     "experiments/R62/report.md",
     "experiments/R63/report.md",
-    "experiments/R64/report.md"
+    "experiments/R64/report.md",
+    "experiments/R65/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -225,7 +228,8 @@
     "cd experiments/R61 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R62 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R63 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R64 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R64 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R65 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

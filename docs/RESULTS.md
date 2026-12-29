@@ -78,3 +78,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R56](../experiments/R56/report.md) used estimated error at readout. [R57](../experiments/R57/report.md) demonstrated non-identifiability under common errors. [R58](../experiments/R58/report.md) integrated direction and reliability. [R59](../experiments/R59/report.md) transferred empirical direction calibration across durations.
 
 [R60](../experiments/R60/report.md) confirmed a relative ranking reversal under an unseen change in error persistence at matched marginal error.
+
+[R61](../experiments/R61/report.md) diagnosed shifts using unlabeled observations. [R62](../experiments/R62/report.md) charged the extra reads. [R63](../experiments/R63/report.md) reused earlier reports. [R64](../experiments/R64/report.md) showed negative transfer after switches. [R65](../experiments/R65/report.md) tested probabilistic combination and exposed sensitivity to switch frequency.
