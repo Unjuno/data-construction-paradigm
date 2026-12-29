@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R99",
+  "last_completed_experiment": "R100",
   "current_hypotheses": [
-    "R100: generate a mechanism bit from separate unlabelled calibration worlds"
+    "R101: compare decision-oriented and classification-oriented bit thresholds"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -100,7 +100,8 @@
     "Hidden-family adaptation lost to fixed four by 0.5204e\u22126 despite beating fixed eight.",
     "Adaptive choices tied fixed four in all sampled histories. Registered result UNCERTAIN.",
     "All 495 reachable R97 prefix types favored four. No switching benefit within this class.",
-    "At .90 signal accuracy adaptive gain over equally informed fixed actions was 0.040238e\u22126. None at .75."
+    "At .90 signal accuracy adaptive gain over equally informed fixed actions was 0.040238e\u22126. None at .75.",
+    "Constructed bit accuracy .749605 at 64 auxiliary worlds gave no switching gain despite substantial cost."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -122,10 +123,11 @@
     "R88: two sensor blocks per episode at 16 episodes did not reduce regret below 1e\u22126.",
     "R92: 35 resets did not preserve the R91 threshold with 25% common flips across calibration blocks.",
     "R93: redistributing eight-block episodes to four did not reduce supplied-law risk.",
-    "R96: first classify the mechanism then allocate did not beat both fixed groupings."
+    "R96: first classify the mechanism then allocate did not beat both fixed groupings.",
+    "R100: a MAP diagnostic from 64 auxiliary worlds did not induce useful switching."
   ],
   "unresolved_questions": [
-    "R100: generate a mechanism bit from separate unlabelled calibration worlds"
+    "R101: compare decision-oriented and classification-oriented bit thresholds"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -146,7 +148,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R100: generate a mechanism bit from separate unlabelled calibration worlds"
+    "R101: compare decision-oriented and classification-oriented bit thresholds"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -243,7 +245,8 @@
     "experiments/R96/report.md",
     "experiments/R97/report.md",
     "experiments/R98/report.md",
-    "experiments/R99/report.md"
+    "experiments/R99/report.md",
+    "experiments/R100/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -340,7 +343,8 @@
     "cd experiments/R96 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R97 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R98 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R99 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R99 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R100 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
