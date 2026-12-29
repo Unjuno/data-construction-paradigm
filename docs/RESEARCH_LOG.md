@@ -55,3 +55,5 @@ R45 isolated thinning from exposure. Over 71% of short raw observations contain 
 An intermediate state improved prediction under a fixed transition count, but the gain vanished at unit marginal read cost even after optimizing both allocation grids. To test a different sufficiency boundary, branch to first passage in a walk with hidden drift. This changes the target from endpoint parity to a path-dependent event. The specified enumeration remains exponential with an efficient independent reference.
 
 R49 verifies a path-dependent long observation using independent exact references. The endpoint sufficiency argument requires an order law. Next hold the pair increments fixed and change only hidden ordering.
+
+R50 separates the information needed for first passage from equal endpoint data. The absolute ambiguity shrinks on the size grid. Compare its importance to drift estimation noise before assuming intermediate measurements deserve budget.

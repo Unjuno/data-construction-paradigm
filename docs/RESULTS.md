@@ -68,3 +68,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R46](../experiments/R46/report.md) distinguished double flips from no events. [R47](../experiments/R47/report.md) charged intermediate reads. [R48](../experiments/R48/report.md) found that phase allocation could not restore the advantage at unit read price.
 
 [R49](../experiments/R49/report.md) introduced a first-passage target. For IID unit steps short endpoints recover the full up-count estimate, while a single first step per trajectory performed poorly at the largest horizon.
+
+[R50](../experiments/R50/report.md) gives an ordering counterexample with identical even-time paths and different odd-barrier passage probabilities.
