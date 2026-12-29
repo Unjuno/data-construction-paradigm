@@ -1,0 +1,6 @@
+## R142 paired anchor intervention
+H. Flipping four randomly selected entries of a supplied R132 anchor increases the MSE advantage of the conditional partner over a random partner.
+T. 64 fresh seeds 14200–14263 with independent RNG namespace for all views and interventions to avoid overlap with R141 seeds. R140 with 128 worlds per size. Per seed use identical covariance, frequencies and 16 random partner masks for both anchors. Supply exact R132 partition or flip four uniformly sampled distinct cells. Recompute local conditional partition in both. Include a frozen clean partner with the altered anchor to isolate re-fitting. Evaluate full paired-count risk and information at L=32. Check four flips and identical controls.
+D. Paired seed 95% t lower above zero for altered minus clean random-minus-local MSE advantage PASS, upper below FAIL else UNCERTAIN. Refit vs frozen descriptive.
+C. Damaged anchors create room for arbitrary partners. Compare to random partners using difference in differences. Uniform flips differ from natural mistakes. Exact anchor supplied only in this diagnostic.
+U. Fixed law, paired sampling and analytic readout bounds. No discovery claim for the assigned anchor.
