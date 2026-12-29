@@ -176,3 +176,5 @@ R77 motivates using the observations within the label-generation process while m
 [R121](../experiments/R121/report.md) Eight vs two views per world cut MSE by .002834 at fixed 512 observations.
 
 [R122](../experiments/R122/report.md) Equality within .000267 of best at 64 but gap .004302 at 256. Reflection obscures drift sign.
+
+[R123](../experiments/R123/report.md) Equal split partner 95 beat best single by only .00001867. Even the oracle partner missed .0003.
