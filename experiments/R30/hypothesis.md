@@ -1,0 +1,6 @@
+## R30 active phase diversity
+H. Two complementary start phases with two bits each beat one four-bit counter for two-step observations under hidden fixed phase.
+T. R26 worlds and aligned target, b=2,4,8,16 and n=16,64,256,1024. Compare 64n transitions on original phase vs half allocated to each phase. A shifted reset skips one primitive transition per shifted trial, charged inside the budget. Use floor(32n/(b+1)) shifted trials, floor(32n/b) original. Known shift toggles alignment without revealing phase. Split counters saturate at 3, each accepting events independently with constant probability .125. Controls: same split without shift at matched trial counts, and pooled four-bit R26 counter across both batches. Record effective transitions, mixed likelihoods conditional on shared phase, and law-known risks.
+D. At n=1024 b=2 original four-bit minus complementary split MSE > .002 PASS, below FAIL, UNCERTAIN within 1e-10 or residual >1e-9. Secondary diagnostics only.
+C. Two small counters may erase rate information. Pooled improvement may come from thinning or extra selectivity. Known phase control does not imply unknown-law discovery.
+U. Fixed model and analytical prior. Excludes reset hardware and clock memory. No sampling seeds.
