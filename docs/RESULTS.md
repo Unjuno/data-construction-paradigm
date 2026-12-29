@@ -180,3 +180,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R119](../experiments/R119/report.md) All 32 paired seeds selected equality, shuffled 0. Registered t decision uncertain for identical outcomes.
 
 [R120](../experiments/R120/report.md) Only 5/32 recovered equality at 256 worlds despite a unique population optimum.
+
+[R121](../experiments/R121/report.md) Eight vs two views per world cut MSE by .002834 at fixed 512 observations.
