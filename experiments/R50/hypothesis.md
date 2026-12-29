@@ -1,0 +1,6 @@
+## R50 endpoint-identical ordering intervention
+H. With pair sums fixed, ordering changes long first passage for odd barriers but leaves even-barrier passage unchanged.
+T. L=4,8,16,32,64; n=L². R49 drift grid. Generate independent pairs with up counts 0,1,2 under Binomial(2,p). Sort mixed pairs either up-first or down-first throughout the world. Start at zero and align every reset to a pair boundary. Compute terminal reach probabilities at barriers L−1 and L by integer recurrence, verify by exhaustive weighted pair sequences at L=4. Compare short endpoint laws including at all even times. Average over uniform k and order. Report irreducible probability MSE if k is supplied but order is hidden and only even endpoints are visible.
+D. At L=32 mean signed odd-barrier advantage of up-first > .01 and every even-barrier difference exactly zero PASS, otherwise FAIL. UNCERTAIN within 1e-10 of threshold or verification failure.
+C. Effect may shrink with scale. Exact cancellation for even barriers reflects parity and alignment. Independent pairs only; not a lower bound for other observations.
+U. Deterministic exact finite sums. Scope is an information counterexample, not a computational lower bound.
