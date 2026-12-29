@@ -110,3 +110,5 @@ R77 motivates using the observations within the label-generation process while m
 [R88](../experiments/R88/report.md) Independent paired resets reduced regret to 2.2982e−6 at 16 episodes but missed the 1e−6 threshold.
 
 [R89](../experiments/R89/report.md) Four blocks met the threshold at 0.285342e−6. Disjoint comparison regret rose again at 32 vs 16 blocks.
+
+[R90](../experiments/R90/report.md) Full sign counts strictly improve 32 vs 16 blocks under R87 assumptions by a stochastic map. R89 reversal came from compression.
