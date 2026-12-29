@@ -1,0 +1,6 @@
+## R130 support expansion helps interior at a cost
+PASS. Two minus 17 at .3 was .008840 [.008649,.009031]. At off-grid .27, two .034902 vs 17 .026389. At endpoints, error increased from .037411 to .038435 and .010319 to .012553. Generic halfway shrinkage .025979 at .3 vs .024965 for 17. At .15 and .45 halfway shrinkage did slightly better. Largest 17 vs 33 seed difference averaged over sizes .000188.
+
+Self-audit. Common latent persistence is integrated after multiplying conditional probe likelihoods. No new intermediate hit labels entered any prediction. The four-step likelihood happens to be affine in persistence, while a long hitting probability need not be. Both prior support and weighting change. This result concerns interpolation within one family. It does not establish identification of a different mechanism. Two-point posterior and R129 endpoint replay passed.
+
+R25 CPU. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. support.csv grid zero denotes shrinkage. Training replay 7.518 s, cached prediction .020,.021,.065,.001 s for two,17,33,shrink respectively, audit 11.961 s. Shared cached two-point lookup benefits shrinkage. No additional acquired data.

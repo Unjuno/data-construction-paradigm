@@ -190,3 +190,5 @@ R77 motivates using the observations within the label-generation process while m
 [R128](../experiments/R128/report.md) Sampled short outcomes reduced total MSE by .004473 at 1936 and 2304 steps vs frozen short estimates.
 
 [R129](../experiments/R129/report.md) The affine gain reversed at all three unseen strengths. At .3 affine lost by .007090.
+
+[R130](../experiments/R130/report.md) Grid interpolation reduced MSE .008840 at rho=.3 but hurt both endpoints.
