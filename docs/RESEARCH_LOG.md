@@ -30,3 +30,6 @@ R20 separates primitive exposure from what is retained. The remaining bit-budget
 Separating transmitted bits from internal memory exposed clipping as a source of reversal. After optimizing a streaming counter on known conditional distributions, removed rate labels from selection by pairing independent views. Next remove the oracle decoder. Keep the prior and analytic baselines for evaluation only.
 
 R24 showed near-oracle average risk with a law-specific proxy. R25 will examine identifiability when reset one-step observations hide dependence between successive events.
+
+## R25–28
+The independent-flip assumption in R24 motivated a law pair indistinguishable from reset observations. Synchronization was a hidden condition for short endpoint success. R27 sensitivity to externally imposed window scaling led to R28. The latter separates limiting risks but leaves finite-size corrections open. All probabilities refer to synthetic switch processes with efficient exact recurrence.

@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R27",
+  "last_completed_experiment": "R28",
   "current_hypotheses": [
-    "R28: square-root windows and limiting risks"
+    "R29: separate offset contamination and IID cancellation"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -28,7 +28,8 @@
     "Paired decoder improves over shuffled by .00923 with supplied scaling",
     "One-step resets cannot resolve pair dependence even with exact rate",
     "Longer windows reduce risk when hidden phase confounds two-step observations",
-    "Paired interval advantage uncertain; fixed lengths lost to proportional scaling"
+    "Paired interval advantage uncertain; fixed lengths lost to proportional scaling",
+    "Square-root windows surpass proportional at two largest tested horizons, with shared sublinear limit"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -39,7 +40,7 @@
     "R17 mean hand minus selected exceeds .002 on decaying correction"
   ],
   "unresolved_questions": [
-    "Does growing sublinear block size preserve rate information while resolving phase?"
+    "Which finite-size corrections control the reversal across window scales?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -49,10 +50,11 @@
     "R15 uses a narrow human-defined grammar and known thermal physics",
     "R19 supplies the transition family and has an efficient exact alternative given the rate",
     "R23 removes hidden rates from selection only. Evaluation uses an oracle decoder.",
-    "R24 assumes independent flips and supplied scaling in its proxy"
+    "R24 assumes independent flips and supplied scaling in its proxy",
+    "R25\u201328 depend on designed reset protocols, fixed priors and known likelihoods"
   ],
   "next_experiments": [
-    "R28: square-root windows and limiting risks"
+    "R29: separate offset contamination and IID cancellation"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -77,7 +79,8 @@
     "experiments/R24/report.md",
     "experiments/R25/report.md",
     "experiments/R26/report.md",
-    "experiments/R27/report.md"
+    "experiments/R27/report.md",
+    "experiments/R28/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -102,7 +105,8 @@
     "cd experiments/R24 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R25 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R26 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R27 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R27 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R28 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
