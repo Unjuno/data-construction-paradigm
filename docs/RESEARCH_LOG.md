@@ -81,3 +81,6 @@ The dominant gain at fixed reads came from more reliable direction estimates. Co
 R72 budget mismatch suggests matching reads per target step across sizes. L=4 lacks the 64 reads needed for the full gate at low relative exposure. Use L=8 as a design source with sufficient support; avoid extrapolating an infeasible policy.
 
 The large R73 contrast was driven by a weak transfer baseline under limited reads. Compare a budget-matched static policy learned from the same source and a no-probe baseline next.
+
+## R74–76
+Mandatory probes made the low-budget gate uncompetitive. Unlike the original gate, the revised menu can select no probes. Its advantage survived finite validation at 4096 examples but not conclusively at 256. Remove the privileged short probability labels next. Keep known-model decoding separate from empirical policy selection.
