@@ -1,0 +1,6 @@
+## R12 wave-only transfer
+PASS. Passive minus learned linear-feature error .29901 [.28789,.31013] at six steps. Mean errors passive .29932, uncorrected spring .00375, learned linear .00031, cubic .00007. At 24 steps linear .00077 and cubic .00019. See pilot.csv. Exact simulation supplies reference labels. No runtime claim.
+
+Self-audit. Only one-step mechanical labels enter fitting. Initial temperature remains visible to the supplied solver. A shared site rule, known drag, heat balance, drift and diffusion provide most of the structure. This tests transfer through composition, not learning those laws. Whole independent scenes, no normalization or test selection. A strong approximate physics reference already accounts for much of the gain. Next challenge the polynomial response outside the training amplitude range.
+
+Cloud Xeon Platinum 8573C CPU, Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0. From this directory run OPENBLAS_NUM_THREADS=1 python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. Timings in seconds. Generation shared per seed includes input draws and source simulation. Fit shared across horizons per method, reference shared per seed and horizon. Do not sum repeated shared costs. Passive and spring need no source training. Checks recover the linear law and compare rollouts with the R09 simulator.

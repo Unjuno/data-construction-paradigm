@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
-  "current_phase": "D: specified operator composition and adaptation",
-  "last_completed_experiment": "R11",
+  "current_phase": "D-F: transfer from short mechanical observations to thermal currents",
+  "last_completed_experiment": "R12",
   "current_hypotheses": [
-    "R12: test multi-field transfer without direct temperature supervision"
+    "R13: does cubic transfer survive amplitude shift?"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -12,7 +12,8 @@
     "Orthogonal energy hurt velocity readout relative to random",
     "Pilot joint improves specified flux vs heat",
     "Joint beats row-shuffled velocity on specified flux",
-    "True velocity beats predictable rotated control by .04055 in specified current MSE"
+    "True velocity beats predictable rotated control by .04055 in specified current MSE",
+    "One-step velocity labels suffice with supplied thermal physics to beat passive diffusion"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -29,7 +30,7 @@
     "R09\u201311: supplied flux is a direct difference of predicted temperatures. One nonlinear law."
   ],
   "next_experiments": [
-    "R12: test multi-field transfer without direct temperature supervision"
+    "R13: does cubic transfer survive amplitude shift?"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -38,7 +39,8 @@
     "experiments/R08/report.md",
     "experiments/R09/report.md",
     "experiments/R10/report.md",
-    "experiments/R11/report.md"
+    "experiments/R11/report.md",
+    "experiments/R12/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -47,7 +49,8 @@
     "cd experiments/R08 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R09 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R10 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R11 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R11 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R12 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
