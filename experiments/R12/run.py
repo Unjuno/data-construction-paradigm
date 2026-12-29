@@ -14,6 +14,8 @@ def features(q,v,mode):
         cols += [left**3,right**3]
     elif mode == "bounded":
         cols += [d/np.hypot(1, d) for d in (left, right)]
+    elif callable(mode):
+        cols += [mode(left), mode(right)]
     return np.stack(cols,axis=-1)
 
 

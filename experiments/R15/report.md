@@ -1,0 +1,5 @@
+## R15 exploratory search
+UNCERTAIN. Random minus selected .01729 [−.00014,.03472]. At 4x selected .00101 vs random .01830, spring .01098 and linear .01871. Selected won 11/16 vs random but 0/16 vs R14 bounded. Selected ratio 9 times and atan 7. Search took .17349 s across 16 pools, excluding scene generation and target evaluation. A standalone random draw needs one fit vs 12. search_s and pool columns are shared within seed.
+
+Self-audit. The only selection input is one-step validation velocity loss on separate scenes. Test currents computed after choice. Products of local mechanical features and learned coefficients drive the supplied solver. Search explores a narrow human grammar. Losing to the hand prior challenges any superiority claim. A single random comparator adds avoidable variance. Next integrate over uniform candidate choice after locking selection.
+Cloud CPU and dependencies as R12. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. Archived search.csv contains all losses and zero-based best indices.
