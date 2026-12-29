@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R90",
+  "last_completed_experiment": "R91",
   "current_hypotheses": [
-    "R91: choose minimum reset count under limited short calibration and verify on another size"
+    "R92: evaluate unseen dependence across sensor resets"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -91,7 +91,8 @@
     "Under independent fair orientations, unlabelled common flip rates .05 and .50 are indistinguishable with 29.1802e\u22126 Bayes gap.",
     "Independent paired resets reduced regret to 2.2982e\u22126 at 16 episodes but missed the 1e\u22126 threshold.",
     "Four blocks met the threshold at 0.285342e\u22126. Disjoint comparison regret rose again at 32 vs 16 blocks.",
-    "Full sign counts strictly improve 32 vs 16 blocks under R87 assumptions by a stochastic map. R89 reversal came from compression."
+    "Full sign counts strictly improve 32 vs 16 blocks under R87 assumptions by a stochastic map. R89 reversal came from compression.",
+    "Source chose 35 resets and met the L=24 gap constraint. Post-lock target minimum in the menu was 21."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -113,7 +114,7 @@
     "R88: two sensor blocks per episode at 16 episodes did not reduce regret below 1e\u22126."
   ],
   "unresolved_questions": [
-    "R91: choose minimum reset count under limited short calibration and verify on another size"
+    "R92: evaluate unseen dependence across sensor resets"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -134,7 +135,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R91: choose minimum reset count under limited short calibration and verify on another size"
+    "R92: evaluate unseen dependence across sensor resets"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -222,7 +223,8 @@
     "experiments/R87/report.md",
     "experiments/R88/report.md",
     "experiments/R89/report.md",
-    "experiments/R90/report.md"
+    "experiments/R90/report.md",
+    "experiments/R91/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -310,7 +312,8 @@
     "cd experiments/R87 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R88 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R89 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R90 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R90 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R91 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

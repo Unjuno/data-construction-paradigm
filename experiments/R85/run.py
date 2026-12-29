@@ -25,14 +25,14 @@ def fit(order,reports):
     return n,mistakes,(mistakes+1)/(n+2)
 
 
-def curve(r,opt,data):
+def curve(r,opt,data,L=22):
     # On common flips every nonempty report set is unanimous.
     # For h>0 the excess over the supplied posterior is (estimate-error)^2.
     from R84.run import split
-    B = 484*r
-    ev = Common(22,B,data,True)
+    B = L*L*r
+    ev = Common(L,B,data,True)
     best = ev.assess(opt)[0]
-    frozen = Common(22,B,data,False).assess(opt)[0]
+    frozen = Common(L,B,data,False).assess(opt)[0]
     zero = ev.assess((0,0,0))[0]
     a,b,q = opt
     weight = penalty = 0.

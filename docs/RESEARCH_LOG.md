@@ -112,3 +112,5 @@ R77 motivates using the observations within the label-generation process while m
 [R89](../experiments/R89/report.md) Four blocks met the threshold at 0.285342e−6. Disjoint comparison regret rose again at 32 vs 16 blocks.
 
 [R90](../experiments/R90/report.md) Full sign counts strictly improve 32 vs 16 blocks under R87 assumptions by a stochastic map. R89 reversal came from compression.
+
+[R91](../experiments/R91/report.md) Source chose 35 resets and met the L=24 gap constraint. Post-lock target minimum in the menu was 21.
