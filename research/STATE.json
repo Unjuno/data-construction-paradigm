@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R100",
+  "last_completed_experiment": "R101",
   "current_hypotheses": [
-    "R101: compare decision-oriented and classification-oriented bit thresholds"
+    "R102: paired independent confirmation of the constructed diagnostic"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -101,7 +101,8 @@
     "Adaptive choices tied fixed four in all sampled histories. Registered result UNCERTAIN.",
     "All 495 reachable R97 prefix types favored four. No switching benefit within this class.",
     "At .90 signal accuracy adaptive gain over equally informed fixed actions was 0.040238e\u22126. None at .75.",
-    "Constructed bit accuracy .749605 at 64 auxiliary worlds gave no switching gain despite substantial cost."
+    "Constructed bit accuracy .749605 at 64 auxiliary worlds gave no switching gain despite substantial cost.",
+    "Threshold \u22121.25 lowered accuracy to .663 but reduced target regret by 4.420e\u22129 over zero threshold."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -127,7 +128,7 @@
     "R100: a MAP diagnostic from 64 auxiliary worlds did not induce useful switching."
   ],
   "unresolved_questions": [
-    "R101: compare decision-oriented and classification-oriented bit thresholds"
+    "R102: paired independent confirmation of the constructed diagnostic"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -148,7 +149,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R101: compare decision-oriented and classification-oriented bit thresholds"
+    "R102: paired independent confirmation of the constructed diagnostic"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -246,7 +247,8 @@
     "experiments/R97/report.md",
     "experiments/R98/report.md",
     "experiments/R99/report.md",
-    "experiments/R100/report.md"
+    "experiments/R100/report.md",
+    "experiments/R101/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -344,7 +346,8 @@
     "cd experiments/R97 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R98 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R99 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R100 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R100 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R101 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

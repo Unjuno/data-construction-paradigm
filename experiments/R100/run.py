@@ -7,7 +7,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from R98.run import np,distribution,risk,normalized,source
 
 
-def channel(n):
+def channel(n,threshold=0):
     v = distribution(8,1)[1].reshape(-1,2,2).mean(2)
     score = np.log(v[:,1]/v[:,0])
     assert abs(v.max(1).sum()/2-(.5+abs(v[:,1]-v[:,0]).sum()/4))<1e-12
@@ -19,7 +19,8 @@ def channel(n):
         size = next_fast_len(length)
         prob = irfft(rfft(hist,size)**n,size)[:length]
         assert abs(prob.sum()-1)<1e-10 and abs(prob[prob<0].sum())<1e-10
-        tie = -n*ids.min()
+        tie = threshold-n*ids.min()
+        assert 0<=tie<len(prob)
         out.append(prob[tie+1:].sum()+prob[tie]/2)
     return np.array(out)
 

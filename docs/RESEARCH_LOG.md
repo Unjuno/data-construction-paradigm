@@ -132,3 +132,5 @@ R77 motivates using the observations within the label-generation process while m
 [R99](../experiments/R99/report.md) At .90 signal accuracy adaptive gain over equally informed fixed actions was 0.040238e−6. None at .75.
 
 [R100](../experiments/R100/report.md) Constructed bit accuracy .749605 at 64 auxiliary worlds gave no switching gain despite substantial cost.
+
+[R101](../experiments/R101/report.md) Threshold −1.25 lowered accuracy to .663 but reduced target regret by 4.420e−9 over zero threshold.
