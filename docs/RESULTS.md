@@ -200,3 +200,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R129](../experiments/R129/report.md) The affine gain reversed at all three unseen strengths. At .3 affine lost by .007090.
 
 [R130](../experiments/R130/report.md) Grid interpolation reduced MSE .008840 at rho=.3 but hurt both endpoints.
+
+[R131](../experiments/R131/report.md) Identical four-step laws yield .022221 irreducible hit MSE at L=32. Six-step TV .194921.
