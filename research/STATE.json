@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R51",
+  "last_completed_experiment": "R52",
   "current_hypotheses": [
-    "R52: adaptive stopping on first mixed pair"
+    "R53: noisy orientation reports"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -52,7 +52,8 @@
     "Optimizing both allocation grids did not restore the charged midpoint advantage",
     "Short endpoints preserve IID up-count estimates for first passage",
     "Order changes odd-barrier passage while even-time paths agree exactly",
-    "One full pair helps; eight probes best on tested grid at all sizes"
+    "One full pair helps; eight probes best on tested grid at all sizes",
+    "First-hit saves reads and beats fixed seven with a small absolute gain"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -68,7 +69,7 @@
     "R48 reallocation restores joint advantage at unit read cost"
   ],
   "unresolved_questions": [
-    "Does stopping after order resolution improve over the best fixed allocation?"
+    "How much orientation noise reverses the first-hit gain?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -85,7 +86,7 @@
     "R44 uses known deployment statistics for allocation and changes test exposure with training exposure"
   ],
   "next_experiments": [
-    "R52: adaptive stopping on first mixed pair"
+    "R53: noisy orientation reports"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -134,7 +135,8 @@
     "experiments/R48/report.md",
     "experiments/R49/report.md",
     "experiments/R50/report.md",
-    "experiments/R51/report.md"
+    "experiments/R51/report.md",
+    "experiments/R52/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -183,7 +185,8 @@
     "cd experiments/R48 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R49 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R50 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R51 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R51 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R52 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
