@@ -1,0 +1,6 @@
+## R140 within-cell binary construction
+H. Learning a separate binary partition inside each temporal-bit cell beats both the excluded direction and the expected random partner for full contingency-table prediction.
+T. Fresh seeds 14000–14031, R135 two-scale discovery exposure and R139 deployment. Freeze T. In each T cell use the pooled distinct-view covariance of residual one-hot vectors (subtract the pooled conditional category frequency when that cell occurs, zero outside). Threshold the leading eigenvector at zero within each cell to form one partner mask. Compare D, 16 iid fair random masks per seed averaged without selection, and T duplicate. Log masks, entropy, information, full and marginal risks, compute cost. Verify residualization against direct feature transforms. No target outcomes for selection.
+D. Joint PASS if both paired 97.5% t lower bounds for comparator minus learned full risk above zero, FAIL if either upper below zero, otherwise UNCERTAIN.
+C. Residual variance may track drift variation that has little value at target size. Orientation of the two local masks affects marginal totals but not contingency information. Random benchmark estimates expected performance only.
+U. New training draws, fixed prior, analytic deployment bound. No fitted test readout.
