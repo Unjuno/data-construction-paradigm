@@ -1,0 +1,6 @@
+## R134 shared drift displaces temporal structure
+Joint PASS. Raw L=8 minus L=4 TV fraction .62253 [.48055,.76450]. Even minus raw at four .90618 [.88183,.93053]. Raw retention .09382,.71635,.99459 at 4,8,16. Projected retention 1 throughout. L=4 raw bit covariance decomposed into .011659 drift and .000115 within-drift law, versus .000000032 and .009027 projected. L=8 raw is below R133's estimate, indicating sampling instability. The population L=4 leading vector is odd with a zero central component. Population sign masks may depend on numerical tie breaking. Primary results use empirical draws.
+
+Self-audit. Sign reversal preserves both laws while reversing drift. Supplied even projection eliminates the odd direction. This is a designed intervention. It may be harmful when signed drift matters. Checks cover reflection, projection, covariance and variance decomposition. Next remove the supplied reversal and use changes across source sizes to estimate a nuisance direction.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. competition.csv shared generation and fitting .809 s, audit .380 s. Seed −1 is population. 196608 source transitions per size per seed. Source covariance components use true state only in the audit.
