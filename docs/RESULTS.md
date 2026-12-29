@@ -230,3 +230,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R144](../experiments/R144/report.md) Shifted excluded minus local MSE .001580. Small mean phase change did not establish individual stability.
 
 [R145](../experiments/R145/report.md) Mean absolute phase cost .000797 exceeded the small signed .000111, with 19 losses and 13 gains.
+
+[R146](../experiments/R146/report.md) Triple scrambling raised local MSE .006931, of which .005646 was conditional risk increase for the fixed summary. Reversal cost zero.
