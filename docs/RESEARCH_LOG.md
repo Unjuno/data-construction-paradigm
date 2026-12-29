@@ -150,3 +150,5 @@ R77 motivates using the observations within the label-generation process while m
 [R108](../experiments/R108/report.md) Source dispersion estimated exponent .99965 and cut long-horizon MSE by .001746 vs short outcome grid.
 
 [R109](../experiments/R109/report.md) Fixed 256-step budget reversed R108. Dispersion scaling lost to constant by .004399 MSE.
+
+[R110](../experiments/R110/report.md) Split reliability correction beat raw by .003189 MSE at 256 steps and left .000282 excess vs supplied posterior.

@@ -1,0 +1,6 @@
+## R110 replicated observation correction
+PASS. Raw minus corrected MSE .003189 [.002899,.003479]. Raw .036684, hand and frozen .061730, corrected .033494, constant .039214 and supplied posterior .033213. Remaining excess .000282 [.000195,.000369]. Corrected MAE .15523 vs posterior .15620. The posterior optimizes squared loss, not absolute loss.
+
+Self-audit. Conditional independence gives E[half1 times half2 | m]=m². The fitted mean C .416071 is near the population 5/12. Under symmetric drift, reliability is the covariance of Lm and measured scaled displacement divided by measured variance. This is linear shrinkage and does not compute hit probabilities. Constant scaling canceled after standardization, confirming the gain requires size dependence. Half recombination, independent R109 data replay, moment and frozen feature checks passed. Size law and noise relation were supplied. Next infer both from paired observations.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. corrected.csv shared generation 2.943 s, fitting .803 s, test .612 s, prediction .205 s, reference .246 s. Same 256 reset transitions per test world as R109. No added label paths or inference reads.
