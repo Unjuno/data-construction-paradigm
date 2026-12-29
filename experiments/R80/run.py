@@ -13,10 +13,10 @@ def partitions(ids):
         yield width,1,3*(j//width)+order
 
 
-def select():
+def select(first=8000):
     rows = []
     keys = np.arange(195).reshape(65,3)
-    for seed in range(8000,8032):
+    for seed in range(first,first+32):
         rng = np.random.default_rng(seed)
         paths = np.random.default_rng([seed,80])
         for r in RATIOS:
@@ -41,12 +41,12 @@ def select():
     return rows
 
 
-if __name__=='__main__':
-    locked = select()
+def execute(filename,first=8000):
+    locked = select(first)
     data = reference(18)
     ev = {r:Evaluator(18,324*r,data) for r in RATIOS}
     memo = {}
-    with open(sys.argv[1],'x') as f:
+    with open(filename,'x') as f:
         out = csv.writer(f,lineterminator='\n')
         out.writerow('seed ratio width keep chosen early late threshold loss missing label_error score shared_s search_s fit_s target transitions audit_s'.split())
         for row in locked:
@@ -55,3 +55,7 @@ if __name__=='__main__':
             if (r,opt) not in memo:
                 memo[r,opt] = ev[r].assess(opt)
             out.writerow([*row,*memo[r,opt],perf_counter()-start])
+
+
+if __name__=="__main__":
+    execute(sys.argv[1])

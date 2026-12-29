@@ -92,3 +92,5 @@ R77 motivates using the observations within the label-generation process while m
 [R79](../experiments/R79/report.md) Empirical bins improved mixed target risk vs binary by 4.164e−6.
 
 [R80](../experiments/R80/report.md) Source hit loss selected the original partition 188/192 times. Order deletion may reverse label and transfer rankings.
+
+[R81](../experiments/R81/report.md) Confirmed opposite label and transfer rankings on average. Lowest budget reverses target effect.
