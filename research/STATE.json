@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R84",
+  "last_completed_experiment": "R85",
   "current_hypotheses": [
-    "R85: calibrate confidence using short labeled episodes without a supplied error law"
+    "R86: choose decoder using unlabelled disagreement and a known marginal"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -85,7 +85,8 @@
     "R81 deleting order lowered label MSE .000698 but raised target MSE .00005237 on average. Ratio one reversed the target effect.",
     "R82 occupancy-matched permutation improved minimum-budget risk 23.489e-6 but worsened higher-budget mean 70.460e-6.",
     "Forced zero probes improved risk by 12.044e\u22126 at L=22 and matched the source population choice.",
-    "Common flips changed mean excess MSE vs zero from \u221251.751 to +16.319 millionths with frozen decoding."
+    "Common flips changed mean excess MSE vs zero from \u221251.751 to +16.319 millionths with frozen decoding.",
+    "64 trusted short examples improved common-flip risk vs zero by 7.797e\u22126, with losses on two seeds."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -106,7 +107,7 @@
     "R74 mean conditional advantage across read regimes with mandatory eight probes"
   ],
   "unresolved_questions": [
-    "R85: calibrate confidence using short labeled episodes without a supplied error law"
+    "R86: choose decoder using unlabelled disagreement and a known marginal"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -127,7 +128,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R85: calibrate confidence using short labeled episodes without a supplied error law"
+    "R86: choose decoder using unlabelled disagreement and a known marginal"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -209,7 +210,8 @@
     "experiments/R81/report.md",
     "experiments/R82/report.md",
     "experiments/R83/report.md",
-    "experiments/R84/report.md"
+    "experiments/R84/report.md",
+    "experiments/R85/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -291,7 +293,8 @@
     "cd experiments/R81 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R82 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R83 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R84 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R84 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R85 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
