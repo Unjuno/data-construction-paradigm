@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R135",
+  "last_completed_experiment": "R136",
   "current_hypotheses": [
-    "R136: transfer discovered masks through a learned short-only readout"
+    "R137: hide drift and compare joint encoding against either component"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -136,7 +136,8 @@
     "A change relation preserves full six-step TV and reduces ambiguity by .010709. Population covariance selected its complement.",
     "Raw categorical covariance recovered 86.6% TV on average and exact relation in 15/32 seeds.",
     "Raw TV retention fell to .094 at L=4 under shared drift. Supplied sign symmetry restored full retention.",
-    "Across scales the learned exclusion retained .9997 TV and recovered the partition in 63/64 seeds."
+    "Across scales the learned exclusion retained .9997 TV and recovered the partition in 63/64 seeds.",
+    "Without target hit tables, learned bit cut transfer MSE by .009864 vs pool given drift and orientation."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -168,7 +169,7 @@
     "R129: affine extrapolation failed at unseen persistence .3."
   ],
   "unresolved_questions": [
-    "R136: transfer discovered masks through a learned short-only readout"
+    "R137: hide drift and compare joint encoding against either component"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -189,7 +190,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R136: transfer discovered masks through a learned short-only readout"
+    "R137: hide drift and compare joint encoding against either component"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -322,7 +323,8 @@
     "experiments/R132/report.md",
     "experiments/R133/report.md",
     "experiments/R134/report.md",
-    "experiments/R135/report.md"
+    "experiments/R135/report.md",
+    "experiments/R136/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -455,7 +457,8 @@
     "cd experiments/R132 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R133 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R134 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R135 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R135 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R136 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

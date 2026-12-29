@@ -210,3 +210,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R134](../experiments/R134/report.md) Raw TV retention fell to .094 at L=4 under shared drift. Supplied sign symmetry restored full retention.
 
 [R135](../experiments/R135/report.md) Across scales the learned exclusion retained .9997 TV and recovered the partition in 63/64 seeds.
+
+[R136](../experiments/R136/report.md) Without target hit tables, learned bit cut transfer MSE by .009864 vs pool given drift and orientation.
