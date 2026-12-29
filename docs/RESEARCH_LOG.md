@@ -33,3 +33,5 @@ R24 showed near-oracle average risk with a law-specific proxy. R25 will examine 
 
 ## R25–28
 The independent-flip assumption in R24 motivated a law pair indistinguishable from reset observations. Synchronization was a hidden condition for short endpoint success. R27 sensitivity to externally imposed window scaling led to R28. The latter separates limiting risks but leaves finite-size corrections open. All probabilities refer to synthetic switch processes with efficient exact recurrence.
+
+R29 contributions preserved their signs in both orders. Law-specific corrections cannot be deployed. R30 will test paired phase choices without access to the law.

@@ -50,3 +50,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R24](../experiments/R24/report.md) removed the oracle decoder from fitting using an explicitly designed probability-generating-function proxy.
 
 [R25](../experiments/R25/report.md) derived the reset ambiguity floor. [R26](../experiments/R26/report.md) exposed hidden-phase sensitivity. [R27](../experiments/R27/report.md) paired selection was uncertain. [R28](../experiments/R28/report.md) found a scale-dependent reversal and derived limiting counter distributions.
+
+[R29](../experiments/R29/report.md) decomposed the observed reversal into offset and IID grouping costs using law-specific diagnostic interventions.
