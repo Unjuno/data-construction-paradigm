@@ -84,3 +84,5 @@ The large R73 contrast was driven by a weak transfer baseline under limited read
 
 ## R74–76
 Mandatory probes made the low-budget gate uncompetitive. Unlike the original gate, the revised menu can select no probes. Its advantage survived finite validation at 4096 examples but not conclusively at 256. Remove the privileged short probability labels next. Keep known-model decoding separate from empirical policy selection.
+
+R77 motivates using the observations within the label-generation process while maintaining one independently drawn path per world. Distinguish extra readout and combinatorial integration costs from extra simulation.

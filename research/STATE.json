@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R76",
+  "last_completed_experiment": "R77",
   "current_hypotheses": [
-    "R77: empirical validation using realized short first passage"
+    "R78: conditional hit label from observed short paths"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -77,7 +77,8 @@
     "Matching source reads per target step reduced regret at L=20",
     "Matched static selection beat the mandatory gate on average, driven by low exposure",
     "Mixed family with abstention beats equally sized static search by 4.68e-6 at new size",
-    "Finite validation at 4096 short examples retains small mixed advantage; 256 inconclusive"
+    "Finite validation at 4096 short examples retains small mixed advantage; 256 inconclusive",
+    "Mixed gain uncertain with single binary outcomes despite positive exact-label contrast"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -98,7 +99,7 @@
     "R74 mean conditional advantage across read regimes with mandatory eight probes"
   ],
   "unresolved_questions": [
-    "Does empirical gate selection survive one realized source outcome per world?"
+    "Can compressing a generated label path to sufficient observed statistics reduce validation noise?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -119,7 +120,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R77: empirical validation using realized short first passage"
+    "R78: conditional hit label from observed short paths"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -193,7 +194,8 @@
     "experiments/R73/report.md",
     "experiments/R74/report.md",
     "experiments/R75/report.md",
-    "experiments/R76/report.md"
+    "experiments/R76/report.md",
+    "experiments/R77/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -267,7 +269,8 @@
     "cd experiments/R73 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R74 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R75 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R76 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R76 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R77 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

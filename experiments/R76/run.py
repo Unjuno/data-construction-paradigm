@@ -25,7 +25,7 @@ def cumulative(x):
     return np.pad(x.cumsum(0),((1,0),(0,0)))
 
 
-def validate(rng,B,N=4096):
+def validate(rng,B,N=4096,return_predictions=False):
     p,t = world(8)
     index = rng.integers(9,size=N)
     order = rng.integers(2,size=N)
@@ -45,7 +45,9 @@ def validate(rng,B,N=4096):
         j = prefix+tail[32-d]
         a,b = mu[d][j].T
         pred = b+q[h[d],u[d]]*(a-b)
-        loss[d] = (pred-truth)**2
+        loss[d] = pred if return_predictions else (pred-truth)**2
+    if return_predictions:
+        return loss,lead,p[index],order,truth
     return loss,lead
 
 

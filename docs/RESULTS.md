@@ -92,3 +92,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R73](../experiments/R73/report.md) found that matching reads per target step reduced mean regret at a new size, mainly by stopping early on small budgets.
 
 [R74](../experiments/R74/report.md) found the mandatory-depth gate lost to a stronger baseline. [R75](../experiments/R75/report.md) added abstention and matched candidate counts. [R76](../experiments/R76/report.md) retained a small positive mean advantage with finite short validation using exact probability labels.
+
+[R77](../experiments/R77/report.md) replaced exact probabilities with single-path hit labels and found the mixed policy advantage uncertain.

@@ -1,0 +1,8 @@
+## R77 realized short outcomes
+UNCERTAIN. With one binary outcome per world, fixed minus mixed mean risk was −1.053e−6 [−4.678e−6,2.573e−6]. Exact validation on the same worlds gave +3.964e−6 [3.205e−6,4.724e−6]. Mean risk increased by 1.416e−5 for fixed and 1.917e−5 for mixed after replacing probability labels. This does not establish superiority for either family with binary labels.
+
+For fixed world and prediction, expected squared loss on a fresh hit adds t(1−t) to the loss against the hit probability t. This penalty cancels in expectation across candidates but finite validation rankings remain noisy. Source quality may depend on what is retained from the generated trajectory.
+
+Self-audit. A common independent 64-step path supplies the label to all candidates. Drift and order are simulator parameters excluded from binary scoring. The predictors themselves still use the known short and long laws. Check frequencies for 50000 samples at each of 18 drift/order settings (seed 777) agreed within five standard errors. Default R76 losses replayed against the prediction interface. Next integrate over compatible trajectories given their observable counts.
+
+R25 environment. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. events.csv lists shared reads, label steps, source scores and target costs. Across seeds and ratios 5.94 s shared source validation generation, 1.36 s simulated labels, .611 s candidate scoring and 14.81 s memoized target audit excluding target reference setup. Times for shared operations repeated in rows. Exact labels do not require the sampled label path.
