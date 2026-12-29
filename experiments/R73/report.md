@@ -1,0 +1,5 @@
+## R73 exposure matching
+PASS. Matching the source read-to-duration ratio lowered mean target MSE by .0000798877 vs always transferring threshold three. Target-aware optima matched in five of six conditions. At ratio four the matched threshold was one vs target optimum two, with regret .000000966. No observed adverse ratios. Ratios 1–3 favored stopping at eight regardless of reports.
+
+Self-audit. Much of the gain comes from avoiding too many probes under a small budget. A simple fixed eight may be competitive. The reference used exact source probabilities under the same supplied noise model. Choices locked before target evaluations. Integer and probability-flow checks passed. Matched selection evaluates six source grids rather than one. The diagnostic target grid is not needed to deploy the rule.
+R25 environment. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. matched.csv stores timing shared within grids and references shared within sizes. No sampling seeds.

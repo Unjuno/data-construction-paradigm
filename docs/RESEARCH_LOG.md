@@ -79,3 +79,5 @@ R67 distinguishes direction, mechanism and time-scale evidence. Increasing probe
 The dominant gain at fixed reads came from more reliable direction estimates. Conditional stopping improved on all tested static depths. The threshold chosen from L=4 was optimal on the previously studied sizes, with constant reads per target time step. Hold out a new size and vary the measurement scaling to challenge that linkage.
 
 R72 budget mismatch suggests matching reads per target step across sizes. L=4 lacks the 64 reads needed for the full gate at low relative exposure. Use L=8 as a design source with sufficient support; avoid extrapolating an infeasible policy.
+
+The large R73 contrast was driven by a weak transfer baseline under limited reads. Compare a budget-matched static policy learned from the same source and a no-probe baseline next.

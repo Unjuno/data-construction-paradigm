@@ -88,3 +88,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R68](../experiments/R68/report.md) compared probe depths under fixed reads. [R69](../experiments/R69/report.md) and [R70](../experiments/R70/report.md) evaluated conditional acquisition against a complete static grid. [R71](../experiments/R71/report.md) selected the same threshold from the small process.
 
 [R72](../experiments/R72/report.md) found that the transferred gate lost to immediate stopping at reduced read exposure on an unused size.
+
+[R73](../experiments/R73/report.md) found that matching reads per target step reduced mean regret at a new size, mainly by stopping early on small budgets.
