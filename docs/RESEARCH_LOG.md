@@ -134,3 +134,5 @@ R77 motivates using the observations within the label-generation process while m
 [R100](../experiments/R100/report.md) Constructed bit accuracy .749605 at 64 auxiliary worlds gave no switching gain despite substantial cost.
 
 [R101](../experiments/R101/report.md) Threshold −1.25 lowered accuracy to .663 but reduced target regret by 4.420e−9 over zero threshold.
+
+[R102](../experiments/R102/report.md) Independent diagnostic histories confirmed accuracy loss .08796 and MSE reduction 3.686e−9 with frozen thresholds.
