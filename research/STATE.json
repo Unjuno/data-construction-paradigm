@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R74",
+  "last_completed_experiment": "R75",
   "current_hypotheses": [
-    "R75: equal candidate counts including no probes, held-out L=18"
+    "R76: finite source policy selection"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -75,7 +75,8 @@
     "Source L=4 and historical larger sizes selected the same conditional threshold",
     "Held-out threshold 3 loses at reduced reads but wins at matched exposure",
     "Matching source reads per target step reduced regret at L=20",
-    "Matched static selection beat the mandatory gate on average, driven by low exposure"
+    "Matched static selection beat the mandatory gate on average, driven by low exposure",
+    "Mixed family with abstention beats equally sized static search by 4.68e-6 at new size"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -95,7 +96,7 @@
     "R74 mandatory eight-probe gate beats matched static depth across ratios"
   ],
   "unresolved_questions": [
-    "Can adaptive search retain a gain when zero probes and matched candidate counts are allowed?"
+    "Can finite short data resolve candidate quality differences?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -115,7 +116,7 @@
     "R65 two-state filter depends on a supplied hazard; measured gains are small"
   ],
   "next_experiments": [
-    "R75: equal candidate counts including no probes, held-out L=18"
+    "R76: finite source policy selection"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -187,7 +188,8 @@
     "experiments/R71/report.md",
     "experiments/R72/report.md",
     "experiments/R73/report.md",
-    "experiments/R74/report.md"
+    "experiments/R74/report.md",
+    "experiments/R75/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -259,7 +261,8 @@
     "cd experiments/R71 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R72 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R73 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R74 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R74 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R75 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
