@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R91",
+  "last_completed_experiment": "R92",
   "current_hypotheses": [
-    "R92: evaluate unseen dependence across sensor resets"
+    "R93: reallocate the same 40 blocks across independent episodes"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -92,7 +92,8 @@
     "Independent paired resets reduced regret to 2.2982e\u22126 at 16 episodes but missed the 1e\u22126 threshold.",
     "Four blocks met the threshold at 0.285342e\u22126. Disjoint comparison regret rose again at 32 vs 16 blocks.",
     "Full sign counts strictly improve 32 vs 16 blocks under R87 assumptions by a stochastic map. R89 reversal came from compression.",
-    "Source chose 35 resets and met the L=24 gap constraint. Post-lock target minimum in the menu was 21."
+    "Source chose 35 resets and met the L=24 gap constraint. Post-lock target minimum in the menu was 21.",
+    "At 25% common-mode calibration failures, excess MSE rose to 7.5562e\u22126 frozen and 1.5254e\u22126 supplied."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -111,10 +112,11 @@
     "R67 count and lead exceed twice the mechanism information of lead alone",
     "R74 mandatory eight-probe gate beats matched static depth across ratios",
     "R74 mean conditional advantage across read regimes with mandatory eight probes",
-    "R88: two sensor blocks per episode at 16 episodes did not reduce regret below 1e\u22126."
+    "R88: two sensor blocks per episode at 16 episodes did not reduce regret below 1e\u22126.",
+    "R92: 35 resets did not preserve the R91 threshold with 25% common flips across calibration blocks."
   ],
   "unresolved_questions": [
-    "R92: evaluate unseen dependence across sensor resets"
+    "R93: reallocate the same 40 blocks across independent episodes"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -135,7 +137,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R92: evaluate unseen dependence across sensor resets"
+    "R93: reallocate the same 40 blocks across independent episodes"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -224,7 +226,8 @@
     "experiments/R88/report.md",
     "experiments/R89/report.md",
     "experiments/R90/report.md",
-    "experiments/R91/report.md"
+    "experiments/R91/report.md",
+    "experiments/R92/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -313,7 +316,8 @@
     "cd experiments/R88 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R89 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R90 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R91 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R91 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R92 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
