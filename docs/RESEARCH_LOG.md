@@ -154,3 +154,5 @@ R77 motivates using the observations within the label-generation process while m
 [R110](../experiments/R110/report.md) Split reliability correction beat raw by .003189 MSE at 256 steps and left .000282 excess vs supplied posterior.
 
 [R111](../experiments/R111/report.md) Learned moment exponents −2.005 and .015 met the .0005 noninferiority margin at L=32.
+
+[R112](../experiments/R112/report.md) Same aggregate, different source partition: parity cut MSE by .003393 at half copying. No-copy interval includes zero.

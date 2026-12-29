@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R111",
+  "last_completed_experiment": "R112",
   "current_hypotheses": [
-    "R112: identical aggregate observations with cross-half copies"
+    "R113: infer partitions from unlabelled scrambled pair dependencies"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -112,7 +112,8 @@
     "Source dispersion estimated exponent .99965 and cut long-horizon MSE by .001746 vs short outcome grid.",
     "Fixed 256-step budget reversed R108. Dispersion scaling lost to constant by .004399 MSE.",
     "Split reliability correction beat raw by .003189 MSE at 256 steps and left .000282 excess vs supplied posterior.",
-    "Learned moment exponents \u22122.005 and .015 met the .0005 noninferiority margin at L=32."
+    "Learned moment exponents \u22122.005 and .015 met the .0005 noninferiority margin at L=32.",
+    "Same aggregate, different source partition: parity cut MSE by .003393 at half copying. No-copy interval includes zero."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -140,7 +141,7 @@
     "R109: dispersion scaling failed at fixed 256-step observation count."
   ],
   "unresolved_questions": [
-    "R112: identical aggregate observations with cross-half copies"
+    "R113: infer partitions from unlabelled scrambled pair dependencies"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -161,7 +162,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R112: identical aggregate observations with cross-half copies"
+    "R113: infer partitions from unlabelled scrambled pair dependencies"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -270,7 +271,8 @@
     "experiments/R108/report.md",
     "experiments/R109/report.md",
     "experiments/R110/report.md",
-    "experiments/R111/report.md"
+    "experiments/R111/report.md",
+    "experiments/R112/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -379,7 +381,8 @@
     "cd experiments/R108 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R109 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R110 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R111 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R111 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R112 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
