@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R125",
+  "last_completed_experiment": "R126",
   "current_hypotheses": [
-    "R126: transfer short outcome contrasts with deployment likelihoods"
+    "R127: extrapolate hit tables and separate decoder error from allocation regret"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -126,7 +126,8 @@
     "Equality within .000267 of best at 64 but gap .004302 at 256. Reflection obscures drift sign.",
     "Equal split partner 95 beat best single by only .00001867. Even the oracle partner missed .0003.",
     "At 64 probes source transferred six equality reads vs target optimum 39. Even optimal gain was only .00007534.",
-    "Normalized variance improved over source by .002884 at 64 but lost to half split and reversed at 256."
+    "Normalized variance improved over source by .002884 at 64 but lost to half split and reversed at 256.",
+    "Short labels with deployment observations lost to normalized allocation in 14/16 cells."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -153,10 +154,11 @@
     "R103: selected threshold lost to zero at 10% collection-level mismatch.",
     "R109: dispersion scaling failed at fixed 256-step observation count.",
     "R120: 256 worlds gave 5/32 exact recoveries, below 75 percent.",
-    "R123: complementary equal split did not meet .0003 improvement at 64 probes."
+    "R123: complementary equal split did not meet .0003 improvement at 64 probes.",
+    "R126: L=8 probability scores increased mean deployment MSE by .000270 vs normalized selection."
   ],
   "unresolved_questions": [
-    "R126: transfer short outcome contrasts with deployment likelihoods"
+    "R127: extrapolate hit tables and separate decoder error from allocation regret"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -177,7 +179,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R126: transfer short outcome contrasts with deployment likelihoods"
+    "R127: extrapolate hit tables and separate decoder error from allocation regret"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -300,7 +302,8 @@
     "experiments/R122/report.md",
     "experiments/R123/report.md",
     "experiments/R124/report.md",
-    "experiments/R125/report.md"
+    "experiments/R125/report.md",
+    "experiments/R126/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -423,7 +426,8 @@
     "cd experiments/R122 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R123 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R124 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R125 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R125 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R126 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

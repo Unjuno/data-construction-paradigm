@@ -190,3 +190,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R124](../experiments/R124/report.md) At 64 probes source transferred six equality reads vs target optimum 39. Even optimal gain was only .00007534.
 
 [R125](../experiments/R125/report.md) Normalized variance improved over source by .002884 at 64 but lost to half split and reversed at 256.
+
+[R126](../experiments/R126/report.md) Short labels with deployment observations lost to normalized allocation in 14/16 cells.
