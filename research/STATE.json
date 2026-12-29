@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "D-F: transfer from short mechanical observations to thermal currents",
-  "last_completed_experiment": "R13",
+  "last_completed_experiment": "R14",
   "current_hypotheses": [
-    "R14: bounded residual control against uncorrected spring"
+    "R15: select using one-step velocities alone"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -14,7 +14,8 @@
     "Joint beats row-shuffled velocity on specified flux",
     "True velocity beats predictable rotated control by .04055 in specified current MSE",
     "One-step velocity labels suffice with supplied thermal physics to beat passive diffusion",
-    "Cubic transfer fails at 4x with 3381 nonfinite scenes out of 12288"
+    "Cubic transfer fails at 4x with 3381 nonfinite scenes out of 12288",
+    "Bounded features beat uncorrected spring without observed nonfinite outputs"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -23,7 +24,7 @@
     "Cubic advantage survives fourfold mechanical amplitude shift"
   ],
   "unresolved_questions": [
-    "Can bounded mechanical features prevent rare rollout failures?"
+    "Can source-only selection recover stable thermal transfer?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -33,7 +34,7 @@
     "R12\u201313 supply all thermal physics and local topology"
   ],
   "next_experiments": [
-    "R14: bounded residual control against uncorrected spring"
+    "R15: select using one-step velocities alone"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -44,7 +45,8 @@
     "experiments/R10/report.md",
     "experiments/R11/report.md",
     "experiments/R12/report.md",
-    "experiments/R13/report.md"
+    "experiments/R13/report.md",
+    "experiments/R14/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -55,7 +57,8 @@
     "cd experiments/R10 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R11 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R12 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R13 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R13 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R14 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

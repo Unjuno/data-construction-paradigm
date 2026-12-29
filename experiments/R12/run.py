@@ -12,6 +12,8 @@ def features(q,v,mode):
     cols = [v,left,right]
     if mode == 'cubic':
         cols += [left**3,right**3]
+    elif mode == "bounded":
+        cols += [d/np.hypot(1, d) for d in (left, right)]
     return np.stack(cols,axis=-1)
 
 
