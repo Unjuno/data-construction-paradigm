@@ -46,3 +46,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R20](../experiments/R20/report.md) finds higher Bayes risk after temporal grouping at fixed transition count and verifies numerical sums by simulation.
 
 [R21](../experiments/R21/report.md) found a reversal under four-bit clipping. [R22](../experiments/R22/report.md) tested streaming counters. [R23](../experiments/R23/report.md) showed that paired observations helped source-only selection with a known decoder.
+
+[R24](../experiments/R24/report.md) removed the oracle decoder from fitting using an explicitly designed probability-generating-function proxy.
