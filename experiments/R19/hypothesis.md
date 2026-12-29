@@ -1,0 +1,6 @@
+## R19 exploratory computational observation
+H. On a binary-switch world with rare flips, scaling short observation count with horizon transfers better than fixed exposure to the terminal occupation probability.
+T. 32 independent seeds 1900–1931 fixed. For each n=4,8,12,16,20,64,256,1024, draw integer k uniformly from 1..8 and set hidden flip probability k/(8n). Start at zero. Observe independent one-step flips from zero. Fit Bernoulli MLE with nested samples 64 vs 64n, propagate through supplied two-state law. Compare zero and prior mean probability plug-in. No terminal labels or k during fitting. Score absolute probability error. Verify truth using integer count recurrence for all n and explicit exhaustive weighted binary path enumeration for n<=20, caching by (n,k). Record costs.
+D. Paired fixed minus scaled absolute error at 1024, two-sided 95% t interval lower > .05 PASS, upper < .05 FAIL else UNCERTAIN. Remaining horizons descriptive.
+C. Increased sample budget, known transition symmetry, prior and numerical cancellation can explain gains. Direct enumeration is intentionally expensive. Efficient exact recurrence exists.
+U. One distribution of rates, 32 draws per horizon. Aggregate prediction is approximate. Distinguish oracle access from sampling, fixed exposure from scaling, exact fractions from floating estimates.
