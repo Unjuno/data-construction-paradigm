@@ -204,3 +204,5 @@ R77 motivates using the observations within the label-generation process while m
 [R135](../experiments/R135/report.md) Across scales the learned exclusion retained .9997 TV and recovered the partition in 63/64 seeds.
 
 [R136](../experiments/R136/report.md) Without target hit tables, learned bit cut transfer MSE by .009864 vs pool given drift and orientation.
+
+[R137](../experiments/R137/report.md) Joint bit gain .000029 fell below .0005 with hidden drift.
