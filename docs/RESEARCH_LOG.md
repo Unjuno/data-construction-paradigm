@@ -168,3 +168,5 @@ R77 motivates using the observations within the label-generation process while m
 [R117](../experiments/R117/report.md) Independent two-step resets cannot reveal persistence. Equal-prior ambiguity at L=32 is .016084 even given drift and order.
 
 [R118](../experiments/R118/report.md) Eight four-step equality bits removed 62.35% of isolated-reset ambiguity with drift and order given.
+
+[R119](../experiments/R119/report.md) All 32 paired seeds selected equality, shuffled 0. Registered t decision uncertain for identical outcomes.
