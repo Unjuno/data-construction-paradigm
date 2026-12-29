@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R24",
+  "last_completed_experiment": "R25",
   "current_hypotheses": [
-    "R25: paired-flip counterexample and two-step sensor"
+    "R26: hidden sensor phase at fixed aligned target"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -25,7 +25,8 @@
     "Four-bit quantile favors flip counts but clipping reverses order",
     "Source information counter lowers risk over clipping, close to constant thinning",
     "Paired source MI selection beats shuffled in 31/32 seeds using oracle readout",
-    "Paired decoder improves over shuffled by .00923 with supplied scaling"
+    "Paired decoder improves over shuffled by .00923 with supplied scaling",
+    "One-step resets cannot resolve pair dependence even with exact rate"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -36,7 +37,7 @@
     "R17 mean hand minus selected exceeds .002 on decaying correction"
   ],
   "unresolved_questions": [
-    "How does unobserved temporal dependence limit transfer from reset samples?"
+    "How strongly does two-step transfer depend on reset phase?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -49,7 +50,7 @@
     "R24 assumes independent flips and supplied scaling in its proxy"
   ],
   "next_experiments": [
-    "R25: paired-flip counterexample and two-step sensor"
+    "R26: hidden sensor phase at fixed aligned target"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -71,7 +72,8 @@
     "experiments/R21/report.md",
     "experiments/R22/report.md",
     "experiments/R23/report.md",
-    "experiments/R24/report.md"
+    "experiments/R24/report.md",
+    "experiments/R25/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -93,7 +95,8 @@
     "cd experiments/R21 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R22 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R23 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R24 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R24 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R25 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
