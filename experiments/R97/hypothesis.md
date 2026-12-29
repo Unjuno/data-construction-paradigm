@@ -1,0 +1,6 @@
+## R97 direct continuation risk
+H. Starting with four four-block worlds and choosing the remaining 24 blocks by expected posterior variance improves on fixed four.
+T. R96 balanced simulator, seeds 9700–9731. Prefix four independent four-block worlds. Decide between six four-block and three eight-block worlds using a separate simulated bank of 4096 continuations per state per action from seed 9799. For a prefix posterior w and likelihood vector v, use posterior variance averaged over the uniform state bank with importance weight 4(w dot v)/sum(v). Cache identical prefix count histograms or batch calculations. Freeze bank before evaluation. Compare always four and always eight after identical prefix and random continuation. Track planning and deployment costs, branch rates and R91 scaled risk.
+D. Fixed four minus adaptive seed 95% t interval strictly positive PASS, strictly negative FAIL, otherwise UNCERTAIN. Deterministic identical actions imply UNCERTAIN.
+C. Fixed four may dominate posterior risk throughout. Finite planning noise could lead to false switches. World count differs despite 320 matched transitions.
+U. Model-based search with known four-state prior. Test intervals conditional on one frozen planning bank.
