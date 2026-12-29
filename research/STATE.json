@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R39",
+  "last_completed_experiment": "R40",
   "current_hypotheses": [
-    "R40: integrate finite calibration risk for R38 codes"
+    "R41: shrink full readout toward learned coarse partition"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -40,7 +40,8 @@
     "At 4096 source pairs independent phase reduced binary risk by .00396",
     "Removing phase helps terminal but harms original-phase transfer in frozen-code audit",
     "Fresh selections and 64 labels confirm opposite terminal and original-phase effects",
-    "Equal exposure yields two opposite shared optima. Swapping exposure reverses preference"
+    "Equal exposure yields two opposite shared optima. Swapping exposure reverses preference",
+    "At 64 terminal labels coarse wins but full wins at 128. Occupied-bin variance dominates excess"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -53,7 +54,7 @@
     "R34 paired-MI binary partition beats flag at 10% redraw"
   ],
   "unresolved_questions": [
-    "When does a higher-resolution readout offset finite calibration cost?"
+    "Can grouping-based shrinkage combine fine and coarse benefits with limited labels?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -65,10 +66,11 @@
     "R23 removes hidden rates from selection only. Evaluation uses an oracle decoder.",
     "R24 assumes independent flips and supplied scaling in its proxy",
     "R25\u201328 depend on designed reset protocols, fixed priors and known likelihoods",
-    "R34\u201335 use exact source pair probabilities and oracle readouts"
+    "R34\u201335 use exact source pair probabilities and oracle readouts",
+    "R38\u201340 finite calibration uses exact simulator probabilities as labels"
   ],
   "next_experiments": [
-    "R40: integrate finite calibration risk for R38 codes"
+    "R41: shrink full readout toward learned coarse partition"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -105,7 +107,8 @@
     "experiments/R36/report.md",
     "experiments/R37/report.md",
     "experiments/R38/report.md",
-    "experiments/R39/report.md"
+    "experiments/R39/report.md",
+    "experiments/R40/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -142,7 +145,8 @@
     "cd experiments/R36 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R37 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R38 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R39 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R39 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R40 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

@@ -56,3 +56,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R30](../experiments/R30/report.md) shifted one observation batch. [R31](../experiments/R31/report.md) isolated joint presence. [R32](../experiments/R32/report.md) and [R33](../experiments/R33/report.md) found a failure under imperfect repetition. [R34](../experiments/R34/report.md) paired MI preferred a single phase at low redraw. [R35](../experiments/R35/report.md) recovered target-optimal codes on the tested grid by independently pairing phases.
 
 [R36](../experiments/R36/report.md) independently confirmed improved binary selection from empirical pairs with unshared phase. Decoder risk is still model-based.
+
+[R37](../experiments/R37/report.md) and [R38](../experiments/R38/report.md) found opposing transfer effects. [R39](../experiments/R39/report.md) exposed symmetry-related optima. [R40](../experiments/R40/report.md) separated calibration variance from intrinsic risk and observed ranking changes between 64 and 128 labels.

@@ -40,3 +40,6 @@ R29 contributions preserved their signs in both orders. Law-specific corrections
 Charging shift cost revealed that splitting helps mainly for short intervals. Coarsening fixed observations isolated a useful joint flag, then imperfect repetition overturned the result. The paired-search failure led to a controlled intervention on what source views share. R35 improved low-redraw risk with identical single-view distributions. Next verify finite-sample selection before extending to new laws or tasks.
 
 R36 replicated the pairing effect with empirical source pairs. For the next transfer matrix, freeze these same codes before testing targets with different dependence on phase.
+
+## R37–40
+A useful pairing for one target can suppress signal for another. The asymmetry survived finite readout learning and reversed with exposure. Integrating over calibration revealed that variance within populated codes accounts for most of the excess error of a fine readout at 64 labels. Test learned grouping as an estimator rather than deleting the full code.
