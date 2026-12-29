@@ -158,3 +158,5 @@ R77 motivates using the observations within the label-generation process while m
 [R112](../experiments/R112/report.md) Same aggregate, different source partition: parity cut MSE by .003393 at half copying. No-copy interval includes zero.
 
 [R113](../experiments/R113/report.md) Unlabeled matching recovered all half-copy edges. Parity minus learned MSE .000906 but MAE reversed descriptively.
+
+[R114](../experiments/R114/report.md) Fixed-layout matching improved MSE but worsened MAE. Changing source layouts reversed its MSE advantage until re-matched.
