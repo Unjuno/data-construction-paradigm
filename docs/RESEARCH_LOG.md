@@ -160,3 +160,5 @@ R77 motivates using the observations within the label-generation process while m
 [R113](../experiments/R113/report.md) Unlabeled matching recovered all half-copy edges. Parity minus learned MSE .000906 but MAE reversed descriptively.
 
 [R114](../experiments/R114/report.md) Fixed-layout matching improved MSE but worsened MAE. Changing source layouts reversed its MSE advantage until re-matched.
+
+[R115](../experiments/R115/report.md) Exact aggregate audit retained the MAE reversal. Learned partition predictions were closer to posterior means and farther from medians.
