@@ -1,0 +1,6 @@
+## R59 empirical short-episode calibration
+PASS. Known mean minus learned risk .00000129814 [.00000129181,.00000130448]. Mean risk learned .004540138, learned lead-only .004540358, estimated mean plug-in .004541436, known-prior integrated .004540073. This small advantage is conditional on the shared noise mixture and instrumented source labels. R58 controls replayed.
+
+Self-audit. Counts and signed leads are sufficient for this fixed-depth direction likelihood. At fixed h, source drift affects the frequency of h, not the direction-label conditional, because noise and direction are independent of drift. The supplied long drift posterior and target function remain essential. No passage labels are fitted. The setup encodes a constant noise rate per episode. Next change only the persistence of errors while preserving single-report error.
+
+Per seed 32768 episodes of eight two-read probes represent 524288 state reads plus 32768 orientation labels. Generation uses binomial sufficient statistics. Across 32 seeds generation .213 s, training all empirical models .0224 s, excluding validation and long model setup. No speed claim. R25 CPU environment, OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. learned.csv repeats costs per seed across all methods and errors.

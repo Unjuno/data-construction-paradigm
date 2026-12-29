@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R58",
+  "last_completed_experiment": "R59",
   "current_hypotheses": [
-    "R59: empirical direction readout from short episodes"
+    "R60: held-out report-level noise redraw preserving marginal error"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -59,7 +59,8 @@
     "Calibrated L=4 selection improves mean L=32 risk by 6.04e-7 given true decoder noise",
     "Selected policy retains small average edge under estimated decoding, with high near-chance excess",
     "Common errors leave fair duplicate laws invariant and can make probing harmful",
-    "Integrating a noise prior beat .05 assumption, small gain beyond mean-rate plug-in"
+    "Integrating a noise prior beat .05 assumption, small gain beyond mean-rate plug-in",
+    "Empirical short direction readout beat mean-rate model under persistent episode noise"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -75,7 +76,7 @@
     "R48 reallocation restores joint advantage at unit read cost"
   ],
   "unresolved_questions": [
-    "Can labeled short order examples learn a noise-agnostic readout for first passage?"
+    "Does learned direction transfer reverse when noise is redrawn for each report?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -90,10 +91,11 @@
     "R34\u201335 use exact source pair probabilities and oracle readouts",
     "R38\u201340 finite calibration uses exact simulator probabilities as labels",
     "R44 uses known deployment statistics for allocation and changes test exposure with training exposure",
-    "R51\u201354 use known priors and read budgets, with transition counts varying by policy"
+    "R51\u201354 use known priors and read budgets, with transition counts varying by policy",
+    "R59 uses labeled source orientation and supplied long-horizon drift model"
   ],
   "next_experiments": [
-    "R59: empirical direction readout from short episodes"
+    "R60: held-out report-level noise redraw preserving marginal error"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -149,7 +151,8 @@
     "experiments/R55/report.md",
     "experiments/R56/report.md",
     "experiments/R57/report.md",
-    "experiments/R58/report.md"
+    "experiments/R58/report.md",
+    "experiments/R59/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -205,7 +208,8 @@
     "cd experiments/R55 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R56 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R57 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R58 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R58 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R59 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

@@ -74,3 +74,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R51](../experiments/R51/report.md) priced sparse order reads. [R52](../experiments/R52/report.md) stopped at the first mixed pair. [R53](../experiments/R53/report.md) showed that small report errors can reverse its advantage. [R54](../experiments/R54/report.md) tested waiting for a two-report lead.
 
 [R55](../experiments/R55/report.md) calibrated short-horizon policy selection from unlabeled duplicate reports, with a small mean advantage under a privileged deployment decoder.
+
+[R56](../experiments/R56/report.md) used estimated error at readout. [R57](../experiments/R57/report.md) demonstrated non-identifiability under common errors. [R58](../experiments/R58/report.md) integrated direction and reliability. [R59](../experiments/R59/report.md) transferred empirical direction calibration across durations.

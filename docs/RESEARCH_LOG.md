@@ -62,3 +62,6 @@ R50 separates the information needed for first passage from equal endpoint data.
 A sparse order observation resolved ambiguity, but further observations compete with estimating drift. First-hit stopping worked in the noiseless process and lost at 5% report noise. Waiting for a lead of two restored a small gain in this regime. The posterior readout uses known dynamics. Next test whether short observations can calibrate the observation policy when report accuracy is not supplied.
 
 The R55 search transferred at known deployment noise, but estimates near chance confused fixed eight with zero probing. Remove privileged noise at deployment before attributing practical value to acquisition changes.
+
+## R56–59
+Shared error made same-event duplicate calibration unreliable. Reports across independent events with persistent direction support likelihood integration. Empirical calibration on short labeled episodes nearly matched the known-prior result under a shared noise-generating process. Test whether matching marginal noise suffices when its persistence changes.
