@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R67",
+  "last_completed_experiment": "R68",
   "current_hypotheses": [
-    "R68: fixed-read tradeoff between mechanism information and terminal prediction"
+    "R69: two-stage acquisition based on early direction evidence"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -68,7 +68,8 @@
     "Cumulative hard selection reverses sign under unannounced switches",
     "Soft forecasts help at assumed switch rate but hurt at faster rates",
     "Evidence mixture gain below threshold at held-out rates",
-    "Count has negligible standalone mechanism MI yet helps interpret signed lead"
+    "Count has negligible standalone mechanism MI yet helps interpret signed lead",
+    "At fixed reads 32 probes beat eight despite higher drift uncertainty"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -87,7 +88,7 @@
     "R67 count and lead exceed twice the mechanism information of lead alone"
   ],
   "unresolved_questions": [
-    "Do deeper probes lower first-passage risk when endpoint reads must be sacrificed?"
+    "Does conditional acquisition beat static depths without mechanism metadata?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -107,7 +108,7 @@
     "R65 two-state filter depends on a supplied hazard; measured gains are small"
   ],
   "next_experiments": [
-    "R68: fixed-read tradeoff between mechanism information and terminal prediction"
+    "R69: two-stage acquisition based on early direction evidence"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -172,7 +173,8 @@
     "experiments/R64/report.md",
     "experiments/R65/report.md",
     "experiments/R66/report.md",
-    "experiments/R67/report.md"
+    "experiments/R67/report.md",
+    "experiments/R68/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -237,7 +239,8 @@
     "cd experiments/R64 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R65 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R66 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R67 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R67 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R68 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
