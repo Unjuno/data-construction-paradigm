@@ -1,0 +1,5 @@
+## Baseline audit at 1d3c345
+
+EXP001/002 check partitions only. EXP003 changes encoding under the same affine target. EXP004 changes the masked targets themselves and permits copying repeated registers. EXP005 loses independent registers, confounding information and provenance. In EXP006 the two history snapshots concatenate to the original state, with period 15 in the archive. EXP007 trains on 1–16 and includes decay already saturated at 16. None isolates transfer to a new sensor.
+
+Recomputed 600-update medians from curves for R01 history/difference (.09928/.07892) and R02 original/winner/manual (.10027/.07842/.07855). R01 linear extrapolation remains a strong control. Regenerated R03 summary.txt, R04 summary.csv and R05 summary.txt and paths.csv in disposable copies with identical contents. R03 transfers coefficients across laws, R04 drag can discard history, R05 dynamic loses 35 vs 8 wins against full fixed with 29 ties. The R05 run.py header still says R04. Branch selection uses validation, with repeated reuse and shared scenes. No historical training rerun.
