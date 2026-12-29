@@ -226,3 +226,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R142](../experiments/R142/report.md) Four assigned flips increased local advantage by .0007215. Re-fitting recovered .0008426 but not the clean risk.
 
 [R143](../experiments/R143/report.md) Short-only learned local partner beat excluded by .001553 with hidden drift. Keeping overlap gained .001405.
+
+[R144](../experiments/R144/report.md) Shifted excluded minus local MSE .001580. Small mean phase change did not establish individual stability.

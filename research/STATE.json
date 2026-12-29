@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R143",
+  "last_completed_experiment": "R144",
   "current_hypotheses": [
-    "R144: test an unseen acquisition phase at a fixed law and target"
+    "R145: integrate individual phase costs and posterior risk"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -144,7 +144,8 @@
     "Conditional bit advantage uncertain. One imperfect first mask contributed most of the gain.",
     "Only 4/128 exact anchors at low exposure. Registered contrast uncertain, descriptive association .773.",
     "Four assigned flips increased local advantage by .0007215. Re-fitting recovered .0008426 but not the clean risk.",
-    "Short-only learned local partner beat excluded by .001553 with hidden drift. Keeping overlap gained .001405."
+    "Short-only learned local partner beat excluded by .001553 with hidden drift. Keeping overlap gained .001405.",
+    "Shifted excluded minus local MSE .001580. Small mean phase change did not establish individual stability."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -178,7 +179,7 @@
     "R139: retaining overlap did not reduce MSE by .0002 for R137 masks."
   ],
   "unresolved_questions": [
-    "R144: test an unseen acquisition phase at a fixed law and target"
+    "R145: integrate individual phase costs and posterior risk"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -199,7 +200,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R144: test an unseen acquisition phase at a fixed law and target"
+    "R145: integrate individual phase costs and posterior risk"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -340,7 +341,8 @@
     "experiments/R140/report.md",
     "experiments/R141/report.md",
     "experiments/R142/report.md",
-    "experiments/R143/report.md"
+    "experiments/R143/report.md",
+    "experiments/R144/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -481,7 +483,8 @@
     "cd experiments/R140 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R141 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R142 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R143 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R143 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R144 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
