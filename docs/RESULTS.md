@@ -70,3 +70,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R49](../experiments/R49/report.md) introduced a first-passage target. For IID unit steps short endpoints recover the full up-count estimate, while a single first step per trajectory performed poorly at the largest horizon.
 
 [R50](../experiments/R50/report.md) gives an ordering counterexample with identical even-time paths and different odd-barrier passage probabilities.
+
+[R51](../experiments/R51/report.md) priced sparse order reads. [R52](../experiments/R52/report.md) stopped at the first mixed pair. [R53](../experiments/R53/report.md) showed that small report errors can reverse its advantage. [R54](../experiments/R54/report.md) tested waiting for a two-report lead.

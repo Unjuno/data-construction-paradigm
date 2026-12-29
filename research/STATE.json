@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R53",
+  "last_completed_experiment": "R54",
   "current_hypotheses": [
-    "R54: stop at a two-report lead"
+    "R55: calibrate noise by duplicate reports and transfer a short-horizon policy"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -54,7 +54,8 @@
     "Order changes odd-barrier passage while even-time paths agree exactly",
     "One full pair helps; eight probes best on tested grid at all sizes",
     "First-hit saves reads and beats fixed seven with a small absolute gain",
-    "5% direction errors reverse the noiseless adaptive advantage"
+    "5% direction errors reverse the noiseless adaptive advantage",
+    "Lead two narrowly beat fixed depths through eight at 5% error but lost at 20%"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -70,7 +71,7 @@
     "R48 reallocation restores joint advantage at unit read cost"
   ],
   "unresolved_questions": [
-    "Does collecting a two-report lead beat a fixed depth under orientation noise?"
+    "Can unlabeled short duplicate readings calibrate policy choice under changing report noise?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -84,10 +85,11 @@
     "R25\u201328 depend on designed reset protocols, fixed priors and known likelihoods",
     "R34\u201335 use exact source pair probabilities and oracle readouts",
     "R38\u201340 finite calibration uses exact simulator probabilities as labels",
-    "R44 uses known deployment statistics for allocation and changes test exposure with training exposure"
+    "R44 uses known deployment statistics for allocation and changes test exposure with training exposure",
+    "R51\u201354 use known priors and read budgets, with transition counts varying by policy"
   ],
   "next_experiments": [
-    "R54: stop at a two-report lead"
+    "R55: calibrate noise by duplicate reports and transfer a short-horizon policy"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -138,7 +140,8 @@
     "experiments/R50/report.md",
     "experiments/R51/report.md",
     "experiments/R52/report.md",
-    "experiments/R53/report.md"
+    "experiments/R53/report.md",
+    "experiments/R54/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -189,7 +192,8 @@
     "cd experiments/R50 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R51 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R52 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R53 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R53 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R54 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

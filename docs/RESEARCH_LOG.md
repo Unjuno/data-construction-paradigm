@@ -57,3 +57,6 @@ An intermediate state improved prediction under a fixed transition count, but th
 R49 verifies a path-dependent long observation using independent exact references. The endpoint sufficiency argument requires an order law. Next hold the pair increments fixed and change only hidden ordering.
 
 R50 separates the information needed for first passage from equal endpoint data. The absolute ambiguity shrinks on the size grid. Compare its importance to drift estimation noise before assuming intermediate measurements deserve budget.
+
+## R51–54
+A sparse order observation resolved ambiguity, but further observations compete with estimating drift. First-hit stopping worked in the noiseless process and lost at 5% report noise. Waiting for a lead of two restored a small gain in this regime. The posterior readout uses known dynamics. Next test whether short observations can calibrate the observation policy when report accuracy is not supplied.
