@@ -214,3 +214,5 @@ R77 motivates using the observations within the label-generation process while m
 [R140](../experiments/R140/report.md) Conditional bit advantage uncertain. One imperfect first mask contributed most of the gain.
 
 [R141](../experiments/R141/report.md) Only 4/128 exact anchors at low exposure. Registered contrast uncertain, descriptive association .773.
+
+[R142](../experiments/R142/report.md) Four assigned flips increased local advantage by .0007215. Re-fitting recovered .0008426 but not the clean risk.
