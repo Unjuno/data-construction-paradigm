@@ -9,12 +9,12 @@ def diff(h):
     return h - np.roll(h, -1, 1)
 
 
-def simulate(x, alpha=.3, steps=6):
+def simulate(x, alpha=.3, steps=6, correction=np.tanh):
     q, v, h = np.split(x.copy(), 3, 1)
     passive = h.copy()
     for _ in range(steps):
         d = -diff(q)
-        force = d + alpha*np.tanh(d)
+        force = d + alpha*correction(d)
         u = v + .2*(force-np.roll(force, 1, 1))
         v = .94*u
         for field in (h, passive):

@@ -1,0 +1,6 @@
+## R17 decaying correction
+FAIL. Hand minus selected mean capped error .000828 [.00063,.00103] was positive but its upper bound was below .002. The hand mean .001652 itself lay below the practical threshold. No retrospective rescaling. Selected .000824 beat hand and spring (.001247) in 23/24 comparisons each. Uniform mean .019832. Selected atan 18 and ratio 6 times. No nonfinite scenes. Search .195 s and audit 2.625 s across seeds, excluding source generation.
+
+Self-audit. The response law and seed batch both changed since R16. This is adaptation using fresh one-step supervision, with supplied thermal evolution and no target labels used for selection. Choice among a small grammar is not recovery of the force. Test the interaction directly on paired scenes and pools. The direction and registered practical magnitude are distinct questions.
+
+R12 CPU environment. Run python check.py (independent two-neighbor implementation, thermal balance through step 24 for both laws), OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. See pools.csv, indices 12 and 13 are outside controls. Printed means in order uniform, median, selected, bounded, spring. Shared costs occur once per seed.

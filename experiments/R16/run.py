@@ -6,20 +6,20 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from R15.run import search, fit, rollout, simulate, diff, np
 
 
-def trial(seed):
+def trial(seed, simulator=simulate, controls=()):
     rng = np.random.default_rng(seed)
     x = rng.normal(size=(1792,24))
     train = x[:1280,:16]
-    y = simulate(x[:1280],steps=1)[1]
+    y = simulator(x[:1280],steps=1)[1]
     pool,best,cost = search(rng,train,y)
     start = perf_counter()
     hand = fit(train[:1024],y[:1024],'bounded')
     test = x[1280:].copy()
     test[:,:16] *= 4
     assert len(np.unique(np.vstack((train,test[:,:16])),axis=0))==1792
-    truth = diff(simulate(test,steps=24)[0])
+    truth = diff(simulator(test,steps=24)[0])
     rows = []
-    for j,(kind,scale,loss,mode,w) in enumerate(pool+[('bounded',1,None,'bounded',hand)]):
+    for j,(kind,scale,loss,mode,w) in enumerate(pool+[('bounded',1,None,'bounded',hand)]+list(controls)):
         with np.errstate(over='ignore',invalid='ignore'):
             pred = rollout(test,24,mode,w)
             raw = np.sum((pred-truth)**2)/np.sum(truth**2)
