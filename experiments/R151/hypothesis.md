@@ -1,0 +1,6 @@
+## R151 source-only blend fitting
+H. A blend fitted for short hit error beats reused sensor odds on a fresh L=32 sample in an equal sensor mixture.
+T. R147 frozen heads. Per seed draw independent 4096 worlds at L=12, paired original and uniformly permuted views, one new independent hit per world using separate RNG. Fit two coefficients in [0,1] mapping ordinary probability w to ordinary weight (1−w)c0+w c1 by constrained least squares. Compare optimal constant on identical short labels, equal, raw reuse and known routing. Lock all coefficients before fresh paired deployment (R150 namespace 151). Record per-condition MSE, worst-condition risk, fitted slopes, setup and costs. Check solver against a dense grid. Verify no target or mechanism labels used to fit weights.
+D. Reuse minus fitted mean paired seed MSE 95% t lower >0 PASS, upper below FAIL, else UNCERTAIN. Aligned cost and risk mixture crossover descriptive.
+C. L=12 has different drift, hit rates and head bias than L=32. Same sensor mixture is supplied, and fitting needs extra short supervision. Constant may be competitive.
+U. Same underlying laws and historical predictors, independent blend and evaluation samples. No per-target calibration.
