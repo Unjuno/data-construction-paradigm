@@ -1,0 +1,6 @@
+## R111 learning signal and noise scaling from short replicas
+H. Source-only regression of signal and noise moments yields L=32 MSE within .0005 of R110 correction without supplying the drift exponent or binomial variance formula.
+T. 32 independent seeds 11100–11131. Same R110 data and b=1. Per size estimate S=mean(half1 times half2), N=mean((half1−half2)²)/4. Regress log S and log N independently on log L. Use observed mean times sqrt(predicted S)/(predicted S+predicted N) as displacement. Clip moment estimates below 1e−8 and report occurrences. Compare R110, raw, constant, total-dispersion-only scaling and supplied posterior. Lock before L=32 reference. Verify exact moment identities and half alignment. Record slopes, compute and sample costs.
+D. Learned minus R110 paired 95% t upper below .0005 PASS, lower above FAIL else UNCERTAIN. This is one-sided practical noninferiority, not equality. Descriptive comparison vs raw.
+C. Shared noise could bias cross moments. The candidate assumes symmetric drift, independent halves and power-law extrapolation. b remains supplied.
+U. Fixed 256 reset transitions vs 1024-step target, same law and independent samples. No claim of learning arbitrary laws.
