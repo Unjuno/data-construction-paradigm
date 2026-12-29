@@ -128,3 +128,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R93](../experiments/R93/report.md) Four blocks per episode helped frozen decoding but hurt supplied decoding at fixed total observations.
 
 [R94](../experiments/R94/report.md) Matched pairwise error laws preferred different groupings. Beta favored four, mixture eight.
+
+[R95](../experiments/R95/report.md) Independent raw simulation confirmed opposite allocation rankings with simultaneous intervals excluding zero.

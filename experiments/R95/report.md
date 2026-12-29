@@ -1,0 +1,6 @@
+## R95 confirmation from simulated counts and signs
+Joint PASS. Four minus eight gap in millionths under mixture +.38545 [.29732,.47358], beta −.74404 [−.85669,−.63140]. Paired 97.5% seed intervals. Four/eight empirical gaps 1.93025/1.54480 and 2.22562/2.96966 respectively. Differences from integrated estimates +.01516/+.01941 and +.03156/−.00763 millionths.
+
+Self-audit. Generated 524288 independent calibration histories, each using 160 binomial pair counts (320 transition equivalents). No ordered path rollout. Flip generation independent of R93–94 likelihood convolution. The readout uses sign sequence likelihoods given informative counts with orientation marginalized. Checked symmetry and normalization. Hidden rate used for simulation and scoring. Sensor family supplied here, preventing a claim of autonomous selection. Deployment conversion still uses cached R91 weights. Next hide the mechanism and compare adaptive with fixed allocations.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. raw.csv holds per-seed stratum errors. 6.342 s simulation and scoring excluding table setup. Balanced rates and seed-level replication. No uncertainty on the supplied synthetic law.
