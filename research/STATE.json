@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R59",
+  "last_completed_experiment": "R60",
   "current_hypotheses": [
-    "R60: held-out report-level noise redraw preserving marginal error"
+    "R61: unlabeled adaptation by within-episode disagreement"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -60,7 +60,8 @@
     "Selected policy retains small average edge under estimated decoding, with high near-chance excess",
     "Common errors leave fair duplicate laws invariant and can make probing harmful",
     "Integrating a noise prior beat .05 assumption, small gain beyond mean-rate plug-in",
-    "Empirical short direction readout beat mean-rate model under persistent episode noise"
+    "Empirical short direction readout beat mean-rate model under persistent episode noise",
+    "Changing error persistence at fixed marginal reverses learned vs mean-rate ranking"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -76,7 +77,7 @@
     "R48 reallocation restores joint advantage at unit read cost"
   ],
   "unresolved_questions": [
-    "Does learned direction transfer reverse when noise is redrawn for each report?"
+    "Can unlabeled target episodes detect error persistence and avoid negative transfer?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -95,7 +96,7 @@
     "R59 uses labeled source orientation and supplied long-horizon drift model"
   ],
   "next_experiments": [
-    "R60: held-out report-level noise redraw preserving marginal error"
+    "R61: unlabeled adaptation by within-episode disagreement"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -152,7 +153,8 @@
     "experiments/R56/report.md",
     "experiments/R57/report.md",
     "experiments/R58/report.md",
-    "experiments/R59/report.md"
+    "experiments/R59/report.md",
+    "experiments/R60/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -209,7 +211,8 @@
     "cd experiments/R56 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R57 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R58 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R59 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R59 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R60 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

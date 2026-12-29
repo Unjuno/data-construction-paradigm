@@ -76,3 +76,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R55](../experiments/R55/report.md) calibrated short-horizon policy selection from unlabeled duplicate reports, with a small mean advantage under a privileged deployment decoder.
 
 [R56](../experiments/R56/report.md) used estimated error at readout. [R57](../experiments/R57/report.md) demonstrated non-identifiability under common errors. [R58](../experiments/R58/report.md) integrated direction and reliability. [R59](../experiments/R59/report.md) transferred empirical direction calibration across durations.
+
+[R60](../experiments/R60/report.md) confirmed a relative ranking reversal under an unseen change in error persistence at matched marginal error.

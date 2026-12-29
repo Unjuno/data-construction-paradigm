@@ -65,3 +65,5 @@ The R55 search transferred at known deployment noise, but estimates near chance 
 
 ## R56–59
 Shared error made same-event duplicate calibration unreliable. Reports across independent events with persistent direction support likelihood integration. Empirical calibration on short labeled episodes nearly matched the known-prior result under a shared noise-generating process. Test whether matching marginal noise suffices when its persistence changes.
+
+R60 shifts dependence rather than the report marginal. Test if unlabeled order reports suffice to choose an appropriate readout without long labels.
