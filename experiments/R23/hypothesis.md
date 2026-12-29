@@ -1,0 +1,6 @@
+## R23 paired samples without latent labels
+H. Empirical mutual information between two independent four-bit observations sharing a hidden rate selects lower-risk counters than the same search after breaking correspondence.
+T. 32 seeds 2300–2331 fixed. Draw 4096 uniform hidden indices per seed. For each draw generate two independent counts over 64*16 trials. Apply all 36 R22 counters to the same counts, simulating random transitions on events only. Share randomness across candidates. Select maximum empirical plug-in MI between paired outputs, separately after one random permutation of view two. No hidden indices or target labels provided to selectors. Evaluate locked choices by R22 exact-model risk at n=1024. Log all scores, search costs, comparison with clipping, privileged MI and constant retention.
+D. Paired seed 95% t interval on shuffled minus paired MSE, lower > .0002 PASS, upper < .0002 FAIL else UNCERTAIN.
+C. Plug-in information bias favors channels with many occupied cells. Shuffled selection may also find useful counters. Known decoder and pairing supervision remain.
+U. Single prior, seed variability from source pairs only. Counter simulation via sufficient counts is an evaluation convenience and does not measure device resource usage.
