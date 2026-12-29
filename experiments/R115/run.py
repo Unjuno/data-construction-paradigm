@@ -25,8 +25,8 @@ def counts(p,q,n):
 def distribution(p,q,L=32,n=64):
     present,missing = np.stack([counts(v,q,n) for v in p],axis=2)
     zeros = np.zeros_like(present)
-    joint = np.block([[present,zeros],[zeros,present],[missing,missing]])/18
-    np.testing.assert_allclose(joint.sum(0),1/18,atol=1e-12,rtol=0)
+    joint = np.block([[present,zeros],[zeros,present],[missing,missing]])/(2*len(p))
+    np.testing.assert_allclose(joint.sum(0),1/(2*len(p)),atol=1e-12,rtol=0)
     x = np.column_stack([np.tile(np.arange(4*n+1)/(2*n)-1,3),
                          np.repeat([1,-1,0],4*n+1),np.full(len(joint),1/L)])
     keep = joint.sum(1)>0

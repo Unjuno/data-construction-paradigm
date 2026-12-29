@@ -170,3 +170,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R114](../experiments/R114/report.md) Fixed-layout matching improved MSE but worsened MAE. Changing source layouts reversed its MSE advantage until re-matched.
 
 [R115](../experiments/R115/report.md) Exact aggregate audit retained the MAE reversal. Learned partition predictions were closer to posterior means and farther from medians.
+
+[R116](../experiments/R116/report.md) A 129-point unseen prior preserved the MSE/MAE reversal. Coarse prior support alone was insufficient to explain it.
