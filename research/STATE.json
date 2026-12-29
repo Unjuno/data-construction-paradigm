@@ -1,16 +1,17 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "D: specified operator composition and adaptation",
-  "last_completed_experiment": "R09",
+  "last_completed_experiment": "R10",
   "current_hypotheses": [
-    "R10: Does aligned velocity beat shuffled?"
+    "R11: Is predictability alone sufficient?"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
     "Velocity to strain uncertain at 64 shots",
     "Kinetic beats random and shuffled for velocity but loses to raw ridge",
     "Orthogonal energy hurt velocity readout relative to random",
-    "Pilot joint improves specified flux vs heat"
+    "Pilot joint improves specified flux vs heat",
+    "Joint beats row-shuffled velocity on specified flux"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -25,21 +26,23 @@
     "No test of computational extrapolation"
   ],
   "next_experiments": [
-    "R10: Does aligned velocity beat shuffled?"
+    "R11: Is predictability alone sufficient?"
   ],
   "artifacts": [
     "docs/RESULTS.md",
     "experiments/R06/report.md",
     "experiments/R07/report.md",
     "experiments/R08/report.md",
-    "experiments/R09/report.md"
+    "experiments/R09/report.md",
+    "experiments/R10/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
     "cd experiments/R06 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R07 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R08 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R09 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R09 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R10 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
