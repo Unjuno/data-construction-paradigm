@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
-  "current_phase": "E-F: source-only selection and temporal transfer",
-  "last_completed_experiment": "R18",
+  "current_phase": "F-G: short process observations and exhaustive aggregate targets",
+  "last_completed_experiment": "R19",
   "current_hypotheses": [
-    "R19: short transition samples to exhaustive path aggregates"
+    "R20: matched transition count vs interval endpoints"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -19,7 +19,8 @@
     "Pilot selection vs random uncertain and 0/16 wins vs hand prior",
     "Source-only selection beats expected uniform choice but loses to hand bounded",
     "R17 selected beats hand 23/24 but misses practical threshold",
-    "Hand vs automatic ranking reversed in 30/32 matched pairs"
+    "Hand vs automatic ranking reversed in 30/32 matched pairs",
+    "Fixed exposure missed flips in 30/32 at n=1024. Scaling exposure reduced error"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -30,18 +31,18 @@
     "R17 mean hand minus selected exceeds .002 on decaying correction"
   ],
   "unresolved_questions": [
-    "How must source observation count scale with duration for rare transitions?"
+    "How much does discarding intermediate events cost at matched transition budget?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
     "Linear velocity, full initial state, related labels, frozen probes only",
-    "No test of computational extrapolation",
     "R09\u201311: supplied flux is a direct difference of predicted temperatures. One nonlinear law.",
     "R12\u201313 supply all thermal physics and local topology",
-    "R15 uses a narrow human-defined grammar and known thermal physics"
+    "R15 uses a narrow human-defined grammar and known thermal physics",
+    "R19 supplies the transition family and has an efficient exact alternative given the rate"
   ],
   "next_experiments": [
-    "R19: short transition samples to exhaustive path aggregates"
+    "R20: matched transition count vs interval endpoints"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -57,7 +58,8 @@
     "experiments/R15/report.md",
     "experiments/R16/report.md",
     "experiments/R17/report.md",
-    "experiments/R18/report.md"
+    "experiments/R18/report.md",
+    "experiments/R19/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -73,7 +75,8 @@
     "cd experiments/R15 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R16 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R17 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R18 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R18 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R19 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

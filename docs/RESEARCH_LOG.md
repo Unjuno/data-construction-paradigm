@@ -20,3 +20,6 @@ Replaced future temperature supervision by a learned local velocity step and spe
 
 ## R14–16
 R14 confirmed a strong hand prior and triggered a search with only one-step mechanical observations. R15 had high random-comparator variance, motivating exact within-pool averaging after source-only selection in R16. The human control remained superior. Next change the law and refit from short mechanical observations. This tests portability of the selection rule, not zero-shot prediction of an unknown law.
+
+## R17–19
+Separated R17 practical failure from R18 paired directional interaction. For the first computational observation study chose a process with independently verifiable exact labels instead of a hard unknown reference. R19 exposed severe missed events with fixed samples. Next hold the primitive transition budget fixed to distinguish observation construction from sample count.
