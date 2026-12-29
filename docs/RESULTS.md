@@ -84,3 +84,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R66](../experiments/R66/report.md) held out switching frequencies. A causal mixture showed positive mean gain below the prespecified magnitude and failed at the fastest test rate relative to fixed averaging.
 
 [R67](../experiments/R67/report.md) found that including count increases mechanism information by less than twofold. Adjacent reports contain little hazard information under stationary initialization.
+
+[R68](../experiments/R68/report.md) compared probe depths under fixed reads. [R69](../experiments/R69/report.md) and [R70](../experiments/R70/report.md) evaluated conditional acquisition against a complete static grid. [R71](../experiments/R71/report.md) selected the same threshold from the small process.

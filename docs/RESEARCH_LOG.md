@@ -74,3 +74,6 @@ Extra diagnosis reads required substantial amortization. Passive reuse avoided t
 R66 weak gains warrant an information audit before any larger filter search. Inspect what identifies the mechanism in a single deployment and what identifies a switching rate across deployments. Do not infer history-level entropy from a mean posterior alone.
 
 R67 distinguishes direction, mechanism and time-scale evidence. Increasing probe depth improved mechanism information but costs endpoint observations. Next compute a matched-budget risk bound under known mechanism before attempting a new learned filter.
+
+## R68–71
+The dominant gain at fixed reads came from more reliable direction estimates. Conditional stopping improved on all tested static depths. The threshold chosen from L=4 was optimal on the previously studied sizes, with constant reads per target time step. Hold out a new size and vary the measurement scaling to challenge that linkage.
