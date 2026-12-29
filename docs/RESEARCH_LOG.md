@@ -216,3 +216,5 @@ R77 motivates using the observations within the label-generation process while m
 [R141](../experiments/R141/report.md) Only 4/128 exact anchors at low exposure. Registered contrast uncertain, descriptive association .773.
 
 [R142](../experiments/R142/report.md) Four assigned flips increased local advantage by .0007215. Re-fitting recovered .0008426 but not the clean risk.
+
+[R143](../experiments/R143/report.md) Short-only learned local partner beat excluded by .001553 with hidden drift. Keeping overlap gained .001405.
