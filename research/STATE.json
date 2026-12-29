@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R139",
+  "last_completed_experiment": "R140",
   "current_hypotheses": [
-    "R140: search within temporal-bit cells under matched exposure"
+    "R141: stress first-mask reliability under limited source samples"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -140,7 +140,8 @@
     "Without target hit tables, learned bit cut transfer MSE by .009864 vs pool given drift and orientation.",
     "Joint bit gain .000029 fell below .0005 with hidden drift.",
     "16-view Bayes gain .000278 offset by .000228 extra readout loss. A larger gain at 64 views remains exploratory.",
-    "Overlap added .00424 bits about the latent state but reduced MSE only .000086. Random partners merited a stronger control."
+    "Overlap added .00424 bits about the latent state but reduced MSE only .000086. Random partners merited a stronger control.",
+    "Conditional bit advantage uncertain. One imperfect first mask contributed most of the gain."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -174,7 +175,7 @@
     "R139: retaining overlap did not reduce MSE by .0002 for R137 masks."
   ],
   "unresolved_questions": [
-    "R140: search within temporal-bit cells under matched exposure"
+    "R141: stress first-mask reliability under limited source samples"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -195,7 +196,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R140: search within temporal-bit cells under matched exposure"
+    "R141: stress first-mask reliability under limited source samples"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -332,7 +333,8 @@
     "experiments/R136/report.md",
     "experiments/R137/report.md",
     "experiments/R138/report.md",
-    "experiments/R139/report.md"
+    "experiments/R139/report.md",
+    "experiments/R140/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -469,7 +471,8 @@
     "cd experiments/R136 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R137 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R138 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R139 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R139 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R140 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

@@ -218,3 +218,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R138](../experiments/R138/report.md) 16-view Bayes gain .000278 offset by .000228 extra readout loss. A larger gain at 64 views remains exploratory.
 
 [R139](../experiments/R139/report.md) Overlap added .00424 bits about the latent state but reduced MSE only .000086. Random partners merited a stronger control.
+
+[R140](../experiments/R140/report.md) Conditional bit advantage uncertain. One imperfect first mask contributed most of the gain.
