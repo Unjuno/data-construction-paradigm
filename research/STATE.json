@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R77",
+  "last_completed_experiment": "R78",
   "current_hypotheses": [
-    "R78: conditional hit label from observed short paths"
+    "R79: cross-fit conditional labels on the same path budget"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -78,7 +78,8 @@
     "Matched static selection beat the mandatory gate on average, driven by low exposure",
     "Mixed family with abstention beats equally sized static search by 4.68e-6 at new size",
     "Finite validation at 4096 short examples retains small mixed advantage; 256 inconclusive",
-    "Mixed gain uncertain with single binary outcomes despite positive exact-label contrast"
+    "Mixed gain uncertain with single binary outcomes despite positive exact-label contrast",
+    "R78 mixed risk fell 7.245e-6 with conditional trajectory labels vs hits. Family advantage uncertain."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -99,7 +100,7 @@
     "R74 mean conditional advantage across read regimes with mandatory eight probes"
   ],
   "unresolved_questions": [
-    "Can compressing a generated label path to sufficient observed statistics reduce validation noise?"
+    "Can cross-fitted empirical labels retain the transfer benefit without the counting table?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -120,7 +121,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R78: conditional hit label from observed short paths"
+    "R79: cross-fit conditional labels on the same path budget"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -195,7 +196,8 @@
     "experiments/R74/report.md",
     "experiments/R75/report.md",
     "experiments/R76/report.md",
-    "experiments/R77/report.md"
+    "experiments/R77/report.md",
+    "experiments/R78/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -270,7 +272,8 @@
     "cd experiments/R74 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R75 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R76 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R77 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R77 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R78 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
