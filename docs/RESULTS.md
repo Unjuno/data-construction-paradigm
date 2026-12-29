@@ -242,3 +242,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R150](../experiments/R150/report.md) Reusing deployment views beat equal blending by .0000991 on average but hurt aligned sensing.
 
 [R151](../experiments/R151/report.md) Short fitted blend vs raw reuse uncertain. Gains reversed at about 65% scrambled inputs.
+
+[R152](../experiments/R152/report.md) Persistent permutations: center recovery .861 at 64, MSE gain .001007 vs invariant uncertain at .001 margin.
