@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R33",
+  "last_completed_experiment": "R34",
   "current_hypotheses": [
-    "R34: binary partition search from paired source information"
+    "R35: decorrelate phase during paired search"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -34,7 +34,8 @@
     "Complementary split beats original at b=2 but loses at b=8 and 16",
     "Both-positive bit recovers 94.55% of sum loss at b=2",
     "Flag loses at 10% redraw, matched order changes between 5 and 6 percent",
-    "Observation-only redraw reverses flag advantage while target-only does not"
+    "Observation-only redraw reverses flag advantage while target-only does not",
+    "Paired search loses at low redraw but matches oracle at 50% and 100%"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -43,10 +44,11 @@
     "Cubic advantage survives fourfold mechanical amplitude shift",
     "R16 selected transform beats external bounded prior (0/48 descriptive wins)",
     "R17 mean hand minus selected exceeds .002 on decaying correction",
-    "R32 flag beats sum with 10% redraw"
+    "R32 flag beats sum with 10% redraw",
+    "R34 paired-MI binary partition beats flag at 10% redraw"
   ],
   "unresolved_questions": [
-    "Can paired observations alone discover robust binary messages?"
+    "Does shared nuisance phase explain the paired MI failure?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -60,7 +62,7 @@
     "R25\u201328 depend on designed reset protocols, fixed priors and known likelihoods"
   ],
   "next_experiments": [
-    "R34: binary partition search from paired source information"
+    "R35: decorrelate phase during paired search"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -91,7 +93,8 @@
     "experiments/R30/report.md",
     "experiments/R31/report.md",
     "experiments/R32/report.md",
-    "experiments/R33/report.md"
+    "experiments/R33/report.md",
+    "experiments/R34/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -122,7 +125,8 @@
     "cd experiments/R30 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R31 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R32 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R33 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R33 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R34 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
