@@ -174,3 +174,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R116](../experiments/R116/report.md) A 129-point unseen prior preserved the MSE/MAE reversal. Coarse prior support alone was insufficient to explain it.
 
 [R117](../experiments/R117/report.md) Independent two-step resets cannot reveal persistence. Equal-prior ambiguity at L=32 is .016084 even given drift and order.
+
+[R118](../experiments/R118/report.md) Eight four-step equality bits removed 62.35% of isolated-reset ambiguity with drift and order given.

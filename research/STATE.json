@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R117",
+  "last_completed_experiment": "R118",
   "current_hypotheses": [
-    "R118: compare equality events against full linked observations"
+    "R119: learn a temporal bit from repeated worlds without hit or mechanism labels"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -118,7 +118,8 @@
     "Fixed-layout matching improved MSE but worsened MAE. Changing source layouts reversed its MSE advantage until re-matched.",
     "Exact aggregate audit retained the MAE reversal. Learned partition predictions were closer to posterior means and farther from medians.",
     "A 129-point unseen prior preserved the MSE/MAE reversal. Coarse prior support alone was insufficient to explain it.",
-    "Independent two-step resets cannot reveal persistence. Equal-prior ambiguity at L=32 is .016084 even given drift and order."
+    "Independent two-step resets cannot reveal persistence. Equal-prior ambiguity at L=32 is .016084 even given drift and order.",
+    "Eight four-step equality bits removed 62.35% of isolated-reset ambiguity with drift and order given."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -146,7 +147,7 @@
     "R109: dispersion scaling failed at fixed 256-step observation count."
   ],
   "unresolved_questions": [
-    "R118: compare equality events against full linked observations"
+    "R119: learn a temporal bit from repeated worlds without hit or mechanism labels"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -167,7 +168,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R118: compare equality events against full linked observations"
+    "R119: learn a temporal bit from repeated worlds without hit or mechanism labels"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -282,7 +283,8 @@
     "experiments/R114/report.md",
     "experiments/R115/report.md",
     "experiments/R116/report.md",
-    "experiments/R117/report.md"
+    "experiments/R117/report.md",
+    "experiments/R118/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -397,7 +399,8 @@
     "cd experiments/R114 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R115 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R116 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R117 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R117 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R118 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
