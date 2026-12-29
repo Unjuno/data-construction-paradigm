@@ -43,3 +43,5 @@ R36 replicated the pairing effect with empirical source pairs. For the next tran
 
 ## R37–40
 A useful pairing for one target can suppress signal for another. The asymmetry survived finite readout learning and reversed with exposure. Integrating over calibration revealed that variance within populated codes accounts for most of the excess error of a fine readout at 64 labels. Test learned grouping as an estimator rather than deleting the full code.
+
+R41 motivated removing privileged exact calibration labels. Compare label noise at the same world count, then assess the cost of repeated observations.

@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R40",
+  "last_completed_experiment": "R41",
   "current_hypotheses": [
-    "R41: shrink full readout toward learned coarse partition"
+    "R42: replace exact labels with independent realized terminal observations"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -41,7 +41,8 @@
     "Removing phase helps terminal but harms original-phase transfer in frozen-code audit",
     "Fresh selections and 64 labels confirm opposite terminal and original-phase effects",
     "Equal exposure yields two opposite shared optima. Swapping exposure reverses preference",
-    "At 64 terminal labels coarse wins but full wins at 128. Occupied-bin variance dominates excess"
+    "At 64 terminal labels coarse wins but full wins at 128. Occupied-bin variance dominates excess",
+    "Learned shrinkage beats full and coarse terminal estimates but hurts original vs full"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -54,7 +55,7 @@
     "R34 paired-MI binary partition beats flag at 10% redraw"
   ],
   "unresolved_questions": [
-    "Can grouping-based shrinkage combine fine and coarse benefits with limited labels?"
+    "Does learned shrinkage still beat coarse when only realized terminal events are observed?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -70,7 +71,7 @@
     "R38\u201340 finite calibration uses exact simulator probabilities as labels"
   ],
   "next_experiments": [
-    "R41: shrink full readout toward learned coarse partition"
+    "R42: replace exact labels with independent realized terminal observations"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -108,7 +109,8 @@
     "experiments/R37/report.md",
     "experiments/R38/report.md",
     "experiments/R39/report.md",
-    "experiments/R40/report.md"
+    "experiments/R40/report.md",
+    "experiments/R41/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -146,7 +148,8 @@
     "cd experiments/R37 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R38 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R39 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R40 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R40 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R41 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

@@ -58,3 +58,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R36](../experiments/R36/report.md) independently confirmed improved binary selection from empirical pairs with unshared phase. Decoder risk is still model-based.
 
 [R37](../experiments/R37/report.md) and [R38](../experiments/R38/report.md) found opposing transfer effects. [R39](../experiments/R39/report.md) exposed symmetry-related optima. [R40](../experiments/R40/report.md) separated calibration variance from intrinsic risk and observed ranking changes between 64 and 128 labels.
+
+[R41](../experiments/R41/report.md) used learned one-bit partitions to regularize four-bit readouts. It improved terminal risk but hurt original-phase risk relative to full bin means.
