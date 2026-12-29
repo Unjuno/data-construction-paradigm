@@ -150,3 +150,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R104](../experiments/R104/report.md) Worst gap fell 6.856e−9 entirely by retuning. No switching or threshold change, with 4096 auxiliary transitions.
 
 [R105](../experiments/R105/report.md) Learned short-hit regression reduced long MSE by .006472 with invertible scaling. Blind slightly beat full.
+
+[R106](../experiments/R106/report.md) Order removal helped at 2048 but hurt at 8192 examples per size. Decay beat blind and permutation.
