@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R29",
+  "last_completed_experiment": "R30",
   "current_hypotheses": [
-    "R30: deliberately shifted start sensors with split memory"
+    "R31: deterministic coarsening of identical counter outputs"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -30,7 +30,8 @@
     "Longer windows reduce risk when hidden phase confounds two-step observations",
     "Paired interval advantage uncertain; fixed lengths lost to proportional scaling",
     "Square-root windows surpass proportional at two largest tested horizons, with shared sublinear limit",
-    "Offset cost dominates at 1024 and IID grouping at 1048576"
+    "Offset cost dominates at 1024 and IID grouping at 1048576",
+    "Complementary split beats original at b=2 but loses at b=8 and 16"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -41,7 +42,7 @@
     "R17 mean hand minus selected exceeds .002 on decaying correction"
   ],
   "unresolved_questions": [
-    "Can deliberately shifting reset starts recover dependence with limited counter memory?"
+    "How much does joint event presence explain at unchanged acceptance and saturation?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -55,7 +56,7 @@
     "R25\u201328 depend on designed reset protocols, fixed priors and known likelihoods"
   ],
   "next_experiments": [
-    "R30: deliberately shifted start sensors with split memory"
+    "R31: deterministic coarsening of identical counter outputs"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -82,7 +83,8 @@
     "experiments/R26/report.md",
     "experiments/R27/report.md",
     "experiments/R28/report.md",
-    "experiments/R29/report.md"
+    "experiments/R29/report.md",
+    "experiments/R30/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -109,7 +111,8 @@
     "cd experiments/R26 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R27 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R28 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R29 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R29 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R30 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
