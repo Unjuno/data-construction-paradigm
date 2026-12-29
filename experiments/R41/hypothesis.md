@@ -1,0 +1,6 @@
+## R41 combining readouts
+H. Shrinking each fine bin toward its learned coarse parent improves 64-label terminal risk over both standalone bin means.
+T. 32 fresh seeds 4100–4131. R38 empirical selection with independent phase and 4096 pairs. Use same e=.1 world. Generate 128 independent calibration sets per seed with 64 exact labels each. Use (fine label sum + 8 times parent empirical mean)/(fine count + 8); empty parent uses global training mean. Compare standalone full, coarse, global shrinkage and matched-cardinality randomly permuted parent. Evaluate terminal and original-phase normalized population risk. No tuning.
+D. Primary full minus learned shrinkage and coarse minus learned shrinkage at terminal, averaged over calibrations per seed. PASS both paired 97.5% t lower bounds > .005, FAIL either upper < .005, otherwise UNCERTAIN. Report original-phase adverse effects.
+C. Reusing labels in nested means reduces effective regularization. Random grouping may suffice. All fine readouts retain four bits and pay source-selection cost when applicable.
+U. Seed blocks include selection and finite calibration draws. No claim of a globally optimal estimator. R40 motivates this exploratory strength.
