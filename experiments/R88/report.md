@@ -1,0 +1,6 @@
+## R88 paired resets
+FAIL. At 16 episodes the remaining mean gap was 2.2982e−6, above the 1e−6 threshold. At 1,4,64 episodes the gaps were 23.4550,13.5647,.004924 millionths. Both negative controls retained 29.1802 millionths throughout. Trusted orientations at 16 had .86677 millionths. These are integrated risks without Monte Carlo uncertainty.
+
+Self-audit. Two independent flips on one orientation disagree with probability 2e(1−e). A shared flip never disagrees. Independent fair orientations disagree half the time regardless of e. Enumerated both independent cases and small block missingness. The common drift requires averaging the squared informative probability, not squaring the average. Missing probability .000033989. R87 trusted curves replayed. Paired resets restore identifiability on this prior but the registered finite budget was insufficient. Rates e and 1−e still cannot be distinguished.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. resets.csv reuses R87 weights. Incremental cost .083 s. Each independent reset arm spends one extra reset per 64 transitions with 32 endpoint reads and 32 midpoint slots. No price for a reset is assumed. Next hold those reads fixed and vary reset frequency.

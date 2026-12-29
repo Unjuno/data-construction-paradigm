@@ -8,14 +8,14 @@ from scipy.stats import binom
 RATES = np.array([.05,.50])
 
 
-def posterior_variance(n):
+def posterior_variance(n,likelihood=RATES,missing=None):
     p = .5+np.arange(-4,5)/64
-    absent = ((p*p+(1-p)**2)**32).mean()
+    absent = ((p*p+(1-p)**2)**32).mean() if missing is None else missing
     total = mass = 0.
     for m in range(n+1):
         # Count absent episodes to preserve tiny probabilities.
         prob = binom.pmf(n-m,n,absent)
-        joint = .5*prob*binom.pmf(np.arange(m+1)[:,None],m,RATES)
+        joint = .5*prob*binom.pmf(np.arange(m+1)[:,None],m,likelihood)
         z = joint.sum(1)
         mass += z.sum()
         mean = np.divide(joint@RATES,z,out=np.zeros_like(z),where=z>0)
