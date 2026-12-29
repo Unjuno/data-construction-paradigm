@@ -31,7 +31,7 @@ def codes(mass):
 
 
 def decoder(m,t):
-    return (m@t)/m.sum(1)
+    return np.divide(m@t,m.sum(1),out=np.zeros(len(m)),where=m.sum(1)>0)
 
 
 def loss(m,t,d):
