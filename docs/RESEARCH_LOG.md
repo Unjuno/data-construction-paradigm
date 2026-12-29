@@ -146,3 +146,5 @@ R77 motivates using the observations within the label-generation process while m
 [R106](../experiments/R106/report.md) Order removal helped at 2048 but hurt at 8192 examples per size. Decay beat blind and permutation.
 
 [R107](../experiments/R107/report.md) Short-hit grid search beat uniform by .003819 but lost to hand scaling by .001405 at L=28.
+
+[R108](../experiments/R108/report.md) Source dispersion estimated exponent .99965 and cut long-horizon MSE by .001746 vs short outcome grid.
