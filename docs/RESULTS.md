@@ -72,3 +72,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R50](../experiments/R50/report.md) gives an ordering counterexample with identical even-time paths and different odd-barrier passage probabilities.
 
 [R51](../experiments/R51/report.md) priced sparse order reads. [R52](../experiments/R52/report.md) stopped at the first mixed pair. [R53](../experiments/R53/report.md) showed that small report errors can reverse its advantage. [R54](../experiments/R54/report.md) tested waiting for a two-report lead.
+
+[R55](../experiments/R55/report.md) calibrated short-horizon policy selection from unlabeled duplicate reports, with a small mean advantage under a privileged deployment decoder.

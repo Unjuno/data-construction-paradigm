@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R54",
+  "last_completed_experiment": "R55",
   "current_hypotheses": [
-    "R55: calibrate noise by duplicate reports and transfer a short-horizon policy"
+    "R56: remove privileged noise from readout"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -55,7 +55,8 @@
     "One full pair helps; eight probes best on tested grid at all sizes",
     "First-hit saves reads and beats fixed seven with a small absolute gain",
     "5% direction errors reverse the noiseless adaptive advantage",
-    "Lead two narrowly beat fixed depths through eight at 5% error but lost at 20%"
+    "Lead two narrowly beat fixed depths through eight at 5% error but lost at 20%",
+    "Calibrated L=4 selection improves mean L=32 risk by 6.04e-7 given true decoder noise"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -71,7 +72,7 @@
     "R48 reallocation restores joint advantage at unit read cost"
   ],
   "unresolved_questions": [
-    "Can unlabeled short duplicate readings calibrate policy choice under changing report noise?"
+    "Does policy transfer survive using estimated noise in the deployment posterior?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -89,7 +90,7 @@
     "R51\u201354 use known priors and read budgets, with transition counts varying by policy"
   ],
   "next_experiments": [
-    "R55: calibrate noise by duplicate reports and transfer a short-horizon policy"
+    "R56: remove privileged noise from readout"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -141,7 +142,8 @@
     "experiments/R51/report.md",
     "experiments/R52/report.md",
     "experiments/R53/report.md",
-    "experiments/R54/report.md"
+    "experiments/R54/report.md",
+    "experiments/R55/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -193,7 +195,8 @@
     "cd experiments/R51 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R52 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R53 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R54 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R54 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R55 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

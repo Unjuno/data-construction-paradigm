@@ -1,0 +1,5 @@
+## R55 calibrated policy transfer
+PASS. Mean lead-two minus selected risk 6.0351e-7 [3.6030e-7,8.4672e-7]. Mean excess over the deployment policy oracle 6.4003e-7. With true noise known at selection, L=4 and L=32 winners agreed on this grid. At .4 error, 13/32 calibrated choices skipped probes; at .5, 10/32 chose eight probes. The small gain does not establish net cost efficiency.
+
+Self-audit. Selection uses L=4 analytical losses and estimated noise; R54 lead-two replay passed. The L=32 readout still uses true noise. Calibration requires 512 extra reports on supplied mixed events per selection, outside 8192 deployment reads. A single deployment may not justify it. The grid was previously studied and only draws are new. Evaluate whether the gain survives removal of privileged noise knowledge from decoding.
+R25 CPU environment. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. transfer.csv records locked decisions. Search .368 s across 224 selections and .034 s shared setup, excluding long evaluation. Known short target values read from R50.
