@@ -196,3 +196,5 @@ R77 motivates using the observations within the label-generation process while m
 [R131](../experiments/R131/report.md) Identical four-step laws yield .022221 irreducible hit MSE at L=32. Six-step TV .194921.
 
 [R132](../experiments/R132/report.md) A change relation preserves full six-step TV and reduces ambiguity by .010709. Population covariance selected its complement.
+
+[R133](../experiments/R133/report.md) Raw categorical covariance recovered 86.6% TV on average and exact relation in 15/32 seeds.

@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R132",
+  "last_completed_experiment": "R133",
   "current_hypotheses": [
-    "R133: recover a relation from raw triples with no equality primitive"
+    "R134: test if stronger drift displaces the persistence direction"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -133,7 +133,8 @@
     "The affine gain reversed at all three unseen strengths. At .3 affine lost by .007090.",
     "Grid interpolation reduced MSE .008840 at rho=.3 but hurt both endpoints.",
     "Identical four-step laws yield .022221 irreducible hit MSE at L=32. Six-step TV .194921.",
-    "A change relation preserves full six-step TV and reduces ambiguity by .010709. Population covariance selected its complement."
+    "A change relation preserves full six-step TV and reduces ambiguity by .010709. Population covariance selected its complement.",
+    "Raw categorical covariance recovered 86.6% TV on average and exact relation in 15/32 seeds."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -165,7 +166,7 @@
     "R129: affine extrapolation failed at unseen persistence .3."
   ],
   "unresolved_questions": [
-    "R133: recover a relation from raw triples with no equality primitive"
+    "R134: test if stronger drift displaces the persistence direction"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -186,7 +187,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R133: recover a relation from raw triples with no equality primitive"
+    "R134: test if stronger drift displaces the persistence direction"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -316,7 +317,8 @@
     "experiments/R129/report.md",
     "experiments/R130/report.md",
     "experiments/R131/report.md",
-    "experiments/R132/report.md"
+    "experiments/R132/report.md",
+    "experiments/R133/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -446,7 +448,8 @@
     "cd experiments/R129 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R130 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R131 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R132 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R132 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R133 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
