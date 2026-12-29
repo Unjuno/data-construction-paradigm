@@ -1,0 +1,6 @@
+## R90 all signs versus disjoint comparisons
+H. At fixed reads, retaining all informative block signs instead of disjoint disagreements removes the R89 increase in regret from 16 to 32 blocks.
+T. Fixed 16 short episodes. For 16 and 32 blocks, integrate the number h of informative blocks over drift. Given h, positive count u has equal mixture of Binomial(h,e) and Binomial(h,1−e). Evaluate expected posterior rate variance via independent episode likelihood ratios. Use bounded rounding of per-episode log likelihood ratios on a lattice and convolution or analytic bounds. Verify normalization, small exhaustive examples, and compare R89 controls. Report numerical uncertainty before interpreting very small risks.
+D. PASS if certified upper bound on gap at 32 is below lower bound at 16, FAIL for strict reverse, otherwise UNCERTAIN. No tuning after seeing signs.
+C. Repeated signs inside a two-pair block are redundant. Disjoint disagreements lose orientation-invariant evidence from cross-pair comparisons. Hardware reset cost still differs.
+U. R87 known two-rate prior, fixed policies. Certification should include numerical rounding or use rational inequalities. Structural proof using a stochastic map plus strictness is acceptable.
