@@ -206,3 +206,5 @@ R77 motivates using the observations within the label-generation process while m
 [R136](../experiments/R136/report.md) Without target hit tables, learned bit cut transfer MSE by .009864 vs pool given drift and orientation.
 
 [R137](../experiments/R137/report.md) Joint bit gain .000029 fell below .0005 with hidden drift.
+
+[R138](../experiments/R138/report.md) 16-view Bayes gain .000278 offset by .000228 extra readout loss. A larger gain at 64 views remains exploratory.

@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R137",
+  "last_completed_experiment": "R138",
   "current_hypotheses": [
-    "R138: integrate complementary information under correlated observations"
+    "R139: measure value of retaining co-occurrence at unchanged bit cost"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -138,7 +138,8 @@
     "Raw TV retention fell to .094 at L=4 under shared drift. Supplied sign symmetry restored full retention.",
     "Across scales the learned exclusion retained .9997 TV and recovered the partition in 63/64 seeds.",
     "Without target hit tables, learned bit cut transfer MSE by .009864 vs pool given drift and orientation.",
-    "Joint bit gain .000029 fell below .0005 with hidden drift."
+    "Joint bit gain .000029 fell below .0005 with hidden drift.",
+    "16-view Bayes gain .000278 offset by .000228 extra readout loss. A larger gain at 64 views remains exploratory."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -171,7 +172,7 @@
     "R137: returning the excluded bit did not improve by .0005."
   ],
   "unresolved_questions": [
-    "R138: integrate complementary information under correlated observations"
+    "R139: measure value of retaining co-occurrence at unchanged bit cost"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -192,7 +193,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R138: integrate complementary information under correlated observations"
+    "R139: measure value of retaining co-occurrence at unchanged bit cost"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -327,7 +328,8 @@
     "experiments/R134/report.md",
     "experiments/R135/report.md",
     "experiments/R136/report.md",
-    "experiments/R137/report.md"
+    "experiments/R137/report.md",
+    "experiments/R138/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -462,7 +464,8 @@
     "cd experiments/R134 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R135 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R136 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R137 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R137 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R138 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
