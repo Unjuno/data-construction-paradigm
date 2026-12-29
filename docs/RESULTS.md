@@ -146,3 +146,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R102](../experiments/R102/report.md) Independent diagnostic histories confirmed accuracy loss .08796 and MSE reduction 3.686e−9 with frozen thresholds.
 
 [R103](../experiments/R103/report.md) Selected vs zero advantage reversed at 2.573% auxiliary family mismatch. At 10% selected lost by 12.757e−9.
+
+[R104](../experiments/R104/report.md) Worst gap fell 6.856e−9 entirely by retuning. No switching or threshold change, with 4096 auxiliary transitions.

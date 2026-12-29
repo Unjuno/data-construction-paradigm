@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R103",
+  "last_completed_experiment": "R104",
   "current_hypotheses": [
-    "R104: bounded-mismatch robust signal design including abstention"
+    "R105: learn long-horizon estimates from short outcomes without a target decoder"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -104,7 +104,8 @@
     "Constructed bit accuracy .749605 at 64 auxiliary worlds gave no switching gain despite substantial cost.",
     "Threshold \u22121.25 lowered accuracy to .663 but reduced target regret by 4.420e\u22129 over zero threshold.",
     "Independent diagnostic histories confirmed accuracy loss .08796 and MSE reduction 3.686e\u22129 with frozen thresholds.",
-    "Selected vs zero advantage reversed at 2.573% auxiliary family mismatch. At 10% selected lost by 12.757e\u22129."
+    "Selected vs zero advantage reversed at 2.573% auxiliary family mismatch. At 10% selected lost by 12.757e\u22129.",
+    "Worst gap fell 6.856e\u22129 entirely by retuning. No switching or threshold change, with 4096 auxiliary transitions."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -131,7 +132,7 @@
     "R103: selected threshold lost to zero at 10% collection-level mismatch."
   ],
   "unresolved_questions": [
-    "R104: bounded-mismatch robust signal design including abstention"
+    "R105: learn long-horizon estimates from short outcomes without a target decoder"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -152,7 +153,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R104: bounded-mismatch robust signal design including abstention"
+    "R105: learn long-horizon estimates from short outcomes without a target decoder"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -253,7 +254,8 @@
     "experiments/R100/report.md",
     "experiments/R101/report.md",
     "experiments/R102/report.md",
-    "experiments/R103/report.md"
+    "experiments/R103/report.md",
+    "experiments/R104/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -354,7 +356,8 @@
     "cd experiments/R100 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R101 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R102 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R103 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R103 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R104 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
