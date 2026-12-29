@@ -25,3 +25,6 @@ R14 confirmed a strong hand prior and triggered a search with only one-step mech
 Separated R17 practical failure from R18 paired directional interaction. For the first computational observation study chose a process with independently verifiable exact labels instead of a hard unknown reference. R19 exposed severe missed events with fixed samples. Next hold the primitive transition budget fixed to distinguish observation construction from sample count.
 
 R20 separates primitive exposure from what is retained. The remaining bit-budget difference motivates a fixed-width comparison using only source counts.
+
+## R21–23
+Separating transmitted bits from internal memory exposed clipping as a source of reversal. After optimizing a streaming counter on known conditional distributions, removed rate labels from selection by pairing independent views. Next remove the oracle decoder. Keep the prior and analytic baselines for evaluation only.

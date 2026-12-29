@@ -44,3 +44,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R17](../experiments/R17/report.md) missed the practical threshold. [R18](../experiments/R18/report.md) confirmed a directional law interaction with matched pools. [R19](../experiments/R19/report.md) tests rare-event exposure for an exponential reference enumeration with a polynomial exact alternative.
 
 [R20](../experiments/R20/report.md) finds higher Bayes risk after temporal grouping at fixed transition count and verifies numerical sums by simulation.
+
+[R21](../experiments/R21/report.md) found a reversal under four-bit clipping. [R22](../experiments/R22/report.md) tested streaming counters. [R23](../experiments/R23/report.md) showed that paired observations helped source-only selection with a known decoder.

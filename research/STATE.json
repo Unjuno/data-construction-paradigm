@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R22",
+  "last_completed_experiment": "R23",
   "current_hypotheses": [
-    "R23: paired unlabeled counter selection"
+    "R24: source-only readout via independent paired flip counts"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -23,7 +23,8 @@
     "Fixed exposure missed flips in 30/32 at n=1024. Scaling exposure reduced error",
     "At equal exposure half-horizon endpoint counts increased Bayes MSE by .00045162",
     "Four-bit quantile favors flip counts but clipping reverses order",
-    "Source information counter lowers risk over clipping, close to constant thinning"
+    "Source information counter lowers risk over clipping, close to constant thinning",
+    "Paired source MI selection beats shuffled in 31/32 seeds using oracle readout"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -34,7 +35,7 @@
     "R17 mean hand minus selected exceeds .002 on decaying correction"
   ],
   "unresolved_questions": [
-    "Can paired unlabeled observations replace rate index access in counter selection?"
+    "Can paired source counts also train a transferable decoder without the latent prior?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -42,10 +43,11 @@
     "R09\u201311: supplied flux is a direct difference of predicted temperatures. One nonlinear law.",
     "R12\u201313 supply all thermal physics and local topology",
     "R15 uses a narrow human-defined grammar and known thermal physics",
-    "R19 supplies the transition family and has an efficient exact alternative given the rate"
+    "R19 supplies the transition family and has an efficient exact alternative given the rate",
+    "R23 removes hidden rates from selection only. Evaluation uses an oracle decoder."
   ],
   "next_experiments": [
-    "R23: paired unlabeled counter selection"
+    "R24: source-only readout via independent paired flip counts"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -65,7 +67,8 @@
     "experiments/R19/report.md",
     "experiments/R20/report.md",
     "experiments/R21/report.md",
-    "experiments/R22/report.md"
+    "experiments/R22/report.md",
+    "experiments/R23/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -85,7 +88,8 @@
     "cd experiments/R19 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R20 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R21 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R22 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R22 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R23 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

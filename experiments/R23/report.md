@@ -1,0 +1,6 @@
+## R23 pairing without index labels
+PASS. Shuffled minus paired risk .000707 [.00047,.00094], 31/32 wins. Paired .00200301 vs shuffled .00270953, clipping .00472602, R22 privileged selection .00204326 and constant .00210789. The small difference from privileged selection is descriptive. The criteria optimize different functions. Pairing selected (.5,.05) in 22/32 draws. Source count generation .051 s, shared search 3.716 s across 32 seeds excluding evaluation.
+
+Self-audit. Each view has independent binomial noise given the same hidden rate. Event waiting times are geometric, using independent exponential draws per state and view shared across candidates. This is equivalent in distribution to event-by-event acceptance. No ordering or hidden index is passed to the selection score. Pair membership supplies supervision. Both searches share the same finite-sample MI bias mechanism. The exact posterior decoder still uses a known rate distribution, so this test does not establish label-free end-to-end transfer.
+
+R19 environment. Run python check.py for constant and empirical counter checks then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. pairs.csv has timings shared per seed. All rates and transition probabilities are synthetic.
