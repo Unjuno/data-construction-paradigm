@@ -102,3 +102,5 @@ R77 motivates using the observations within the label-generation process while m
 [R84](../experiments/R84/report.md) Common flips changed mean excess MSE vs zero from −51.751 to +16.319 millionths with frozen decoding.
 
 [R85](../experiments/R85/report.md) 64 trusted short examples improved common-flip risk vs zero by 7.797e−6, with losses on two seeds.
+
+[R86](../experiments/R86/report.md) Unlabeled 32-pair disagreement test had 0.2004e−6 regret with supplied marginal and two known mechanisms.
