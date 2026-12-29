@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R46",
+  "last_completed_experiment": "R47",
   "current_hypotheses": [
-    "R47: charge midpoint access and measure price sensitivity"
+    "R48: phase allocation search under equal budget"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -47,7 +47,8 @@
     "Repeated labels beat more worlds under expensive inputs at fixed calibration budget",
     "At lower physical exposure optimal repeats fell from 29 to 4 while full risk approached 1",
     "Removing thinning nearly matched short raw endpoints, still .40916 worse than long counter",
-    "Separating single and double flips beat uncompressed endpoints by .02657 normalized risk"
+    "Separating single and double flips beat uncompressed endpoints by .02657 normalized risk",
+    "Unit midpoint price reverses advantage despite higher law information"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -58,10 +59,11 @@
     "R17 mean hand minus selected exceeds .002 on decaying correction",
     "R32 flag beats sum with 10% redraw",
     "R34 paired-MI binary partition beats flag at 10% redraw",
-    "R42 learned shrinkage beats coarse at one realized label"
+    "R42 learned shrinkage beats coarse at one realized label",
+    "R47 midpoint advantage survives unit marginal read price"
   ],
   "unresolved_questions": [
-    "What marginal midpoint read price removes the R46 advantage?"
+    "Does phase allocation change the unit-price ranking?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -78,7 +80,7 @@
     "R44 uses known deployment statistics for allocation and changes test exposure with training exposure"
   ],
   "next_experiments": [
-    "R47: charge midpoint access and measure price sensitivity"
+    "R48: phase allocation search under equal budget"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -122,7 +124,8 @@
     "experiments/R43/report.md",
     "experiments/R44/report.md",
     "experiments/R45/report.md",
-    "experiments/R46/report.md"
+    "experiments/R46/report.md",
+    "experiments/R47/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -166,7 +169,8 @@
     "cd experiments/R43 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R44 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R45 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R46 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R46 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R47 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
