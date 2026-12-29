@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R43",
+  "last_completed_experiment": "R44",
   "current_hypotheses": [
-    "R44: vary physical counter exposure and estimate calibration frontier"
+    "R45: compare retention and raw event limits under scarce observations"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -44,7 +44,8 @@
     "At 64 terminal labels coarse wins but full wins at 128. Occupied-bin variance dominates excess",
     "Learned shrinkage beats full and coarse terminal estimates but hurts original vs full",
     "One terminal outcome reversed R41 advantage; 16 restored it",
-    "Repeated labels beat more worlds under expensive inputs at fixed calibration budget"
+    "Repeated labels beat more worlds under expensive inputs at fixed calibration budget",
+    "At lower physical exposure optimal repeats fell from 29 to 4 while full risk approached 1"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -58,7 +59,7 @@
     "R42 learned shrinkage beats coarse at one realized label"
   ],
   "unresolved_questions": [
-    "How do shorter input acquisitions change optimal allocation and intrinsic risk?"
+    "How much of the shortest-exposure loss is due to counter thinning rather than missing events?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -71,10 +72,11 @@
     "R24 assumes independent flips and supplied scaling in its proxy",
     "R25\u201328 depend on designed reset protocols, fixed priors and known likelihoods",
     "R34\u201335 use exact source pair probabilities and oracle readouts",
-    "R38\u201340 finite calibration uses exact simulator probabilities as labels"
+    "R38\u201340 finite calibration uses exact simulator probabilities as labels",
+    "R44 uses known deployment statistics for allocation and changes test exposure with training exposure"
   ],
   "next_experiments": [
-    "R44: vary physical counter exposure and estimate calibration frontier"
+    "R45: compare retention and raw event limits under scarce observations"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -115,7 +117,8 @@
     "experiments/R40/report.md",
     "experiments/R41/report.md",
     "experiments/R42/report.md",
-    "experiments/R43/report.md"
+    "experiments/R43/report.md",
+    "experiments/R44/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -156,7 +159,8 @@
     "cd experiments/R40 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R41 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R42 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R43 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R43 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R44 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

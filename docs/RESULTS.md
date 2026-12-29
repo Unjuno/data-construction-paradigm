@@ -60,3 +60,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R37](../experiments/R37/report.md) and [R38](../experiments/R38/report.md) found opposing transfer effects. [R39](../experiments/R39/report.md) exposed symmetry-related optima. [R40](../experiments/R40/report.md) separated calibration variance from intrinsic risk and observed ranking changes between 64 and 128 labels.
 
 [R41](../experiments/R41/report.md) used learned one-bit partitions to regularize four-bit readouts. It improved terminal risk but hurt original-phase risk relative to full bin means.
+
+[R42](../experiments/R42/report.md) found a reversal under binary labels. [R43](../experiments/R43/report.md) confirmed the value of repeats at matched calibration exposure. [R44](../experiments/R44/report.md) varied the duration of the input observations and quantified the resulting loss of information.
