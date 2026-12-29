@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R121",
+  "last_completed_experiment": "R122",
   "current_hypotheses": [
-    "R122: test binary construction transfer when drift is also hidden"
+    "R123: transfer a complementary pair of masks within 64 bits"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -122,7 +122,8 @@
     "Eight four-step equality bits removed 62.35% of isolated-reset ambiguity with drift and order given.",
     "All 32 paired seeds selected equality, shuffled 0. Registered t decision uncertain for identical outcomes.",
     "Only 5/32 recovered equality at 256 worlds despite a unique population optimum.",
-    "Eight vs two views per world cut MSE by .002834 at fixed 512 observations."
+    "Eight vs two views per world cut MSE by .002834 at fixed 512 observations.",
+    "Equality within .000267 of best at 64 but gap .004302 at 256. Reflection obscures drift sign."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -151,7 +152,7 @@
     "R120: 256 worlds gave 5/32 exact recoveries, below 75 percent."
   ],
   "unresolved_questions": [
-    "R122: test binary construction transfer when drift is also hidden"
+    "R123: transfer a complementary pair of masks within 64 bits"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -172,7 +173,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R122: test binary construction transfer when drift is also hidden"
+    "R123: transfer a complementary pair of masks within 64 bits"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -291,7 +292,8 @@
     "experiments/R118/report.md",
     "experiments/R119/report.md",
     "experiments/R120/report.md",
-    "experiments/R121/report.md"
+    "experiments/R121/report.md",
+    "experiments/R122/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -410,7 +412,8 @@
     "cd experiments/R118 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R119 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R120 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R121 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R121 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R122 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
