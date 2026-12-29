@@ -1,0 +1,6 @@
+## R59 learned direction readout
+H. Empirical direction calibration on short episodes improves over assuming the mean error rate at long duration.
+T. Seeds 5900–5931, each with 32768 independent L=4 episodes and fixed eight probes. Random uniform k, orientation and R58 grid index per episode. Give learners only signed lead and mixed count, plus training orientation labels. No error rates, k or passage labels. Laplace-smoothed conditional frequencies (one pseudo-label each), compare lead only, and a single estimated mean report error used in plug-in. Lock before L=32 exact R58 equal-weight grid evaluation using supplied drift model. Include known mean, integrated and .05 controls. Record acquisition and fit costs separately. Check R58 replay.
+D. Paired across-seed mean of known-mean plug-in minus learned (h,k) risk; 95% t lower > 5e-7 PASS, upper below FAIL else UNCERTAIN.
+C. Direction labels require instrumented short worlds. The prior distribution is shared. Sampling error and rare histories may offset model flexibility. Most simulator structure is still supplied for drift.
+U. Calibration randomness only. No identification of common noise from duplicate pairs. No efficiency claim.
