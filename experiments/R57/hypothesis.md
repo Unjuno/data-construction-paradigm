@@ -1,0 +1,6 @@
+## R57 indistinguishable calibration worlds
+H. With a shared error in each duplicate pair, underestimating noise causes more than 1e-5 excess deployment MSE vs decoding the same selected policy with its true error.
+T. Independent fair hidden orientation for each of 256 calibration events. Both reports share one Bernoulli(c) flip per event then incur independent Bernoulli(.05) flips. Deployment observes one report per mixed event with fresh independent flips. Sweep c=0,.1,.2,.3,.4,.5. Use R56 L=4 selection and L=32 deployment; integrate over every disagreement count by binomial weights. Verify equality of entire duplicate law across c and compare to an intervention using two independently sampled error groups per event, same number of reports. Keep selected policies known to the decoder. Log costs and oracle regret.
+D. At c=.4 mean shared-design plug-in minus same-policy oracle risk >1e-5 PASS, below FAIL, UNCERTAIN within 1e-11 or failed probability checks.
+C. Independent group readings require access to separate error sources. High noise may make no probes preferable. Selection and decoding are distinct.
+U. Synthetic exact distributions, fair hidden orientations. No claim that observed repeated events have independent common errors in general.
