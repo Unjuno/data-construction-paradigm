@@ -1,0 +1,6 @@
+## R80 source-driven partition selection
+H. Minimizing cross-fitted hit loss over summary partitions yields lower transferred mixed policy risk than choosing a partition uniformly.
+T. R79 same six ratios, mixed only, 32 exploratory seeds 8000–8031. Floor total ups divided by widths 1,2,4,8 crossed with retaining or deleting observed orientation. Fit all eight with R79 parity crossfit. Choose first minimum cross-fit MSE to the path hit in width order then deletion before retention. Score policies with each set of labels and binary labels before target evaluation. Uniform comparator averages eight target risks exactly. Compare R79 partition and binary descriptively. Log search cost and frequency.
+D. Seed mean uniform minus chosen target risk across ratios, paired 95% t lower above 1e−6 PASS, upper below FAIL, else UNCERTAIN.
+C. Cross-fit hit accuracy favors predicting idiosyncratic path outcomes. Omitting orientation could bias policy scores even at low label MSE. Search reuses source paths and can overfit.
+U. Same known deployment law, partial automation within designed family. Uniform comparator evaluated with full search for accounting, single random deployment would require one fit.
