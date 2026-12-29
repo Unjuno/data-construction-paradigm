@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R66",
+  "last_completed_experiment": "R67",
   "current_hypotheses": [
-    "R67: population identifiability of mechanism vs switch frequency"
+    "R68: fixed-read tradeoff between mechanism information and terminal prediction"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -67,7 +67,8 @@
     "Causal reuse modestly beats prediction averaging under a stable mechanism",
     "Cumulative hard selection reverses sign under unannounced switches",
     "Soft forecasts help at assumed switch rate but hurt at faster rates",
-    "Evidence mixture gain below threshold at held-out rates"
+    "Evidence mixture gain below threshold at held-out rates",
+    "Count has negligible standalone mechanism MI yet helps interpret signed lead"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -82,10 +83,11 @@
     "R47 midpoint advantage survives unit marginal read price",
     "R48 reallocation restores joint advantage at unit read cost",
     "R64 stable reuse advantage extends to periodic shifts",
-    "R66 mixture beats fixed hazard by more than 1e-8"
+    "R66 mixture beats fixed hazard by more than 1e-8",
+    "R67 count and lead exceed twice the mechanism information of lead alone"
   ],
   "unresolved_questions": [
-    "How informative are current observation summaries about mechanism and switching?"
+    "Do deeper probes lower first-passage risk when endpoint reads must be sacrificed?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -105,7 +107,7 @@
     "R65 two-state filter depends on a supplied hazard; measured gains are small"
   ],
   "next_experiments": [
-    "R67: population identifiability of mechanism vs switch frequency"
+    "R68: fixed-read tradeoff between mechanism information and terminal prediction"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -169,7 +171,8 @@
     "experiments/R63/report.md",
     "experiments/R64/report.md",
     "experiments/R65/report.md",
-    "experiments/R66/report.md"
+    "experiments/R66/report.md",
+    "experiments/R67/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -233,7 +236,8 @@
     "cd experiments/R63 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R64 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R65 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R66 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R66 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R67 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
