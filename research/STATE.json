@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R86",
+  "last_completed_experiment": "R87",
   "current_hypotheses": [
-    "R87: quantify irreducible regret under hidden common flip rates"
+    "R88: pair independent sensor resets on one orientation to recover calibration without trusted labels"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -87,7 +87,8 @@
     "Forced zero probes improved risk by 12.044e\u22126 at L=22 and matched the source population choice.",
     "Common flips changed mean excess MSE vs zero from \u221251.751 to +16.319 millionths with frozen decoding.",
     "64 trusted short examples improved common-flip risk vs zero by 7.797e\u22126, with losses on two seeds.",
-    "Unlabeled 32-pair disagreement test had 0.2004e\u22126 regret with supplied marginal and two known mechanisms."
+    "Unlabeled 32-pair disagreement test had 0.2004e\u22126 regret with supplied marginal and two known mechanisms.",
+    "Under independent fair orientations, unlabelled common flip rates .05 and .50 are indistinguishable with 29.1802e\u22126 Bayes gap."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -108,7 +109,7 @@
     "R74 mean conditional advantage across read regimes with mandatory eight probes"
   ],
   "unresolved_questions": [
-    "R87: quantify irreducible regret under hidden common flip rates"
+    "R88: pair independent sensor resets on one orientation to recover calibration without trusted labels"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -129,7 +130,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R87: quantify irreducible regret under hidden common flip rates"
+    "R88: pair independent sensor resets on one orientation to recover calibration without trusted labels"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -213,7 +214,8 @@
     "experiments/R83/report.md",
     "experiments/R84/report.md",
     "experiments/R85/report.md",
-    "experiments/R86/report.md"
+    "experiments/R86/report.md",
+    "experiments/R87/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -297,7 +299,8 @@
     "cd experiments/R83 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R84 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R85 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R86 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R86 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R87 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

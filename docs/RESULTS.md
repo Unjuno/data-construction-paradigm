@@ -112,3 +112,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R85](../experiments/R85/report.md) 64 trusted short examples improved common-flip risk vs zero by 7.797e−6, with losses on two seeds.
 
 [R86](../experiments/R86/report.md) Unlabeled 32-pair disagreement test had 0.2004e−6 regret with supplied marginal and two known mechanisms.
+
+[R87](../experiments/R87/report.md) Under independent fair orientations, unlabelled common flip rates .05 and .50 are indistinguishable with 29.1802e−6 Bayes gap.
