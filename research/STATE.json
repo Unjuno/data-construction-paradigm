@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R62",
+  "last_completed_experiment": "R63",
   "current_hypotheses": [
-    "R63: passive reuse against fixed readout blend"
+    "R64: unannounced changes in observation mechanism"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -63,7 +63,8 @@
     "Empirical short direction readout beat mean-rate model under persistent episode noise",
     "Changing error persistence at fixed marginal reverses learned vs mean-rate ranking",
     "Unlabeled diagnosis at 128 episodes beats both static methods before charging adaptation",
-    "Dedicated diagnosis loses at small deployment groups and beats both fixed methods at 4096"
+    "Dedicated diagnosis loses at small deployment groups and beats both fixed methods at 4096",
+    "Causal reuse modestly beats prediction averaging under a stable mechanism"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -79,7 +80,7 @@
     "R48 reallocation restores joint advantage at unit read cost"
   ],
   "unresolved_questions": [
-    "Can causal reuse beat a fixed mixture without extra observations?"
+    "Can mechanism switches turn passive reuse into negative transfer?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -98,7 +99,7 @@
     "R59 uses labeled source orientation and supplied long-horizon drift model"
   ],
   "next_experiments": [
-    "R63: passive reuse against fixed readout blend"
+    "R64: unannounced changes in observation mechanism"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -158,7 +159,8 @@
     "experiments/R59/report.md",
     "experiments/R60/report.md",
     "experiments/R61/report.md",
-    "experiments/R62/report.md"
+    "experiments/R62/report.md",
+    "experiments/R63/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -218,7 +220,8 @@
     "cd experiments/R59 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R60 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R61 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R62 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R62 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R63 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
