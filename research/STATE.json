@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R69",
+  "last_completed_experiment": "R70",
   "current_hypotheses": [
-    "R70: complete static grid under cap 32"
+    "R71: transfer short-horizon gate selection"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -70,7 +70,8 @@
     "Evidence mixture gain below threshold at held-out rates",
     "Count has negligible standalone mechanism MI yet helps interpret signed lead",
     "At fixed reads 32 probes beat eight despite higher drift uncertainty",
-    "Lead-three checkpoint beats fixed 8,16,32 under known mixture"
+    "Lead-three checkpoint beats fixed 8,16,32 under known mixture",
+    "R69 gate survives complete fixed-depth audit through 32 at equal reads"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -89,7 +90,7 @@
     "R67 count and lead exceed twice the mechanism information of lead alone"
   ],
   "unresolved_questions": [
-    "Does the two-stage gain survive a complete static comparator grid?"
+    "Can the acquisition gate itself be selected using short processes?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -109,7 +110,7 @@
     "R65 two-state filter depends on a supplied hazard; measured gains are small"
   ],
   "next_experiments": [
-    "R70: complete static grid under cap 32"
+    "R71: transfer short-horizon gate selection"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -176,7 +177,8 @@
     "experiments/R66/report.md",
     "experiments/R67/report.md",
     "experiments/R68/report.md",
-    "experiments/R69/report.md"
+    "experiments/R69/report.md",
+    "experiments/R70/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -243,7 +245,8 @@
     "cd experiments/R66 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R67 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R68 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R69 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R69 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R70 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
