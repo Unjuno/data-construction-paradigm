@@ -1,15 +1,16 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
-  "current_phase": "A-C",
-  "last_completed_experiment": "R08",
+  "current_phase": "D: specified operator composition and adaptation",
+  "last_completed_experiment": "R09",
   "current_hypotheses": [
-    "R09: Can wave supervision transfer to held-out heat flux under nonlinear coupling?"
+    "R10: Does aligned velocity beat shuffled?"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
     "Velocity to strain uncertain at 64 shots",
     "Kinetic beats random and shuffled for velocity but loses to raw ridge",
-    "Orthogonal energy hurt velocity readout relative to random"
+    "Orthogonal energy hurt velocity readout relative to random",
+    "Pilot joint improves specified flux vs heat"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -24,19 +25,21 @@
     "No test of computational extrapolation"
   ],
   "next_experiments": [
-    "R09: Can wave supervision transfer to held-out heat flux under nonlinear coupling?"
+    "R10: Does aligned velocity beat shuffled?"
   ],
   "artifacts": [
     "docs/RESULTS.md",
     "experiments/R06/report.md",
     "experiments/R07/report.md",
-    "experiments/R08/report.md"
+    "experiments/R08/report.md",
+    "experiments/R09/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
     "cd experiments/R06 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R07 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R08 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R08 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R09 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
