@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R73",
+  "last_completed_experiment": "R74",
   "current_hypotheses": [
-    "R74: audit matched static selection and no probes"
+    "R75: equal candidate counts including no probes, held-out L=18"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -74,7 +74,8 @@
     "R69 gate survives complete fixed-depth audit through 32 at equal reads",
     "Source L=4 and historical larger sizes selected the same conditional threshold",
     "Held-out threshold 3 loses at reduced reads but wins at matched exposure",
-    "Matching source reads per target step reduced regret at L=20"
+    "Matching source reads per target step reduced regret at L=20",
+    "Matched static selection beat the mandatory gate on average, driven by low exposure"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -90,10 +91,11 @@
     "R48 reallocation restores joint advantage at unit read cost",
     "R64 stable reuse advantage extends to periodic shifts",
     "R66 mixture beats fixed hazard by more than 1e-8",
-    "R67 count and lead exceed twice the mechanism information of lead alone"
+    "R67 count and lead exceed twice the mechanism information of lead alone",
+    "R74 mandatory eight-probe gate beats matched static depth across ratios"
   ],
   "unresolved_questions": [
-    "Does conditional sensing beat exposure-matched static selection?"
+    "Can adaptive search retain a gain when zero probes and matched candidate counts are allowed?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -113,7 +115,7 @@
     "R65 two-state filter depends on a supplied hazard; measured gains are small"
   ],
   "next_experiments": [
-    "R74: audit matched static selection and no probes"
+    "R75: equal candidate counts including no probes, held-out L=18"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -184,7 +186,8 @@
     "experiments/R70/report.md",
     "experiments/R71/report.md",
     "experiments/R72/report.md",
-    "experiments/R73/report.md"
+    "experiments/R73/report.md",
+    "experiments/R74/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -255,7 +258,8 @@
     "cd experiments/R70 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R71 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R72 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R73 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R73 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R74 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

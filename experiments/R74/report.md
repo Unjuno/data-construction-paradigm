@@ -1,0 +1,5 @@
+## R74 comparator audit
+FAIL. Mean fixed minus gate risk −.00001747036. At ratios 1,2,3,4,6,8 the transferred static choices were 0,3,7,11,19,27. Conditional gates lost at 1,2,4, most severely at 1 (−.00010243) where the gate's mandatory eight probes displace valuable endpoint samples. Ratios 6 and 8 favored gating by .00000615 and .00000489. Thus R73 exposure matching alone does not establish a benefit of conditioning on observations.
+
+Self-audit. Both choices use short-world risk. Fixed search scored 198 candidate-ratio combinations vs 60 gates; source integration excluding reference generation took 4.30 s vs archived .585 s. Target diagnostics 2.69 vs 2.18 s. No runtime claim. Equal reads, policy-dependent transitions. Endpoint-policy replays within 1e-9. The gate family excludes zero probes, so next include the option to skip and match candidate counts.
+R25 environment, OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. static.csv repeats reference time by size. No sampling seeds.
