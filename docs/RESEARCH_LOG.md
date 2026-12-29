@@ -232,3 +232,5 @@ R77 motivates using the observations within the label-generation process while m
 [R149](../experiments/R149/report.md) Soft routing beat hard by .000527 but equal blending without calibration trailed soft by only .000137.
 
 [R150](../experiments/R150/report.md) Reusing deployment views beat equal blending by .0000991 on average but hurt aligned sensing.
+
+[R151](../experiments/R151/report.md) Short fitted blend vs raw reuse uncertain. Gains reversed at about 65% scrambled inputs.
