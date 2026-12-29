@@ -124,3 +124,5 @@ R77 motivates using the observations within the label-generation process while m
 [R95](../experiments/R95/report.md) Independent raw simulation confirmed opposite allocation rankings with simultaneous intervals excluding zero.
 
 [R96](../experiments/R96/report.md) Hidden-family adaptation lost to fixed four by 0.5204e−6 despite beating fixed eight.
+
+[R97](../experiments/R97/report.md) Adaptive choices tied fixed four in all sampled histories. Registered result UNCERTAIN.
