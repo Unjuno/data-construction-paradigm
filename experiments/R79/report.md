@@ -1,0 +1,6 @@
+## R79 empirical conditional labels
+PASS. Binary minus empirical mixed target MSE 4.164e−6 with paired 95% t interval [1.240,7.087]e−6. Empirical minus analytic +0.751e−6 descriptively. No equivalence claim. Binary, empirical and analytic label MSE .196250, .117000 and .116053. Empty-bin fallback .255%. Empirical fixed minus mixed +2.571e−6 [0.534,4.608]e−6 with losses at ratios 1 and 2.
+
+Self-audit. Each label uses its own measured summary with hit frequencies from disjoint paths. Independent row-wise check reproduces crossfit including fallback. The table is learned without hidden parameters. The bins are human-designed and the predictor still uses dynamics. This weakens the explanation that the exact counting table is necessary here. Shared estimation error and rare-bin bias remain possible. Next allow the machine to select bin resolution and inclusion of order.
+
+R25 CPU environment. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. empirical.csv records shared fields six times per seed/ratio. Same per-world costs as R78. Across 384 blocks source 10.657 s, paths 3.259 s, crossfit .226 s, analytic setup .006 s, scoring 1.492 s, memoized target evaluation 14.287 s excluding reference setup. Timing excludes some indexing overhead.

@@ -88,3 +88,5 @@ Mandatory probes made the low-budget gate uncompetitive. Unlike the original gat
 R77 motivates using the observations within the label-generation process while maintaining one independently drawn path per world. Distinguish extra readout and combinatorial integration costs from extra simulation.
 
 [R78](../experiments/R78/report.md) Conditional short labels reduced mixed target risk by 7.245e−6. Family contrast uncertain.
+
+[R79](../experiments/R79/report.md) Empirical bins improved mixed target risk vs binary by 4.164e−6.
