@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R37",
+  "last_completed_experiment": "R38",
   "current_hypotheses": [
-    "R38: independent replication with 64 calibration labels"
+    "R39: exchange trial counts under fixed sample count"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -38,7 +38,8 @@
     "Paired search loses at low redraw but matches oracle at 50% and 100%",
     "Independent phase paired MI matched binary oracle on four tested redraw rates",
     "At 4096 source pairs independent phase reduced binary risk by .00396",
-    "Removing phase helps terminal but harms original-phase transfer in frozen-code audit"
+    "Removing phase helps terminal but harms original-phase transfer in frozen-code audit",
+    "Fresh selections and 64 labels confirm opposite terminal and original-phase effects"
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -51,7 +52,8 @@
     "R34 paired-MI binary partition beats flag at 10% redraw"
   ],
   "unresolved_questions": [
-    "Does target-specific sign reversal survive finite calibration and equal observation counts?"
+    "Does exposure asymmetry determine transfer direction?",
+    "At what calibration sizes does the four-bit readout recover?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -66,7 +68,7 @@
     "R34\u201335 use exact source pair probabilities and oracle readouts"
   ],
   "next_experiments": [
-    "R38: independent replication with 64 calibration labels"
+    "R39: exchange trial counts under fixed sample count"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -101,7 +103,8 @@
     "experiments/R34/report.md",
     "experiments/R35/report.md",
     "experiments/R36/report.md",
-    "experiments/R37/report.md"
+    "experiments/R37/report.md",
+    "experiments/R38/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -136,7 +139,8 @@
     "cd experiments/R34 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R35 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R36 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R37 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R37 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R38 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
