@@ -1,0 +1,6 @@
+## R76 finite short validation
+H. With 4096 validation episodes per ratio at L=8, the R75 mixed family retains an advantage over fixed depths when transferred to L=18.
+T. 32 fresh seeds 7600–7631. Same six ratios and families. For each episode sample drift, order and report mechanism; simulate 32 potential probes plus enough independent endpoint pairs for every depth under the budget. Use common potential observations and exact short first-passage probabilities as validation labels. Each depth uses the first d reports and the first B−d pair endpoints, so the two read budgets agree. Apply R68 known-mixture posterior given total ups, mixed count and signed lead. Choose lowest empirical squared error per family at nested 256 and 4096 episodes. Lock before evaluating exact long risks. Log costs and agreement with R75. Verify mean short risks against R75 and gate logic. 
+D. At 4096, seed-averaged fixed minus mixed across ratios, paired 95% t lower >1e-6 PASS, upper below FAIL, else UNCERTAIN.
+C. Correlated common draws reduce validation noise. Exact labels and posterior knowledge remain privileged. Full source acquisition costs B+32 reads per episode across all candidate depths. Small candidate gaps may be indistinguishable.
+U. Selection uncertainty only, same historical target. Diagnostic 256 subset. No time or sample efficiency claim.
