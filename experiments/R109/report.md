@@ -1,0 +1,6 @@
+## R109 constant exposure counterexample
+FAIL. Grid minus learned −.005882 [−.007532,−.004232]. MSE grid .037804, learned .043686, fixed a .055830, hand .055803, shuffled-size .036931, constant .039287 and supplied posterior .033291. Learned mean exponent .68315. Constant beats learned by .004399 MSE, although learned MAE .16627 beats constant .17509. Relative to the posterior reference, .010395 MSE remains unexplained by the observation limit alone.
+
+Self-audit. Under a fixed number of observations the noise in mean displacement does not vanish as size grows. Scaling can amplify noise. Posterior uses the known test law and is only a privileged control. Given total ups, absence of mixed pairs has probability independent of drift, and no orientation observation implies the fair prior. Count moments, normalization and missing-order averaging checked. Comparison with R108 also changes the sample draws. Next estimate signal reliability from internal replication.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. fixed.csv source 2.451 s, grid fit including search 3.474 s vs learned .982 s, shared test .615 s, learned prediction .052 s, audit .236 s. Each test input uses 128 reset pairs, 256 transitions, up to 129 reads using the first mixed midpoint. This is approximate aggregate prediction.

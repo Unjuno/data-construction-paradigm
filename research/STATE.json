@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R108",
+  "last_completed_experiment": "R109",
   "current_hypotheses": [
-    "R109: stress dispersion transfer under constant 256-step measurements"
+    "R110: estimate signal reliability from replicated source counts and shrink observed displacement"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -109,7 +109,8 @@
     "Learned short-hit regression reduced long MSE by .006472 with invertible scaling. Blind slightly beat full.",
     "Order removal helped at 2048 but hurt at 8192 examples per size. Decay beat blind and permutation.",
     "Short-hit grid search beat uniform by .003819 but lost to hand scaling by .001405 at L=28.",
-    "Source dispersion estimated exponent .99965 and cut long-horizon MSE by .001746 vs short outcome grid."
+    "Source dispersion estimated exponent .99965 and cut long-horizon MSE by .001746 vs short outcome grid.",
+    "Fixed 256-step budget reversed R108. Dispersion scaling lost to constant by .004399 MSE."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -133,10 +134,11 @@
     "R93: redistributing eight-block episodes to four did not reduce supplied-law risk.",
     "R96: first classify the mechanism then allocate did not beat both fixed groupings.",
     "R100: a MAP diagnostic from 64 auxiliary worlds did not induce useful switching.",
-    "R103: selected threshold lost to zero at 10% collection-level mismatch."
+    "R103: selected threshold lost to zero at 10% collection-level mismatch.",
+    "R109: dispersion scaling failed at fixed 256-step observation count."
   ],
   "unresolved_questions": [
-    "R109: stress dispersion transfer under constant 256-step measurements"
+    "R110: estimate signal reliability from replicated source counts and shrink observed displacement"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -157,7 +159,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R109: stress dispersion transfer under constant 256-step measurements"
+    "R110: estimate signal reliability from replicated source counts and shrink observed displacement"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -263,7 +265,8 @@
     "experiments/R105/report.md",
     "experiments/R106/report.md",
     "experiments/R107/report.md",
-    "experiments/R108/report.md"
+    "experiments/R108/report.md",
+    "experiments/R109/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -369,7 +372,8 @@
     "cd experiments/R105 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R106 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R107 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R108 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R108 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R109 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
