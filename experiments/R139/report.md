@@ -1,0 +1,6 @@
+## R139 overlap is informative but insufficient
+FAIL. Marginal minus full Bayes MSE .00008642 [.00006675,.00010610] below .0002. Retaining overlap added 1.623 bits of summary entropy but only .00424 bits of information on (k,law). Duplicate added zero. Random partner added .00869 bits and reduced risk .00020013 descriptively. Mean full risk .019701 for the learned partner and .019609 for the random one. One random draw per mask is insufficient to rank methods confidently.
+
+Self-audit. For independent exchangeable observations, multinomial count likelihood depends on the four-cell table. The two totals discard overlap. Reaggregation matched R138, bit complementation preserved risk, and expected squared posterior-mean change matched the risk difference. More entropy of the summary need not translate to a large gain. This is an audit with given law, prior and orientation. Next optimize within temporal-bit cells using only source covariance.
+
+R25 CPU. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. overlap.csv .321 s using saved R137 masks and cached references. No new training observations. Deployment cost identical if overlap is counted before pairing information is discarded.

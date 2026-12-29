@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R138",
+  "last_completed_experiment": "R139",
   "current_hypotheses": [
-    "R139: measure value of retaining co-occurrence at unchanged bit cost"
+    "R140: search within temporal-bit cells under matched exposure"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -139,7 +139,8 @@
     "Across scales the learned exclusion retained .9997 TV and recovered the partition in 63/64 seeds.",
     "Without target hit tables, learned bit cut transfer MSE by .009864 vs pool given drift and orientation.",
     "Joint bit gain .000029 fell below .0005 with hidden drift.",
-    "16-view Bayes gain .000278 offset by .000228 extra readout loss. A larger gain at 64 views remains exploratory."
+    "16-view Bayes gain .000278 offset by .000228 extra readout loss. A larger gain at 64 views remains exploratory.",
+    "Overlap added .00424 bits about the latent state but reduced MSE only .000086. Random partners merited a stronger control."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -169,10 +170,11 @@
     "R123: complementary equal split did not meet .0003 improvement at 64 probes.",
     "R126: L=8 probability scores increased mean deployment MSE by .000270 vs normalized selection.",
     "R129: affine extrapolation failed at unseen persistence .3.",
-    "R137: returning the excluded bit did not improve by .0005."
+    "R137: returning the excluded bit did not improve by .0005.",
+    "R139: retaining overlap did not reduce MSE by .0002 for R137 masks."
   ],
   "unresolved_questions": [
-    "R139: measure value of retaining co-occurrence at unchanged bit cost"
+    "R140: search within temporal-bit cells under matched exposure"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -193,7 +195,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R139: measure value of retaining co-occurrence at unchanged bit cost"
+    "R140: search within temporal-bit cells under matched exposure"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -329,7 +331,8 @@
     "experiments/R135/report.md",
     "experiments/R136/report.md",
     "experiments/R137/report.md",
-    "experiments/R138/report.md"
+    "experiments/R138/report.md",
+    "experiments/R139/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -465,7 +468,8 @@
     "cd experiments/R135 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R136 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R137 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R138 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R138 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R139 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

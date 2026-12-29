@@ -208,3 +208,5 @@ R77 motivates using the observations within the label-generation process while m
 [R137](../experiments/R137/report.md) Joint bit gain .000029 fell below .0005 with hidden drift.
 
 [R138](../experiments/R138/report.md) 16-view Bayes gain .000278 offset by .000228 extra readout loss. A larger gain at 64 views remains exploratory.
+
+[R139](../experiments/R139/report.md) Overlap added .00424 bits about the latent state but reduced MSE only .000086. Random partners merited a stronger control.
