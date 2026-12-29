@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R147",
+  "last_completed_experiment": "R148",
   "current_hypotheses": [
-    "R148: route representations by unlabelled evidence of order loss"
+    "R149: compare soft routing and uncalibrated averaging"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -148,7 +148,8 @@
     "Shifted excluded minus local MSE .001580. Small mean phase change did not establish individual stability.",
     "Mean absolute phase cost .000797 exceeded the small signed .000111, with 19 losses and 13 gains.",
     "Triple scrambling raised local MSE .006931, of which .005646 was conditional risk increase for the fixed summary. Reversal cost zero.",
-    "Sorting improved scrambled MSE by .004208 but worsened aligned by .002638. Augmentation recovered only readout loss."
+    "Sorting improved scrambled MSE by .004208 but worsened aligned by .002638. Augmentation recovered only readout loss.",
+    "64-world hard routing gain .000303 [.000102,.000504] uncertain at .0005 margin. 256 needed 1536 calibration steps."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -182,7 +183,7 @@
     "R139: retaining overlap did not reduce MSE by .0002 for R137 masks."
   ],
   "unresolved_questions": [
-    "R148: route representations by unlabelled evidence of order loss"
+    "R149: compare soft routing and uncalibrated averaging"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -203,7 +204,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R148: route representations by unlabelled evidence of order loss"
+    "R149: compare soft routing and uncalibrated averaging"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -348,7 +349,8 @@
     "experiments/R144/report.md",
     "experiments/R145/report.md",
     "experiments/R146/report.md",
-    "experiments/R147/report.md"
+    "experiments/R147/report.md",
+    "experiments/R148/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -493,7 +495,8 @@
     "cd experiments/R144 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R145 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R146 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R147 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R147 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R148 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
