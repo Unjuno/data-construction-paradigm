@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R281",
+  "last_completed_experiment": "R282",
   "current_hypotheses": [
-    "R282: unlabeled channel adaptation with frozen acquisition"
+    "R283: test shared replacement masks with identical single-path laws"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -282,7 +282,8 @@
     "Path-level decisions beat fixed schedules on 23/45 cells, maximum TV gain .001070 at budget 11.",
     "A single choice attained R278 peak TV and transferred positively to four neighboring rates.",
     "Learned routing gained .000955 signed separation with 65536 full groups per law.",
-    "Frozen routing helped at .35 but hurt at .75 where decoder mismatch dominated."
+    "Frozen routing helped at .35 but hurt at .75 where decoder mismatch dominated.",
+    "Unlabeled decoder adaptation gained .004485 at .75 but differed little from adapted fixed."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -342,7 +343,7 @@
     "R277: path scheduling beats buffered at .52"
   ],
   "unresolved_questions": [
-    "R282: unlabeled channel adaptation with frozen acquisition"
+    "R283: test shared replacement masks with identical single-path laws"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -363,7 +364,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R282: unlabeled channel adaptation with frozen acquisition"
+    "R283: test shared replacement masks with identical single-path laws"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -642,7 +643,8 @@
     "experiments/R278/report.md",
     "experiments/R279/report.md",
     "experiments/R280/report.md",
-    "experiments/R281/report.md"
+    "experiments/R281/report.md",
+    "experiments/R282/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -921,7 +923,8 @@
     "cd experiments/R278 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R279 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R280 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R281 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R281 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R282 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
