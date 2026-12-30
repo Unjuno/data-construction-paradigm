@@ -574,3 +574,5 @@ R77 motivates using the observations within the label-generation process while m
 [R320](../experiments/R320/report.md) Staggering improved gap-20 MAE by .01915 but a single dominant cluster performed better.
 
 [R321](../experiments/R321/report.md) Independent unlabeled validation improved average MAE .00339, concentrated at gap 4.
+
+[R322](../experiments/R322/report.md) Within-panel span reduced MAE by .00486 at matched cost but selected the worse center at unseen gap 8.

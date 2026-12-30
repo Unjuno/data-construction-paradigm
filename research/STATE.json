@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R321",
+  "last_completed_experiment": "R322",
   "current_hypotheses": [
-    "R322: use co-detection span to route within original budget"
+    "R323: learn relative support and plan coverage without a span cutoff"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -322,7 +322,8 @@
     "After calibration a contiguous baseline beat learned placement by .001071 external MAE and avoided source search.",
     "Two centers reduced gap-20 risk by .07257 but slightly hurt at gap 4.",
     "Staggering improved gap-20 MAE by .01915 but a single dominant cluster performed better.",
-    "Independent unlabeled validation improved average MAE .00339, concentrated at gap 4."
+    "Independent unlabeled validation improved average MAE .00339, concentrated at gap 4.",
+    "Within-panel span reduced MAE by .00486 at matched cost but selected the worse center at unseen gap 8."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -389,7 +390,7 @@
     "R318: source selection beats calibrated contiguous by .002"
   ],
   "unresolved_questions": [
-    "R322: use co-detection span to route within original budget"
+    "R323: learn relative support and plan coverage without a span cutoff"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -410,7 +411,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R322: use co-detection span to route within original budget"
+    "R323: learn relative support and plan coverage without a span cutoff"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -729,7 +730,8 @@
     "experiments/R318/report.md",
     "experiments/R319/report.md",
     "experiments/R320/report.md",
-    "experiments/R321/report.md"
+    "experiments/R321/report.md",
+    "experiments/R322/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1048,7 +1050,8 @@
     "cd experiments/R318 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R319 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R320 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R321 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R321 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R322 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

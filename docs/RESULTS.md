@@ -582,3 +582,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R320](../experiments/R320/report.md) Staggering improved gap-20 MAE by .01915 but a single dominant cluster performed better.
 
 [R321](../experiments/R321/report.md) Independent unlabeled validation improved average MAE .00339, concentrated at gap 4.
+
+[R322](../experiments/R322/report.md) Within-panel span reduced MAE by .00486 at matched cost but selected the worse center at unseen gap 8.
