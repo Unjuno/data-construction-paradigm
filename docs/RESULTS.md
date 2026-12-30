@@ -716,3 +716,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R387](../experiments/R387/report.md) R387: Maximum-count gate gained .001322 over five laws with 524288 null scans, still lost at weak bias.
 
 [R388](../experiments/R388/report.md) R388: All marginal probabilities 15/64 yet the gate incurred .065726 harm under even starts. Known even shifts retained low regret.
+
+[R389](../experiments/R389/report.md) R389: Pair tests selected even shifts in 255/256 paths under parity, all shifts on uniform and identity at quarter bias.
