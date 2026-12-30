@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R268",
+  "last_completed_experiment": "R269",
   "current_hypotheses": [
-    "R269: quantify evidence destroyed by random replacement"
+    "R270: characterize the change of optimal decision under noise"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -269,7 +269,8 @@
     "At 2048 bits fixed exceeded adaptive graph recovery by .14844, dual reached .99902.",
     "Dual observation TV .02966 exceeded two single-channel groups at equal 12 readings.",
     "At 8192 labels per law dual change counts gained .02530 signed separation over repeated counts.",
-    "Unlabeled alignment restored frozen separation .028186 at 128 and 512 groups."
+    "Unlabeled alignment restored frozen separation .028186 at 128 and 512 groups.",
+    "25 percent replacement retained .2197 of clean TV with hidden masks, .2659 disclosed."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -326,7 +327,7 @@
     "R262: two universal upgrades suffice for every design"
   ],
   "unresolved_questions": [
-    "R269: quantify evidence destroyed by random replacement"
+    "R270: characterize the change of optimal decision under noise"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -347,7 +348,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R269: quantify evidence destroyed by random replacement"
+    "R270: characterize the change of optimal decision under noise"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -613,7 +614,8 @@
     "experiments/R265/report.md",
     "experiments/R266/report.md",
     "experiments/R267/report.md",
-    "experiments/R268/report.md"
+    "experiments/R268/report.md",
+    "experiments/R269/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -879,7 +881,8 @@
     "cd experiments/R265 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R266 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R267 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R268 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R268 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R269 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

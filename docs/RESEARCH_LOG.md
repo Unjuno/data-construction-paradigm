@@ -468,3 +468,5 @@ R77 motivates using the observations within the label-generation process while m
 [R267](../experiments/R267/report.md) At 8192 labels per law dual change counts gained .02530 signed separation over repeated counts.
 
 [R268](../experiments/R268/report.md) Unlabeled alignment restored frozen separation .028186 at 128 and 512 groups.
+
+[R269](../experiments/R269/report.md) 25 percent replacement retained .2197 of clean TV with hidden masks, .2659 disclosed.
