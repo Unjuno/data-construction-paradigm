@@ -278,3 +278,5 @@ R77 motivates using the observations within the label-generation process while m
 [R172](../experiments/R172/report.md) Sorting by law induces .979 sharing and .027023 excess over pooled on the same worlds.
 
 [R173](../experiments/R173/report.md) Variance bound never triggered, no empirical benefit, zero-variance t decision undefined.
+
+[R174](../experiments/R174/report.md) Lower-tail screen rejects 32/32 law deployments and 0/32 persistence, empirical law gain .026817.
