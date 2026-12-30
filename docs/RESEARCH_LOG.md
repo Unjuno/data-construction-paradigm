@@ -444,3 +444,5 @@ R77 motivates using the observations within the label-generation process while m
 [R255](../experiments/R255/report.md) Pattern learning retained .883 of optimal separation but recovered exact parity in 24/64 fits.
 
 [R256](../experiments/R256/report.md) Validation recovered 60/64 hidden graphs and .926 of optimal separation.
+
+[R257](../experiments/R257/report.md) 512 unlabeled groups recovered 128/128 graphs under common symbol coding.
