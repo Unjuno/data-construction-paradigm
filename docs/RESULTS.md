@@ -328,3 +328,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R193](../experiments/R193/report.md) Fourfold labels reduce role energy .001411. Spacing five ablation inconclusive at 4x.
 
 [R194](../experiments/R194/report.md) Population role effect reverses: original minus average +.002697 at 1 and -.000399 at 5.
+
+[R195](../experiments/R195/report.md) Role penalty declines across sampled spacings but never reverses at strengths .30 or .45.

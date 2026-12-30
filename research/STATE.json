@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R194",
+  "last_completed_experiment": "R195",
   "current_hypotheses": [
-    "R195: map population sign change across spacing and strength"
+    "R196: test continuous dependence on local observation memory"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -195,7 +195,8 @@
     "True roles worse than random partition by .001179 and pooled by .002614.",
     "Swap averaging fixed weights reduces MSE .002353. Role cross term changes sign by spacing.",
     "Fourfold labels reduce role energy .001411. Spacing five ablation inconclusive at 4x.",
-    "Population role effect reverses: original minus average +.002697 at 1 and -.000399 at 5."
+    "Population role effect reverses: original minus average +.002697 at 1 and -.000399 at 5.",
+    "Role penalty declines across sampled spacings but never reverses at strengths .30 or .45."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -232,10 +233,11 @@
     "R167: own equality beats midpoint by .0005",
     "R182: subtraction of spacing-one equality rescues spacing three",
     "R188: clock identification improves prediction over fixed five",
-    "R191: explicit identity improves over random partition by .0005"
+    "R191: explicit identity improves over random partition by .0005",
+    "R195: unique sign crossing at all five strengths"
   ],
   "unresolved_questions": [
-    "R195: map population sign change across spacing and strength"
+    "R196: test continuous dependence on local observation memory"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -256,7 +258,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R195: map population sign change across spacing and strength"
+    "R196: test continuous dependence on local observation memory"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -448,7 +450,8 @@
     "experiments/R191/report.md",
     "experiments/R192/report.md",
     "experiments/R193/report.md",
-    "experiments/R194/report.md"
+    "experiments/R194/report.md",
+    "experiments/R195/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -640,7 +643,8 @@
     "cd experiments/R191 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R192 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R193 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R194 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R194 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R195 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
