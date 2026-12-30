@@ -1,0 +1,6 @@
+## R413 — PASS against fixed rules
+Cloud CPU, Python, NumPy, SciPy and scikit-learn. Run OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. Elapsed 30.49 s including simulation and evaluation.
+
+The tree shared unless log count exceeded 6.5848982 and empirical dependence exceeded .1721041. Mean endpoint MAE .0576513 improved over separate by .00010891 [.00007431,.00014351] and shared by .00005971 [.00004956,.00006985] (paired 97.5%). The budget-only rule achieved .0576508. Its difference from the tree was −.00000053 [−.00000139,.00000034] descriptively. For (7,8) at 256 the learned choice increased error by .000184 against separate.
+
+Training used 288 simulated policies with 576 paired risk labels from the exact evaluator, evaluation 576 fresh policies. Each path used 4096 full scans via nested counts plus R400 source learning. Test spacing values were excluded from tree training. The simulator maps latent events to observed distances before computing dependence. Only that scalar and count reach the tree. Equal spacings collapse to a single column. No evidence yet that the extra sensor statistic adds value. Gains over constants could come from budget alone. This tests selection under a known time law, not autonomous discovery of the law. R414 freezes both decisions for an independent comparison.

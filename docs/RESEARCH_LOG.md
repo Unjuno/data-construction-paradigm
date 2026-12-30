@@ -756,3 +756,5 @@ R77 motivates using the observations within the label-generation process while m
 [R411](../experiments/R411/report.md) Sharing 64 narrow scans beat separate balanced training by .001199 endpoint MAE.
 
 [R412](../experiments/R412/report.md) Pooling reversed sign with sample size for gaps 4 and 5, with harm .000324 at 2048 per class.
+
+[R413](../experiments/R413/report.md) Learned sharing beat fixed choices on held-out spacing pairs but yielded no clear gain over budget alone.
