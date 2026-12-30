@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R359",
+  "last_completed_experiment": "R360",
   "current_hypotheses": [
-    "R360: Test expansion selection across multiple widths against fixed unit."
+    "R361: Compare direct sparse reads and derived pooled observations at fixed bandwidth."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -360,7 +360,8 @@
     "R356: All eight source validations selected unit mass, reproducing fixed unit schedules at 1228800 extra readings per fit.",
     "R357: Leaf agreement chose 1.5 in eight fits and lost .002250 MAE to unit, failing noninferiority.",
     "R358: Estimated source utility selected unit in all eight replays and beat leaf agreement by .002250.",
-    "R359: Utility selected unit in eight new fits and beat leaf agreement by .002618. No observed gain over fixed unit."
+    "R359: Utility selected unit in eight new fits and beat leaf agreement by .002618. No observed gain over fixed unit.",
+    "R360: Adaptive expansion missed the .0003 margin against fixed unit across widths despite five fits varying choices."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -431,10 +432,11 @@
     "R333: Duplicate reconstruction penalty exceeds .001.",
     "R345: Fixed perfect-direction mapping captures half of local oracle headroom.",
     "R353: Triplet duplication stays within .003 MAE of fine calibration.",
-    "R357: Preserving leaf identities selects a strength within .001 of unit mass."
+    "R357: Preserving leaf identities selects a strength within .001 of unit mass.",
+    "R360: Cross-width source adaptation gains >.0003 vs unit."
   ],
   "unresolved_questions": [
-    "R360: Test expansion selection across multiple widths against fixed unit."
+    "R361: Compare direct sparse reads and derived pooled observations at fixed bandwidth."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -457,7 +459,7 @@
     "R349\u2013351: Fixed two-hit objective and wide source scan labels. Direct learned layouts use greedy subset search and matched source pooling."
   ],
   "next_experiments": [
-    "R360: Test expansion selection across multiple widths against fixed unit."
+    "R361: Compare direct sparse reads and derived pooled observations at fixed bandwidth."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -814,7 +816,8 @@
     "experiments/R356/report.md",
     "experiments/R357/report.md",
     "experiments/R358/report.md",
-    "experiments/R359/report.md"
+    "experiments/R359/report.md",
+    "experiments/R360/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1171,7 +1174,8 @@
     "cd experiments/R356 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R357 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R358 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R359 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R359 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R360 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

@@ -650,3 +650,5 @@ R77 motivates using the observations within the label-generation process while m
 [R358](../experiments/R358/report.md) R358: Estimated source utility selected unit in all eight replays and beat leaf agreement by .002250.
 
 [R359](../experiments/R359/report.md) R359: Utility selected unit in eight new fits and beat leaf agreement by .002618. No observed gain over fixed unit.
+
+[R360](../experiments/R360/report.md) R360: Adaptive expansion missed the .0003 margin against fixed unit across widths despite five fits varying choices.
