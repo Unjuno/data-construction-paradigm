@@ -1,0 +1,4 @@
+## R290 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Clock 7 won all six comparisons. State-change risks .139055/.053393/.002808 versus clock 8 .145772/.060650/.004261. Flag risks at 7 .122329/.037025/.000829. Clock 4 remains at .265578. The binomial likelihood ratio increases in the count. Its crossing determines TV from two CDFs, checked against full probability sums within 1e−11. Scoring 78 cells .040 s, audit 1.439 s.
+No trajectories were stepped. For a hypothetical direct simulator using 64-bit uniform thresholds and two fresh bits only on reset, expected bits at 7 and 65536 steps are 65536 times (64 + 2 times mean reset probability), approximately 4.195 million. This is an illustrative discretization. Selection assumes both deployed amplitudes equal one. Test a nuisance amplitude that aliases the winning clock.

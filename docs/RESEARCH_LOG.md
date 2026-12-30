@@ -510,3 +510,5 @@ R77 motivates using the observations within the label-generation process while m
 [R288](../experiments/R288/report.md) Short-clock interpolation reached .01471 MAE at L32 with extra access and fixed scaling.
 
 [R289](../experiments/R289/report.md) Clock ambiguity forced .26558 absolute risk at L32 even with unlimited L4 samples.
+
+[R290](../experiments/R290/report.md) Clock 7 minimized risk across measured budgets with known amplitude, reaching .002808 at 65536.
