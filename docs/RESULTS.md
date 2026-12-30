@@ -768,3 +768,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R413](../experiments/R413/report.md) Learned sharing beat fixed choices on held-out spacing pairs but yielded no clear gain over budget alone.
 
 [R414](../experiments/R414/report.md) Frozen dependence tree gain over count-only below .00001 at 2048 per class.
+
+[R415](../experiments/R415/report.md) Short destination observations beat the binary identifiability floor by .089671 at level 32 for two jump laws.
