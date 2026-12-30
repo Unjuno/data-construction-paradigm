@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R274",
+  "last_completed_experiment": "R275",
   "current_hypotheses": [
-    "R275: route remaining readings after inspecting endpoints"
+    "R276: compare causal scheduling to buffered observation"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -275,7 +275,8 @@
     "Site-specific omission preserved one-group TV on all 729 profiles.",
     "Unlabeled calibration recovered 507/512 joint switches, gaining .001423 signed separation over endpoints.",
     "Middle observations at .75 improve two-group evidence, but three endpoint groups win at equal readings.",
-    "Unique fixed-policy crossover certified between .51949739456 and .51949740947."
+    "Unique fixed-policy crossover certified between .51949739456 and .51949740947.",
+    "Conditional observation gained .000171 TV at .5, below the .0005 criterion."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -329,10 +330,11 @@
     "R247: silence count adds more than .002",
     "R248: source-selected event gains >.002",
     "R259: absolute correlation recovery above 90 percent",
-    "R262: two universal upgrades suffice for every design"
+    "R262: two universal upgrades suffice for every design",
+    "R275: conditional gain exceeds .0005 TV at .5"
   ],
   "unresolved_questions": [
-    "R275: route remaining readings after inspecting endpoints"
+    "R276: compare causal scheduling to buffered observation"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -353,7 +355,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R275: route remaining readings after inspecting endpoints"
+    "R276: compare causal scheduling to buffered observation"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -625,7 +627,8 @@
     "experiments/R271/report.md",
     "experiments/R272/report.md",
     "experiments/R273/report.md",
-    "experiments/R274/report.md"
+    "experiments/R274/report.md",
+    "experiments/R275/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -897,7 +900,8 @@
     "cd experiments/R271 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R272 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R273 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R274 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R274 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R275 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
