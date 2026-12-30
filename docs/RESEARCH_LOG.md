@@ -362,3 +362,5 @@ R77 motivates using the observations within the label-generation process while m
 [R214](../experiments/R214/report.md) Strength shift .60 to .75 widens automatic transfer gap .07050 at L32 and 256 views.
 
 [R215](../experiments/R215/report.md) Classifier diversity failed on automatic code, shifted change −.00287, while equality gained .01707.
+
+[R216](../experiments/R216/report.md) Diversifying discovery harms shifted accuracy by .04433, reversal success drops 32 to 20.
