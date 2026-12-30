@@ -606,3 +606,5 @@ R77 motivates using the observations within the label-generation process while m
 [R336](../experiments/R336/report.md) R336: Independent blind gain .001712, long minus short .002159. Gap four harm did not replicate.
 
 [R337](../experiments/R337/report.md) R337: Raw classifier gain .000779 uncertain vs .001. Centering exploratory gain .001677.
+
+[R338](../experiments/R338/report.md) R338: Centering reduced MAE by .000804 and coordinate flip rate by .21520 on independent deployments.

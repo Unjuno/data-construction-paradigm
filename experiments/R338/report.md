@@ -1,0 +1,7 @@
+## R338 — PASS
+Cloud CPU, NumPy SciPy scikit-learn, three workers. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+On 12 fresh fits balanced MAE .068856, designed .067557, raw .068287, centered .067483. Raw minus centered .000804 [.000581,.001028]. Flip rates .25761 and .04241, difference .21520 [.20002,.23037]. Both intervals use the registered Bonferroni adjustment. Direction accuracies .95354 designed, .75513 raw, .85516 centered. The classifier with the best orientation accuracy need not give the lowest sample endpoint risk.
+
+Of 12096 perturbations 4618 moved a positive bit across the cut. Without crossing, raw flipped 25.85% and centered 0%, as integer translations cancel in median centering. With crossing rates were 25.62% and 11.11%. Stability is partly imposed by preprocessing. The intervention was limited to orientation inputs and cannot establish mediation or robustness to a physical displacement.
+
+Mean ranker source readings 4509824 plus 1966080 classifier readings per fit. Summed worker seconds 34.67 generation, 54.48 rank fitting, 43.69 classifier construction and fitting, 21.97 deployment and ranking, 4.47 classifier inference including perturbations, excluding verification. Same 1920 plus 16 deployment readings. Orientation labels source only, supplied bin map and side convention. Test a circularly invariant construction against accuracy loss next.

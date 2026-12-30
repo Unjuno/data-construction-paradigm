@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R337",
+  "last_completed_experiment": "R338",
   "current_hypotheses": [
-    "R338: Independently test median centering and sensitivity to coordinate shifts."
+    "R339: Test circular canonicalization without sacrificing endpoint error."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -338,7 +338,8 @@
     "R334: Reconstruction preference reversed under reflection, with oriented gains .003545 and .003350.",
     "R335: Blind reconstruction gained .001577 on replay but gap four gain was slightly negative.",
     "R336: Independent blind gain .001712, long minus short .002159. Gap four harm did not replicate.",
-    "R337: Raw classifier gain .000779 uncertain vs .001. Centering exploratory gain .001677."
+    "R337: Raw classifier gain .000779 uncertain vs .001. Centering exploratory gain .001677.",
+    "R338: Centering reduced MAE by .000804 and coordinate flip rate by .21520 on independent deployments."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -409,7 +410,7 @@
     "R333: Duplicate reconstruction penalty exceeds .001."
   ],
   "unresolved_questions": [
-    "R338: Independently test median centering and sensitivity to coordinate shifts."
+    "R339: Test circular canonicalization without sacrificing endpoint error."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -431,7 +432,7 @@
     "R328\u2013333: Controlled access and clean queries, supplied decoder and five layout families. Source uses simulated hit labels. No general complexity result."
   ],
   "next_experiments": [
-    "R338: Independently test median centering and sensitivity to coordinate shifts."
+    "R339: Test circular canonicalization without sacrificing endpoint error."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -766,7 +767,8 @@
     "experiments/R334/report.md",
     "experiments/R335/report.md",
     "experiments/R336/report.md",
-    "experiments/R337/report.md"
+    "experiments/R337/report.md",
+    "experiments/R338/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1101,7 +1103,8 @@
     "cd experiments/R334 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R335 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R336 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R337 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R337 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R338 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
