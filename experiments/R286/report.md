@@ -1,0 +1,4 @@
+## R286 — FAIL
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Fractions retained at 64/512/4096 groups .94190/.98233/.99910 vs adjacent .91368/.91808/.91871 and true scale .95815/.99473/1. At 512 relative gain .06425 (95% CI .06105 to .06746) below .08. Absolute signed gain .000101 (.000094 to .000108), about .005 accuracy points. Sampling and decision time .545 s excluding setup.
+Physical scaling multiplies the first unmatched degree-four term by s^4. Thus a correct switch can retain almost all available TV with little absolute utility. At .35 retention the two lower scales actually lost separation after noisy correction. The additional statistic used the same complete triples. Time spent calibrating a weak classification signal need not be worthwhile. Next study when short observations lose nearly all information about a long-horizon distribution even before adding noise.

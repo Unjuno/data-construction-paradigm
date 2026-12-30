@@ -510,3 +510,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R284](../experiments/R284/report.md) Paired calibration gained .001405 at .40 shared noise, with small losses under independent noise.
 
 [R285](../experiments/R285/report.md) Physical and measurement shifts matched both R284 summaries yet caused six decision conflicts at scale .25.
+
+[R286](../experiments/R286/report.md) Endpoint calibration gained .06425 relative separation at 512, below .08 and only .000101 absolute.
