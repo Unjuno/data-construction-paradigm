@@ -322,3 +322,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R190](../experiments/R190/report.md) Pooling references beats routing by .001088, disjoint better than shared, fixed four best pooled.
 
 [R191](../experiments/R191/report.md) True roles worse than random partition by .001179 and pooled by .002614.
+
+[R192](../experiments/R192/report.md) Swap averaging fixed weights reduces MSE .002353. Role cross term changes sign by spacing.

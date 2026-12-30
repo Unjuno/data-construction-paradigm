@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R191",
+  "last_completed_experiment": "R192",
   "current_hypotheses": [
-    "R192: isolate role dependence by swap averaging"
+    "R193: vary label count holding predictor and evaluation fixed"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -192,7 +192,8 @@
     "Identifying the clock does not improve prediction over fixed five, MSE excess .000759.",
     "Four unknown views beat learned two-plus-two routing by .002417. Added reads help even without refitting.",
     "Pooling references beats routing by .001088, disjoint better than shared, fixed four best pooled.",
-    "True roles worse than random partition by .001179 and pooled by .002614."
+    "True roles worse than random partition by .001179 and pooled by .002614.",
+    "Swap averaging fixed weights reduces MSE .002353. Role cross term changes sign by spacing."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -232,7 +233,7 @@
     "R191: explicit identity improves over random partition by .0005"
   ],
   "unresolved_questions": [
-    "R192: isolate role dependence by swap averaging"
+    "R193: vary label count holding predictor and evaluation fixed"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -253,7 +254,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R192: isolate role dependence by swap averaging"
+    "R193: vary label count holding predictor and evaluation fixed"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -442,7 +443,8 @@
     "experiments/R188/report.md",
     "experiments/R189/report.md",
     "experiments/R190/report.md",
-    "experiments/R191/report.md"
+    "experiments/R191/report.md",
+    "experiments/R192/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -631,7 +633,8 @@
     "cd experiments/R188 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R189 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R190 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R191 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R191 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R192 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
