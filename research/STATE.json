@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R399",
+  "last_completed_experiment": "R400",
   "current_hypotheses": [
-    "R400: Stress-test slight violations of half-turn symmetry."
+    "R401: Locate population cost of forcing half-turn averaging with raw tie resolution."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -400,7 +400,8 @@
     "R396: Adaptive MSE .001021 vs fixed .004929 despite worse mean action regret.",
     "R397: Validation-trained residual selector gained .004329 vs fixed .25 and .001306 vs source constant on unseen strengths.",
     "R398: Split bias reversed the learned advantage, losing .016000 to the source constant across eight fits.",
-    "R399: Coincidence-selected subgroups beat the constant by .003650 on split-bias replay."
+    "R399: Coincidence-selected subgroups beat the constant by .003650 on split-bias replay.",
+    "R400: Subgroup choice beat raw by .009987 at 5:3 but rejected useful half-turn smoothing in 252/256 cases at 6:2."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -486,7 +487,7 @@
     "R398: Single-point training beats a source constant under split bias."
   ],
   "unresolved_questions": [
-    "R400: Stress-test slight violations of half-turn symmetry."
+    "R401: Locate population cost of forcing half-turn averaging with raw tie resolution."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -510,7 +511,7 @@
     "R367\u2013371: Exact conditional two-panel ring, known wide state, known law. Symbol counts refer to transmission after observation."
   ],
   "next_experiments": [
-    "R400: Stress-test slight violations of half-turn symmetry."
+    "R401: Locate population cost of forcing half-turn averaging with raw tie resolution."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -907,7 +908,8 @@
     "experiments/R396/report.md",
     "experiments/R397/report.md",
     "experiments/R398/report.md",
-    "experiments/R399/report.md"
+    "experiments/R399/report.md",
+    "experiments/R400/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1304,7 +1306,8 @@
     "cd experiments/R396 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R397 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R398 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R399 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R399 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R400 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
