@@ -450,3 +450,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R254](../experiments/R254/report.md) Parity preserved single-group TV exactly but lost two-group evidence.
 
 [R255](../experiments/R255/report.md) Pattern learning retained .883 of optimal separation but recovered exact parity in 24/64 fits.
+
+[R256](../experiments/R256/report.md) Validation recovered 60/64 hidden graphs and .926 of optimal separation.

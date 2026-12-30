@@ -1,0 +1,4 @@
+## R256 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+True graph selected 60/64. Mean normalized separation selected .92614 (95% CI .88293 to .96935), known half .96289, uniform random .08067, known full .97266. Mean validation excess .000746 absolute signed mass. Generation .055 s and search .337 s including feature construction across 64 menus, excluding shared graph enumeration.
+All candidates used identical samples. Hidden permutations were verified against original counts after selection. Validation is independent of fitting but optimistic after ranking. Exact population scores exclude that bias. The two-path prior is strong and the absolute classification advantage remains small. Pairwise agreement may identify connectivity without class labels because nearby positions correlate in both laws. Test that simpler explanation independently.
