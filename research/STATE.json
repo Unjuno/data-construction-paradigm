@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R230",
+  "last_completed_experiment": "R231",
   "current_hypotheses": [
-    "R231: use reversal augmentation at fixed source acquisition"
+    "R232: audit post-compression reversal identifiability"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -231,7 +231,8 @@
     "Staged exact source decision loses .006677 vs informed, .011453 at .85.",
     "Source likelihood mixture gains .005703 at .85 but costs .001286 at .60.",
     "Finite mixture gain .000899 uncertain at .85 and negative .002656 at .35.",
-    "Population ridge recovers .007669 at .85, leaving .001365 to exact mixture rule."
+    "Population ridge recovers .007669 at .85, leaving .001365 to exact mixture rule.",
+    "Reversal gain .001880 straddles .002 margin. Better than wrong swap, uncertain vs independent doubling."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -278,7 +279,7 @@
     "R221: witness reversal persists at both held-out strengths at 64 views"
   ],
   "unresolved_questions": [
-    "R231: use reversal augmentation at fixed source acquisition"
+    "R232: audit post-compression reversal identifiability"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -299,7 +300,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R231: use reversal augmentation at fixed source acquisition"
+    "R232: audit post-compression reversal identifiability"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -527,7 +528,8 @@
     "experiments/R227/report.md",
     "experiments/R228/report.md",
     "experiments/R229/report.md",
-    "experiments/R230/report.md"
+    "experiments/R230/report.md",
+    "experiments/R231/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -755,7 +757,8 @@
     "cd experiments/R227 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R228 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R229 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R230 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R230 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R231 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

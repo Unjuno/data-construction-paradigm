@@ -392,3 +392,5 @@ R77 motivates using the observations within the label-generation process while m
 [R229](../experiments/R229/report.md) Finite mixture gain .000899 uncertain at .85 and negative .002656 at .35.
 
 [R230](../experiments/R230/report.md) Population ridge recovers .007669 at .85, leaving .001365 to exact mixture rule.
+
+[R231](../experiments/R231/report.md) Reversal gain .001880 straddles .002 margin. Better than wrong swap, uncertain vs independent doubling.
