@@ -1,0 +1,6 @@
+## Automatically selecting schedules
+H. Search using only change indicators improves on random balanced schedules for known drift patterns but may fail on new patterns.
+T. 512 seeds 421000–421511. R420 bit training. Draw 128 balanced length-16 masks (same schedule repeated across four states). Minimize maximum absolute signed count across half and parity source propensities using 64 independent binary traces per family, first tie. Evaluate selected versus first random candidate on independent R420 paired observations for half, parity, alternating pairs and alternating groups of four, both phases. Include full destination and binary. Report theoretical overlaps.
+D. Paired 97.5% t intervals over seeds for random minus selected MAE, averaged by known and unseen families separately. For each, lower above .0001 PASS, upper below .0001 FAIL else UNCERTAIN. Primary hypothesis concerns known families.
+C. Orthogonality to known patterns may increase alignment with held-out patterns. Same-mask repetition increases variance relative to independent per-row randomization, include the latter diagnostically.
+U. Source binary calibration and 128-score search cost extra. Only four deterministic drift patterns and a supplied candidate decoder.
