@@ -422,3 +422,5 @@ R77 motivates using the observations within the label-generation process while m
 [R244](../experiments/R244/report.md) Calibration imbalance cost .03879 mean accuracy with balanced queries.
 
 [R245](../experiments/R245/report.md) Varied training gained .00715 under imbalance, below .01 and worse on balanced calibration.
+
+[R246](../experiments/R246/report.md) Two subtotals gained only .000198 over pooled informed accuracy.
