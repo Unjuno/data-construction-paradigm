@@ -632,3 +632,5 @@ R77 motivates using the observations within the label-generation process while m
 [R349](../experiments/R349/report.md) R349: Direct joint subset construction gained .009358 vs marginal, with 54.04% novel layouts and a gap-six reversal.
 
 [R350](../experiments/R350/report.md) R350: Disrupting within-query correspondence at fixed column frequencies raised MAE .009262 on fresh draws.
+
+[R351](../experiments/R351/report.md) R351: With query and site totals fixed, disrupting co-occurrence raised expected MAE .009528.

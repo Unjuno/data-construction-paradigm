@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R350",
+  "last_completed_experiment": "R351",
   "current_hypotheses": [
-    "R351: Preserve query counts as well as column totals."
+    "R352: Transfer direct layout construction to a previously unseen pooled sensor."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -351,7 +351,8 @@
     "R347: Matched utility advantage .000434 [.000256,.000611] with .14054 less orientation agreement. Joint margin uncertain.",
     "R348: Nested 16-query utility passed .0002 noninferiority vs 64 and beat direction on replay.",
     "R349: Direct joint subset construction gained .009358 vs marginal, with 54.04% novel layouts and a gap-six reversal.",
-    "R350: Disrupting within-query correspondence at fixed column frequencies raised MAE .009262 on fresh draws."
+    "R350: Disrupting within-query correspondence at fixed column frequencies raised MAE .009262 on fresh draws.",
+    "R351: With query and site totals fixed, disrupting co-occurrence raised expected MAE .009528."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -423,7 +424,7 @@
     "R345: Fixed perfect-direction mapping captures half of local oracle headroom."
   ],
   "unresolved_questions": [
-    "R351: Preserve query counts as well as column totals."
+    "R352: Transfer direct layout construction to a previously unseen pooled sensor."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -442,10 +443,11 @@
     "R59 uses labeled source orientation and supplied long-horizon drift model",
     "R65 two-state filter depends on a supplied hazard; measured gains are small",
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75",
-    "R328\u2013333: Controlled access and clean queries, supplied decoder and five layout families. Source uses simulated hit labels. No general complexity result."
+    "R328\u2013333: Controlled access and clean queries, supplied decoder and five layout families. Source uses simulated hit labels. No general complexity result.",
+    "R349\u2013351: Fixed two-hit objective and wide source scan labels. Direct learned layouts use greedy subset search and matched source pooling."
   ],
   "next_experiments": [
-    "R351: Preserve query counts as well as column totals."
+    "R352: Transfer direct layout construction to a previously unseen pooled sensor."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -793,7 +795,8 @@
     "experiments/R347/report.md",
     "experiments/R348/report.md",
     "experiments/R349/report.md",
-    "experiments/R350/report.md"
+    "experiments/R350/report.md",
+    "experiments/R351/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1141,7 +1144,8 @@
     "cd experiments/R347 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R348 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R349 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R350 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R350 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R351 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
