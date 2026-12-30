@@ -702,3 +702,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R380](../experiments/R380/report.md) R380: Independent tie averaging confirmed six-minus-five sign change from −.00022215 to +.00017434.
 
 [R381](../experiments/R381/report.md) R381: Free-six regret rose .00008764 with more labels. Nested selection improved late regret .00021011 at a Brier cost.
+
+[R382](../experiments/R382/report.md) R382: With 512 independent readout labels nested beat free by .00018701 but trailed five.
