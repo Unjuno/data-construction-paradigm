@@ -760,3 +760,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R409](../experiments/R409/report.md) R409: With a two-site narrow support, discrimination gained .006897 endpoint MAE at L=32 but used extra labeled scans.
 
 [R410](../experiments/R410/report.md) R410: Balanced readout at fixed total reduced L32 MAE by .005478 vs wide-only despite higher misses.
+
+[R411](../experiments/R411/report.md) Sharing 64 narrow scans beat separate balanced training by .001199 endpoint MAE.
