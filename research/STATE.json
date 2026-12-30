@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R249",
+  "last_completed_experiment": "R250",
   "current_hypotheses": [
-    "R250: test heterogeneous persistence approaching observational collapse"
+    "R251: vary observation gaps under near collapse"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -250,7 +250,8 @@
     "Two subtotals gained only .000198 over pooled informed accuracy.",
     "Silent count gained .000833 informed accuracy, below .002.",
     "Selected event gained .000350 on unseen maps, below .002.",
-    "Periodic local refresh transferred at .75261 while adjacent-only observations gave .5."
+    "Periodic local refresh transferred at .75261 while adjacent-only observations gave .5.",
+    "At matched one-step persistence, heterogeneity .9 reduced accuracy to .56718 and h=1 to chance."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -305,7 +306,7 @@
     "R248: source-selected event gains >.002"
   ],
   "unresolved_questions": [
-    "R250: test heterogeneous persistence approaching observational collapse"
+    "R251: vary observation gaps under near collapse"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -326,7 +327,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R250: test heterogeneous persistence approaching observational collapse"
+    "R251: vary observation gaps under near collapse"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -573,7 +574,8 @@
     "experiments/R246/report.md",
     "experiments/R247/report.md",
     "experiments/R248/report.md",
-    "experiments/R249/report.md"
+    "experiments/R249/report.md",
+    "experiments/R250/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -820,7 +822,8 @@
     "cd experiments/R246 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R247 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R248 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R249 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R249 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R250 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

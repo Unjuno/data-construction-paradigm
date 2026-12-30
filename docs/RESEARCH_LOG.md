@@ -430,3 +430,5 @@ R77 motivates using the observations within the label-generation process while m
 [R248](../experiments/R248/report.md) Selected event gained .000350 on unseen maps, below .002.
 
 [R249](../experiments/R249/report.md) Periodic local refresh transferred at .75261 while adjacent-only observations gave .5.
+
+[R250](../experiments/R250/report.md) At matched one-step persistence, heterogeneity .9 reduced accuracy to .56718 and h=1 to chance.
