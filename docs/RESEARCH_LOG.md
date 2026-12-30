@@ -740,3 +740,5 @@ R77 motivates using the observations within the label-generation process while m
 [R403](../experiments/R403/report.md) R403: Independent validation gain .001312 at equal weights reversed to −.001084 excluding 6:2, estimated crossing p=.09048.
 
 [R404](../experiments/R404/report.md) R404: Distance-seven validation exceeded raw by .003262 despite selecting half-turn only 8.67% of the time.
+
+[R405](../experiments/R405/report.md) R405: Margin eight retained 66.3% of distance-eight benefit on replay but all 35 remaining distance-seven switches harmed.
