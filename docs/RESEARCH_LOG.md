@@ -536,3 +536,5 @@ R77 motivates using the observations within the label-generation process while m
 [R301](../experiments/R301/report.md) Greedy placement exceeded contiguous MAE by .03334 and failed under a hidden coordinate shift.
 
 [R302](../experiments/R302/report.md) Pair gain .00799 over restarts with interval spanning .005, shifted risk .16430.
+
+[R303](../experiments/R303/report.md) Independent pair gain .01110 over restarts, equal medians but fewer severe failures.
