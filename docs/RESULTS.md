@@ -482,3 +482,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R270](../experiments/R270/report.md) For one group parity and endpoint rules exchange optimality at half uniform replacement.
 
 [R271](../experiments/R271/report.md) Site-specific omission preserved one-group TV on all 729 profiles.
+
+[R272](../experiments/R272/report.md) Unlabeled calibration recovered 507/512 joint switches, gaining .001423 signed separation over endpoints.
