@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R430",
+  "last_completed_experiment": "R431",
   "current_hypotheses": [
-    "R431: Split fixed one-bit budget between change and type."
+    "R432: Reverse jump indicator to test error propagation."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -431,7 +431,8 @@
     "Online bit reuse gained .00004586 at 10% refresh, full-refresh conditional interval narrowly missed analytic zero.",
     "Independent realized online gain .00005926 at 10% refresh, full-refresh alignment difference within \u00b1.01.",
     "Continuous mixtures without candidate endpoints retained online MAE gain .000190 over random schedules.",
-    "Unknown-rate online MAE .039256 exceeded local full counts by .017215 and also exceeded change-only."
+    "Unknown-rate online MAE .039256 exceeded local full counts by .017215 and also exceeded change-only.",
+    "48 change plus 16 jump-two bits worsened MAE by .010872 over pure change."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -517,10 +518,11 @@
     "R398: Single-point training beats a source constant under split bias.",
     "R404: R402 transfer to distance seven stays within .002 of raw.",
     "R412: harm above .001 excluded at 2048.",
-    "R414: dependence gain above .00001 excluded."
+    "R414: dependence gain above .00001 excluded.",
+    "R431: direct 48/16 jump-two split failed against pure change."
   ],
   "unresolved_questions": [
-    "R431: Split fixed one-bit budget between change and type."
+    "R432: Reverse jump indicator to test error propagation."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -545,7 +547,7 @@
     "R390\u2013402: Simulated query distributions, known cyclic candidate family and fixed source constraints. Selector improvements depend on mixture prevalence and compute."
   ],
   "next_experiments": [
-    "R431: Split fixed one-bit budget between change and type."
+    "R432: Reverse jump indicator to test error propagation."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -973,7 +975,8 @@
     "experiments/R427/report.md",
     "experiments/R428/report.md",
     "experiments/R429/report.md",
-    "experiments/R430/report.md"
+    "experiments/R430/report.md",
+    "experiments/R431/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1401,7 +1404,8 @@
     "cd experiments/R427 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R428 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R429 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R430 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R430 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R431 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

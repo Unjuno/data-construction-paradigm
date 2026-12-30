@@ -792,3 +792,5 @@ R77 motivates using the observations within the label-generation process while m
 [R429](../experiments/R429/report.md) Continuous mixtures without candidate endpoints retained online MAE gain .000190 over random schedules.
 
 [R430](../experiments/R430/report.md) Unknown-rate online MAE .039256 exceeded local full counts by .017215 and also exceeded change-only.
+
+[R431](../experiments/R431/report.md) 48 change plus 16 jump-two bits worsened MAE by .010872 over pure change.
