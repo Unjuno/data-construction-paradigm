@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R317",
+  "last_completed_experiment": "R318",
   "current_hypotheses": [
-    "R318: isolate placement value after equal local calibration"
+    "R319: test multimodal location calibration under wider separation"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -318,7 +318,8 @@
     "Validation gain .00110 uncertain, selected MAE .06793 vs fixed .05969.",
     "Changing validation conventions reduced unseen intermediate MAE by .01198; changing set alone did not.",
     "Odd-all selection improved interior performance but increased external MAE by .006248.",
-    "16 unlabeled panels reduced external MAE .15349 to .04788, at 1152 extra startup readings."
+    "16 unlabeled panels reduced external MAE .15349 to .04788, at 1152 extra startup readings.",
+    "After calibration a contiguous baseline beat learned placement by .001071 external MAE and avoided source search."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -381,10 +382,11 @@
     "R292: continuous 4+7 slope MAE below .05",
     "R301: greedy placement within .01 of first eight",
     "R309: threshold improves window arm by over .01",
-    "R312: separated geometry extension gain exceeds .005"
+    "R312: separated geometry extension gain exceeds .005",
+    "R318: source selection beats calibrated contiguous by .002"
   ],
   "unresolved_questions": [
-    "R318: isolate placement value after equal local calibration"
+    "R319: test multimodal location calibration under wider separation"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -405,7 +407,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R318: isolate placement value after equal local calibration"
+    "R319: test multimodal location calibration under wider separation"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -720,7 +722,8 @@
     "experiments/R314/report.md",
     "experiments/R315/report.md",
     "experiments/R316/report.md",
-    "experiments/R317/report.md"
+    "experiments/R317/report.md",
+    "experiments/R318/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1035,7 +1038,8 @@
     "cd experiments/R314 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R315 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R316 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R317 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R317 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R318 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

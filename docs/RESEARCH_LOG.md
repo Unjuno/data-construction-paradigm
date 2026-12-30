@@ -566,3 +566,5 @@ R77 motivates using the observations within the label-generation process while m
 [R316](../experiments/R316/report.md) Odd-all selection improved interior performance but increased external MAE by .006248.
 
 [R317](../experiments/R317/report.md) 16 unlabeled panels reduced external MAE .15349 to .04788, at 1152 extra startup readings.
+
+[R318](../experiments/R318/report.md) After calibration a contiguous baseline beat learned placement by .001071 external MAE and avoided source search.
