@@ -1,0 +1,4 @@
+## R306 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Pair vs DP mean intermediate MAE .065909 vs .052436, gain .013473 (95% CI .011343 to .015602). Training hits 1007.52 vs 1362.66 of 2048. All 128 DP outputs were R305 population optima (65 and 63). DP visited 930 states per fit and took .309 s total, pair .160 s. Two full independent enumeration checks passed, excluded from timing. Shared training cost 262144 readings per seed.
+At each position the last three choices suffice to score panels ending there. For a fixed suffix and count only the best past reward matters. State count scales linearly in candidate count at fixed budget and width. The optimizer uses supplied position order and a verified span bound. No target use in fitting. Unknown sensor order would invalidate that assumption. Next infer order from co-observation.

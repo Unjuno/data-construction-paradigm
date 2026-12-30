@@ -550,3 +550,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R304](../experiments/R304/report.md) Mixed conventions improved mean unseen shift MAE by .02844 but harmed +2 and −4.
 
 [R305](../experiments/R305/report.md) Two population minimizers had identical intermediate MAE .052436 across all 735471 candidate schedules.
+
+[R306](../experiments/R306/report.md) Exact local optimization gained .01347 intermediate MAE and selected population optima on 128/128 seeds.

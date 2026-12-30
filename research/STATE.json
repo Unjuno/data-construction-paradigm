@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R305",
+  "last_completed_experiment": "R306",
   "current_hypotheses": [
-    "R306: optimize empirical placement with bounded interaction width"
+    "R307: infer hidden sensor order without position metadata"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -306,7 +306,8 @@
     "Pair gain .00799 over restarts with interval spanning .005, shifted risk .16430.",
     "Independent pair gain .01110 over restarts, equal medians but fewer severe failures.",
     "Mixed conventions improved mean unseen shift MAE by .02844 but harmed +2 and \u22124.",
-    "Two population minimizers had identical intermediate MAE .052436 across all 735471 candidate schedules."
+    "Two population minimizers had identical intermediate MAE .052436 across all 735471 candidate schedules.",
+    "Exact local optimization gained .01347 intermediate MAE and selected population optima on 128/128 seeds."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -370,7 +371,7 @@
     "R301: greedy placement within .01 of first eight"
   ],
   "unresolved_questions": [
-    "R306: optimize empirical placement with bounded interaction width"
+    "R307: infer hidden sensor order without position metadata"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -391,7 +392,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R306: optimize empirical placement with bounded interaction width"
+    "R307: infer hidden sensor order without position metadata"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -694,7 +695,8 @@
     "experiments/R302/report.md",
     "experiments/R303/report.md",
     "experiments/R304/report.md",
-    "experiments/R305/report.md"
+    "experiments/R305/report.md",
+    "experiments/R306/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -997,7 +999,8 @@
     "cd experiments/R302 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R303 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R304 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R305 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R305 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R306 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
