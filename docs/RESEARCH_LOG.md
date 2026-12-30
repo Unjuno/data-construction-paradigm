@@ -736,3 +736,5 @@ R77 motivates using the observations within the label-generation process while m
 [R401](../experiments/R401/report.md) R401: Half-turn averaging preserves optimal actions through 6:2 despite asymmetry. Nested boundary t=781/1416.
 
 [R402](../experiments/R402/report.md) R402: Four-fold validation gained .001519 vs subgroup gate, losing in three of five laws and using 11.28 vs 1.54 s for selection.
+
+[R403](../experiments/R403/report.md) R403: Independent validation gain .001312 at equal weights reversed to −.001084 excluding 6:2, estimated crossing p=.09048.
