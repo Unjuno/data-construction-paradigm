@@ -424,3 +424,5 @@ R77 motivates using the observations within the label-generation process while m
 [R245](../experiments/R245/report.md) Varied training gained .00715 under imbalance, below .01 and worse on balanced calibration.
 
 [R246](../experiments/R246/report.md) Two subtotals gained only .000198 over pooled informed accuracy.
+
+[R247](../experiments/R247/report.md) Silent count gained .000833 informed accuracy, below .002.

@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R246",
+  "last_completed_experiment": "R247",
   "current_hypotheses": [
-    "R247: preserve count of silent calibration worlds"
+    "R248: source-only event discovery and frozen transfer"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -247,7 +247,8 @@
     "Direct mean calibration gained .05417 over trained matched routing.",
     "Calibration imbalance cost .03879 mean accuracy with balanced queries.",
     "Varied training gained .00715 under imbalance, below .01 and worse on balanced calibration.",
-    "Two subtotals gained only .000198 over pooled informed accuracy."
+    "Two subtotals gained only .000198 over pooled informed accuracy.",
+    "Silent count gained .000833 informed accuracy, below .002."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -297,10 +298,11 @@
     "R237: mean known-pair transfer above .65",
     "R241: fixing sensor loses >.01 query accuracy",
     "R245: varied calibration gains more than .01",
-    "R246: two subtotal gain above .002"
+    "R246: two subtotal gain above .002",
+    "R247: silence count adds more than .002"
   ],
   "unresolved_questions": [
-    "R247: preserve count of silent calibration worlds"
+    "R248: source-only event discovery and frozen transfer"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -321,7 +323,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R247: preserve count of silent calibration worlds"
+    "R248: source-only event discovery and frozen transfer"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -565,7 +567,8 @@
     "experiments/R243/report.md",
     "experiments/R244/report.md",
     "experiments/R245/report.md",
-    "experiments/R246/report.md"
+    "experiments/R246/report.md",
+    "experiments/R247/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -809,7 +812,8 @@
     "cd experiments/R243 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R244 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R245 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R246 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R246 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R247 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
