@@ -852,3 +852,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R455](../experiments/R455/report.md) Zero-event bit gained .008845 on return but only .000048 on average over other destinations.
 
 [R456](../experiments/R456/report.md) Cycling binary questions beat fixed zero by .031358 endpoint TV but lost .032377 to equal-bit full reports.
+
+[R457](../experiments/R457/report.md) After calibration Hadamard retained a .000786 diffuse gain but shifted sparse MAE in endpoint TV more than doubled for both binary arms.
