@@ -770,3 +770,5 @@ R77 motivates using the observations within the label-generation process while m
 [R418](../experiments/R418/report.md) All 512 one-bit searches found jump-type indicators, reducing MAE by .003520 on new strengths.
 
 [R419](../experiments/R419/report.md) Two-block bit switching reduced shifted-rate MAE by .002444 versus frozen sensing.
+
+[R420](../experiments/R420/report.md) Half and parity probe drift reverse the ranking of equal-cost schedules by about .0032 MAE.
