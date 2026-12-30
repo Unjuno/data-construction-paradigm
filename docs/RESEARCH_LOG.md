@@ -484,3 +484,5 @@ R77 motivates using the observations within the label-generation process while m
 [R275](../experiments/R275/report.md) Conditional observation gained .000171 TV at .5, below the .0005 criterion.
 
 [R276](../experiments/R276/report.md) At .52 causal whole-group TV matched fixed but missed buffered by .000274.
+
+[R277](../experiments/R277/report.md) Within-group scheduling reduced expected cost at .5 but did not beat fixed TV at twelve readings.
