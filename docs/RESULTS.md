@@ -326,3 +326,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R192](../experiments/R192/report.md) Swap averaging fixed weights reduces MSE .002353. Role cross term changes sign by spacing.
 
 [R193](../experiments/R193/report.md) Fourfold labels reduce role energy .001411. Spacing five ablation inconclusive at 4x.
+
+[R194](../experiments/R194/report.md) Population role effect reverses: original minus average +.002697 at 1 and -.000399 at 5.
