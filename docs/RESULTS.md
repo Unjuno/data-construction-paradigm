@@ -660,3 +660,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R359](../experiments/R359/report.md) R359: Utility selected unit in eight new fits and beat leaf agreement by .002618. No observed gain over fixed unit.
 
 [R360](../experiments/R360/report.md) R360: Adaptive expansion missed the .0003 margin against fixed unit across widths despite five fits varying choices.
+
+[R361](../experiments/R361/report.md) R361: Cycling beat fixed sparse by .014840 but missed pooled accuracy by .026072 at one sixth of nominal reads.
