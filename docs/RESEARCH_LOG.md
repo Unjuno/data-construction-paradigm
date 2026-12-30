@@ -798,3 +798,5 @@ R77 motivates using the observations within the label-generation process while m
 [R432](../experiments/R432/report.md) Jump-one beat jump-two by .011048 at 48/16, with lower rate sensitivity.
 
 [R433](../experiments/R433/report.md) Eight-step search chose 32/32 jump-one, matching manual and gaining .003817 over pure change at 2^32.
+
+[R434](../experiments/R434/report.md) Matching expected activations instead of holding the slow clock fixed reduced MAE by .003765 across 32 searches.
