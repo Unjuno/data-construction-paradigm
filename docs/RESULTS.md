@@ -606,3 +606,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R332](../experiments/R332/report.md) R332: At spacing three learned ranking beat threshold two by .004548 but oracle regret rose to .009481.
 
 [R333](../experiments/R333/report.md) R333: Duplicate minus random .000139, left minus right .003287 on unseen OR pooling.
+
+[R334](../experiments/R334/report.md) R334: Reconstruction preference reversed under reflection, with oriented gains .003545 and .003350.
