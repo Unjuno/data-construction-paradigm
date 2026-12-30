@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R278",
+  "last_completed_experiment": "R279",
   "current_hypotheses": [
-    "R279: isolate a single causal observation decision"
+    "R280: learn acquisition and decoding with finite labeled groups"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -279,7 +279,8 @@
     "Conditional observation gained .000171 TV at .5, below the .0005 criterion.",
     "At .52 causal whole-group TV matched fixed but missed buffered by .000274.",
     "Within-group scheduling reduced expected cost at .5 but did not beat fixed TV at twelve readings.",
-    "Path-level decisions beat fixed schedules on 23/45 cells, maximum TV gain .001070 at budget 11."
+    "Path-level decisions beat fixed schedules on 23/45 cells, maximum TV gain .001070 at budget 11.",
+    "A single choice attained R278 peak TV and transferred positively to four neighboring rates."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -339,7 +340,7 @@
     "R277: path scheduling beats buffered at .52"
   ],
   "unresolved_questions": [
-    "R279: isolate a single causal observation decision"
+    "R280: learn acquisition and decoding with finite labeled groups"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -360,7 +361,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R279: isolate a single causal observation decision"
+    "R280: learn acquisition and decoding with finite labeled groups"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -636,7 +637,8 @@
     "experiments/R275/report.md",
     "experiments/R276/report.md",
     "experiments/R277/report.md",
-    "experiments/R278/report.md"
+    "experiments/R278/report.md",
+    "experiments/R279/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -912,7 +914,8 @@
     "cd experiments/R275 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R276 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R277 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R278 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R278 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R279 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
