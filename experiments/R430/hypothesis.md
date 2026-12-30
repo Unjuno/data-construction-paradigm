@@ -1,0 +1,6 @@
+## Unknown rate and local aggregation
+H. With variable unknown mean rate, a locally aggregated full destination histogram beats a scheduled binary sensor by >.002 endpoint MAE even with a smaller communication payload.
+T. R429 streams [430,10,batch,i] plus i=7 for independent rate uniform [.4,.8] per query. Propensities rate ±.19. 4096 trajectories of 20. For both schedules estimate per-jump probabilities from twice the corresponding bit count divided by 64, renormalizing to the simplex if sum exceeds one. Compare full counts divided by 64, change count with equal type split, and online using true mean rate as diagnostic. Apply R416 powers with estimated jump probabilities. Verify 14-bit count packing round trip, first path per query against R419. Track clipping frequency.
+D. Paired trajectory 95% t interval for online minus full MAE above .002 PASS, below FAIL else UNCERTAIN. Also report random minus online.
+C. The local aggregator sees both jump types and needs memory. A single-bit detector with local aggregation can transmit two 6-bit counts, losing the history needed for centralized adaptation unless selection runs locally.
+U. Compare interfaces under same 64 interventions, not equal sensing cost. Assumes symmetry, known clock and known relationship between probe and stationary rates.
