@@ -342,3 +342,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R200](../experiments/R200/report.md) Same gap marginals but synchronized gaps cost .001291 vs opposite gaps.
 
 [R201](../experiments/R201/report.md) Disjoint clocks with matched gap and span distributions have identical ordered-triple laws under independent scheduling.
+
+[R202](../experiments/R202/report.md) Shared ordered schedule is identifiable but Bayes accuracy only .5013 or less for two views. Removing order restores equality.
