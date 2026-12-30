@@ -298,3 +298,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R178](../experiments/R178/report.md) Size 8 correction removes 30/32 false stops, gains .001298 but costs .000157 at .40 flips.
 
 [R179](../experiments/R179/report.md) Spacing 5 to 1 penalty .012845 on persistence groups, both heads and calibration contribute.
+
+[R180](../experiments/R180/report.md) Routing gains .003868 vs fixed five but misidentifies spacing three as five in 32/32.
