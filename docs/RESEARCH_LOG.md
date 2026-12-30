@@ -714,3 +714,5 @@ R77 motivates using the observations within the label-generation process while m
 [R390](../experiments/R390/report.md) R390: At weak 1/16 bias and 512 scans coincidence selection lost .012358 vs raw, outside tolerance.
 
 [R391](../experiments/R391/report.md) R391: Half averaging improved by .006317 over raw and .020443 over full at 1/16 bias.
+
+[R392](../experiments/R392/report.md) R392: Raw tie resolution lowered 1/16 risk from .035926 to .015340, orbit-only .015346.
