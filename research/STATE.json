@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R415",
+  "last_completed_experiment": "R416",
   "current_hypotheses": [
-    "R416: Where do stochastic jump mixtures erase the finite-sample gain?"
+    "R417: Match candidate knowledge for binary and destination sensors."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -416,7 +416,8 @@
     "Pooling reversed sign with sample size for gaps 4 and 5, with harm .000324 at 2048 per class.",
     "Learned sharing beat fixed choices on held-out spacing pairs but yielded no clear gain over budget alone.",
     "Frozen dependence tree gain over count-only below .00001 at 2048 per class.",
-    "Short destination observations beat the binary identifiability floor by .089671 at level 32 for two jump laws."
+    "Short destination observations beat the binary identifiability floor by .089671 at level 32 for two jump laws.",
+    "At 16 probes per state empirical transitions lost to the privileged binary oracle at weak contrast and won at strong contrast."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -505,7 +506,7 @@
     "R414: dependence gain above .00001 excluded."
   ],
   "unresolved_questions": [
-    "R416: Where do stochastic jump mixtures erase the finite-sample gain?"
+    "R417: Match candidate knowledge for binary and destination sensors."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -530,7 +531,7 @@
     "R390\u2013402: Simulated query distributions, known cyclic candidate family and fixed source constraints. Selector improvements depend on mixture prevalence and compute."
   ],
   "next_experiments": [
-    "R416: Where do stochastic jump mixtures erase the finite-sample gain?"
+    "R417: Match candidate knowledge for binary and destination sensors."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -943,7 +944,8 @@
     "experiments/R412/report.md",
     "experiments/R413/report.md",
     "experiments/R414/report.md",
-    "experiments/R415/report.md"
+    "experiments/R415/report.md",
+    "experiments/R416/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1356,7 +1358,8 @@
     "cd experiments/R412 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R413 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R414 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R415 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R415 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R416 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

@@ -770,3 +770,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R414](../experiments/R414/report.md) Frozen dependence tree gain over count-only below .00001 at 2048 per class.
 
 [R415](../experiments/R415/report.md) Short destination observations beat the binary identifiability floor by .089671 at level 32 for two jump laws.
+
+[R416](../experiments/R416/report.md) At 16 probes per state empirical transitions lost to the privileged binary oracle at weak contrast and won at strong contrast.

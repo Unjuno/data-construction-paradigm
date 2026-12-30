@@ -1,0 +1,6 @@
+## R416 — PASS
+Cloud CPU Python NumPy SciPy. Run OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. Simulation 1.55 s with batched squaring.
+
+At 16 interventions per state the binary oracle minus empirical destination MAE was −.034537 [−.037842,−.031232] at contrast .05 and +.064265 [.061282,.067248] at .45 (97.5% each). At .15 and .30 the respective binary errors .025647 and .058338 bracketed empirical errors .043580 and .043946. No exact crossover inferred. At .05 pooling displacement across states yielded .014795 at 16 and .006909 at 64 versus binary .008211. This exploratory reversal motivates confirmation.
+
+For each law 256 interventions were simulated and prefixes reused. All estimators share the same events. The midpoint uses privileged pair knowledge including true endpoints. The empirical operator uses no future labels but receives the global clock. No geometry search. Fourier, direct short iteration and scalar crosschecks passed. A richer sensor can recover change bits, so the low-contrast failure applies to this estimator. Symmetry is a supplied constraint that may fail under state-specific jumps. Next match prior information by testing a destination-based pair decision with the same law candidates.
