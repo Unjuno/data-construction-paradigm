@@ -1,0 +1,4 @@
+## R235 — FAIL
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Law accuracy free / exchange / invariant was .78479 / .85505 / .74476 at .35 and .83338 / .91498 / .79405 at .85. Free minus exchange averaged −.07593 (95% CI −.09157 to −.06029), reversing the hypothesized loss. Drift favored free by .00755 (.00265 to .01244), exploratory. Integration took 3.45 s excluding prior search.
+The same histogram supports multiple questions. Sensor selection had access to law mixtures through the order objective, without direct supervision on law or drift. Order replay and mass checks passed. The observer knows the laws and no learner was trained. Invariant tie winners are illustrative. Random orbit structure could explain law retention independently of selection. Test that alternative next.

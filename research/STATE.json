@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R234",
+  "last_completed_experiment": "R235",
   "current_hypotheses": [
-    "R235: measure retention of law and drift"
+    "R236: separate search and prior effects on law retention"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -235,7 +235,8 @@
     "Reversal gain .001880 straddles .002 margin. Better than wrong swap, uncertain vs independent doubling.",
     "All 64 staged maps fail deterministic single-symbol reversal, average minimum error .24362. Equality bits succeed.",
     "Reversal-equivariant search gained .01060 mean informed accuracy over free search.",
-    "Finite augmented exchange gained .01114 shifted accuracy over augmented free."
+    "Finite augmented exchange gained .01114 shifted accuracy over augmented free.",
+    "Exchange winners gained .07593 informed law accuracy but lost .00755 drift accuracy."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -279,10 +280,11 @@
     "R210: recovery probability above .8 from empirical pair matrices",
     "R215: classifier diversity alone improves automatic code by .015",
     "R216: discovery diversity improves shifted performance above .01",
-    "R221: witness reversal persists at both held-out strengths at 64 views"
+    "R221: witness reversal persists at both held-out strengths at 64 views",
+    "R235: exchange winners lose law information by >.01 accuracy"
   ],
   "unresolved_questions": [
-    "R235: measure retention of law and drift"
+    "R236: separate search and prior effects on law retention"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -303,7 +305,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R235: measure retention of law and drift"
+    "R236: separate search and prior effects on law retention"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -535,7 +537,8 @@
     "experiments/R231/report.md",
     "experiments/R232/report.md",
     "experiments/R233/report.md",
-    "experiments/R234/report.md"
+    "experiments/R234/report.md",
+    "experiments/R235/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -767,7 +770,8 @@
     "cd experiments/R231 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R232 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R233 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R234 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R234 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R235 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

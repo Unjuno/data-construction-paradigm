@@ -408,3 +408,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R233](../experiments/R233/report.md) Reversal-equivariant search gained .01060 mean informed accuracy over free search.
 
 [R234](../experiments/R234/report.md) Finite augmented exchange gained .01114 shifted accuracy over augmented free.
+
+[R235](../experiments/R235/report.md) Exchange winners gained .07593 informed law accuracy but lost .00755 drift accuracy.
