@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R297",
+  "last_completed_experiment": "R298",
   "current_hypotheses": [
-    "R298: test unknown translated event region under adaptive control"
+    "R299: quantify the information cost of coarse observation metadata"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -298,7 +298,8 @@
     "Controlled independent state readings require and suffice at order L\u00b2 for worst-case .1 expected error in the R293 family.",
     "Unknown quadratic log curvature raises the minimax observation order to Theta(L^4) for this family.",
     "Late divergence gave a two-world Theta(2^(L/2) L\u00b2) observation requirement for state or flag measurements.",
-    "Known stratum intervention reached .002187 endpoint risk in 64 controlled calls, assuming known event placement."
+    "Known stratum intervention reached .002187 endpoint risk in 64 controlled calls, assuming known event placement.",
+    "Unknown uniform placement restored Theta(2^L) controlled observation cost at the target clock."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -361,7 +362,7 @@
     "R292: continuous 4+7 slope MAE below .05"
   ],
   "unresolved_questions": [
-    "R298: test unknown translated event region under adaptive control"
+    "R299: quantify the information cost of coarse observation metadata"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -382,7 +383,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R298: test unknown translated event region under adaptive control"
+    "R299: quantify the information cost of coarse observation metadata"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -677,7 +678,8 @@
     "experiments/R294/report.md",
     "experiments/R295/report.md",
     "experiments/R296/report.md",
-    "experiments/R297/report.md"
+    "experiments/R297/report.md",
+    "experiments/R298/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -972,7 +974,8 @@
     "cd experiments/R294 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R295 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R296 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R297 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R297 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R298 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

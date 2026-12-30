@@ -526,3 +526,5 @@ R77 motivates using the observations within the label-generation process while m
 [R296](../experiments/R296/report.md) Late divergence gave a two-world Theta(2^(L/2) L²) observation requirement for state or flag measurements.
 
 [R297](../experiments/R297/report.md) Known stratum intervention reached .002187 endpoint risk in 64 controlled calls, assuming known event placement.
+
+[R298](../experiments/R298/report.md) Unknown uniform placement restored Theta(2^L) controlled observation cost at the target clock.
