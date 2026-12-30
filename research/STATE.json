@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R361",
+  "last_completed_experiment": "R362",
   "current_hypotheses": [
-    "R362: Allocate 320 reads using source activity."
+    "R363: Independently compare matched sparse training with frozen fine source training."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -362,7 +362,8 @@
     "R358: Estimated source utility selected unit in all eight replays and beat leaf agreement by .002250.",
     "R359: Utility selected unit in eight new fits and beat leaf agreement by .002618. No observed gain over fixed unit.",
     "R360: Adaptive expansion missed the .0003 margin against fixed unit across widths despite five fits varying choices.",
-    "R361: Cycling beat fixed sparse by .014840 but missed pooled accuracy by .026072 at one sixth of nominal reads."
+    "R361: Cycling beat fixed sparse by .014840 but missed pooled accuracy by .026072 at one sixth of nominal reads.",
+    "R362: Source activity weighting beat uniform by .006178 and cycling by .005971. Fixed top ten had most hits but worst risk."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -438,7 +439,7 @@
     "R361: Cycling stays within .005 of full-read pooled MAE."
   ],
   "unresolved_questions": [
-    "R362: Allocate 320 reads using source activity."
+    "R363: Independently compare matched sparse training with frozen fine source training."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -461,7 +462,7 @@
     "R349\u2013351: Fixed two-hit objective and wide source scan labels. Direct learned layouts use greedy subset search and matched source pooling."
   ],
   "next_experiments": [
-    "R362: Allocate 320 reads using source activity."
+    "R363: Independently compare matched sparse training with frozen fine source training."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -820,7 +821,8 @@
     "experiments/R358/report.md",
     "experiments/R359/report.md",
     "experiments/R360/report.md",
-    "experiments/R361/report.md"
+    "experiments/R361/report.md",
+    "experiments/R362/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1179,7 +1181,8 @@
     "cd experiments/R358 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R359 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R360 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R361 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R361 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R362 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
