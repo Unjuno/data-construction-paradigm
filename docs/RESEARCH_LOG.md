@@ -298,3 +298,5 @@ R77 motivates using the observations within the label-generation process while m
 [R182](../experiments/R182/report.md) One reference fails to resolve spacing three in 32 trials.
 
 [R183](../experiments/R183/report.md) Paired bracketing identifies spacing three .985 at 256 worlds, independent .826, triple read count.
+
+[R184](../experiments/R184/report.md) Four reads achieve .827 at 256, three paired reads descriptively higher at .857.

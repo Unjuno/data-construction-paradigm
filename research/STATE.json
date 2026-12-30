@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R183",
+  "last_completed_experiment": "R184",
   "current_hypotheses": [
-    "R184: constrain both transitions and read count"
+    "R185: test variance mechanism of harmful extra read"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -184,7 +184,8 @@
     "Routing gains .003868 vs fixed five but misidentifies spacing three as five in 32/32.",
     "Changing strength distribution alone flips spacing three to five. Scale shift alone preserves classification.",
     "One reference fails to resolve spacing three in 32 trials.",
-    "Paired bracketing identifies spacing three .985 at 256 worlds, independent .826, triple read count."
+    "Paired bracketing identifies spacing three .985 at 256 worlds, independent .826, triple read count.",
+    "Four reads achieve .827 at 256, three paired reads descriptively higher at .857."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -222,7 +223,7 @@
     "R182: subtraction of spacing-one equality rescues spacing three"
   ],
   "unresolved_questions": [
-    "R184: constrain both transitions and read count"
+    "R185: test variance mechanism of harmful extra read"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -243,7 +244,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R184: constrain both transitions and read count"
+    "R185: test variance mechanism of harmful extra read"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -424,7 +425,8 @@
     "experiments/R180/report.md",
     "experiments/R181/report.md",
     "experiments/R182/report.md",
-    "experiments/R183/report.md"
+    "experiments/R183/report.md",
+    "experiments/R184/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -605,7 +607,8 @@
     "cd experiments/R180 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R181 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R182 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R183 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R183 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R184 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
