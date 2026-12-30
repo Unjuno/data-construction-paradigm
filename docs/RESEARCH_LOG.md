@@ -524,3 +524,5 @@ R77 motivates using the observations within the label-generation process while m
 [R295](../experiments/R295/report.md) Unknown quadratic log curvature raises the minimax observation order to Theta(L^4) for this family.
 
 [R296](../experiments/R296/report.md) Late divergence gave a two-world Theta(2^(L/2) L²) observation requirement for state or flag measurements.
+
+[R297](../experiments/R297/report.md) Known stratum intervention reached .002187 endpoint risk in 64 controlled calls, assuming known event placement.
