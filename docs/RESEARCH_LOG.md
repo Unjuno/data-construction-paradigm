@@ -268,3 +268,5 @@ R77 motivates using the observations within the label-generation process while m
 [R167](../experiments/R167/report.md) Own interpolation fails, excess .009089 over midpoint, strong dependence on latent law.
 
 [R168](../experiments/R168/report.md) 63 homogeneous peers improve MSE .004041 over midpoint. Mixed benefit smaller, four-world groups harmful.
+
+[R169](../experiments/R169/report.md) Matched context beats mean weight .002695 in homogeneous groups but loses .000609 in balanced groups.
