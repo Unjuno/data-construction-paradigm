@@ -1,0 +1,4 @@
+## R245 — FAIL
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Prior .1/.5/.9 accuracy direct .73846/.76895/.72160, balanced training .73104/.76983/.73577, varied .73694/.76350/.73742. Varied minus direct at the two shifts .00715 (95% CI .00618 to .00812), below .01. Shared source construction and fitting 7.84 s, evaluation 5.06 s excluding law initialization.
+The table maps a calibration total to a query cut, without seeing sensor identity or prior. Only source expected scores determine entries. Disjoint map partitions and shifted parameters were locked before target integration. Training helped primarily on local-heavy batches and hurt balanced performance. To distinguish loss from pooling and loss from distribution shift, measure the best possible total-based rule on the target mixture.

@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R244",
+  "last_completed_experiment": "R245",
   "current_hypotheses": [
-    "R245: learn a calibration rule across prior shifts"
+    "R246: bound pooled calibration and test retained world boundaries"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -245,7 +245,8 @@
     "Fixed sensors increased regime error but gained .00495 query accuracy over diverse calibration.",
     "Matching calibration and query sensors gained .02227 at fixed regime error.",
     "Direct mean calibration gained .05417 over trained matched routing.",
-    "Calibration imbalance cost .03879 mean accuracy with balanced queries."
+    "Calibration imbalance cost .03879 mean accuracy with balanced queries.",
+    "Varied training gained .00715 under imbalance, below .01 and worse on balanced calibration."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -293,10 +294,11 @@
     "R235: exchange winners lose law information by >.01 accuracy",
     "R236: order selection amplifies law gap by >.02",
     "R237: mean known-pair transfer above .65",
-    "R241: fixing sensor loses >.01 query accuracy"
+    "R241: fixing sensor loses >.01 query accuracy",
+    "R245: varied calibration gains more than .01"
   ],
   "unresolved_questions": [
-    "R245: learn a calibration rule across prior shifts"
+    "R246: bound pooled calibration and test retained world boundaries"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -317,7 +319,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R245: learn a calibration rule across prior shifts"
+    "R246: bound pooled calibration and test retained world boundaries"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -559,7 +561,8 @@
     "experiments/R241/report.md",
     "experiments/R242/report.md",
     "experiments/R243/report.md",
-    "experiments/R244/report.md"
+    "experiments/R244/report.md",
+    "experiments/R245/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -801,7 +804,8 @@
     "cd experiments/R241 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R242 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R243 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R244 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R244 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R245 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
