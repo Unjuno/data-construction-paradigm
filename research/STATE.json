@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R166",
+  "last_completed_experiment": "R167",
   "current_hypotheses": [
-    "R167: estimate interpolation on target views without auxiliary worlds"
+    "R168: use other prediction worlds for unsupervised calibration"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -167,7 +167,8 @@
     "Regime-specific short-label selection gains .001600 over widest, trails it at .9.",
     "Conditional selection gains .002702 vs matched search, mainly at .9.",
     "Known intermediate strengths gain .001249 vs common, advantage over fixed 4x5 uncertain.",
-    "Hidden strength routing .987 at 64 diagnostics, excess .000687. Estimated fixed has lower mean MSE."
+    "Hidden strength routing .987 at 64 diagnostics, excess .000687. Estimated fixed has lower mean MSE.",
+    "Own interpolation fails, excess .009089 over midpoint, strong dependence on latent law."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -200,10 +201,11 @@
     "R137: returning the excluded bit did not improve by .0005.",
     "R139: retaining overlap did not reduce MSE by .0002 for R137 masks.",
     "R156: gain above .0005 over single likelihood",
-    "R159: target shift dominates observation shift by .02"
+    "R159: target shift dominates observation shift by .02",
+    "R167: own equality beats midpoint by .0005"
   ],
   "unresolved_questions": [
-    "R167: estimate interpolation on target views without auxiliary worlds"
+    "R168: use other prediction worlds for unsupervised calibration"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -224,7 +226,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R167: estimate interpolation on target views without auxiliary worlds"
+    "R168: use other prediction worlds for unsupervised calibration"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -388,7 +390,8 @@
     "experiments/R163/report.md",
     "experiments/R164/report.md",
     "experiments/R165/report.md",
-    "experiments/R166/report.md"
+    "experiments/R166/report.md",
+    "experiments/R167/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -552,7 +555,8 @@
     "cd experiments/R163 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R164 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R165 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R166 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R166 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R167 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

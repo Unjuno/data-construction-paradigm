@@ -264,3 +264,5 @@ R77 motivates using the observations within the label-generation process while m
 [R165](../experiments/R165/report.md) Known intermediate strengths gain .001249 vs common, advantage over fixed 4x5 uncertain.
 
 [R166](../experiments/R166/report.md) Hidden strength routing .987 at 64 diagnostics, excess .000687. Estimated fixed has lower mean MSE.
+
+[R167](../experiments/R167/report.md) Own interpolation fails, excess .009089 over midpoint, strong dependence on latent law.
