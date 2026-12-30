@@ -724,3 +724,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R391](../experiments/R391/report.md) R391: Half averaging improved by .006317 over raw and .020443 over full at 1/16 bias.
 
 [R392](../experiments/R392/report.md) R392: Raw tie resolution lowered 1/16 risk from .035926 to .015340, orbit-only .015346.
+
+[R393](../experiments/R393/report.md) R393: Population phase optimization still loses 225/524288 at 1/16 mixture when fully averaged shape is required.
