@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R203",
+  "last_completed_experiment": "R204",
   "current_hypotheses": [
-    "R204: compress temporal observations to two equality bits"
+    "R205: search four-category maps on paired observations"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -204,7 +204,8 @@
     "Same gap marginals but synchronized gaps cost .001291 vs opposite gaps.",
     "Disjoint clocks with matched gap and span distributions have identical ordered-triple laws under independent scheduling.",
     "Shared ordered schedule is identifiable but Bayes accuracy only .5013 or less for two views. Removing order restores equality.",
-    "Bayes accuracy .699 and .726 at 256 views, analytic limit .75 from global ambiguity."
+    "Bayes accuracy .699 and .726 at 256 views, analytic limit .75 from global ambiguity.",
+    "Two equality bits lose .00465 and .00114 at 256. One bit or unordered sum gives chance."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -246,7 +247,7 @@
     "R198: target-only change explains spacing-four reversal"
   ],
   "unresolved_questions": [
-    "R204: compress temporal observations to two equality bits"
+    "R205: search four-category maps on paired observations"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -267,7 +268,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R204: compress temporal observations to two equality bits"
+    "R205: search four-category maps on paired observations"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -468,7 +469,8 @@
     "experiments/R200/report.md",
     "experiments/R201/report.md",
     "experiments/R202/report.md",
-    "experiments/R203/report.md"
+    "experiments/R203/report.md",
+    "experiments/R204/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -669,7 +671,8 @@
     "cd experiments/R200 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R201 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R202 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R203 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R203 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R204 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

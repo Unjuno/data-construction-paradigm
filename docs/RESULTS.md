@@ -346,3 +346,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R202](../experiments/R202/report.md) Shared ordered schedule is identifiable but Bayes accuracy only .5013 or less for two views. Removing order restores equality.
 
 [R203](../experiments/R203/report.md) Bayes accuracy .699 and .726 at 256 views, analytic limit .75 from global ambiguity.
+
+[R204](../experiments/R204/report.md) Two equality bits lose .00465 and .00114 at 256. One bit or unordered sum gives chance.
