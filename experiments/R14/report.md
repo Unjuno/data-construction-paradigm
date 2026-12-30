@@ -1,0 +1,4 @@
+## R14 bounded residual
+PASS. At 4x, spring minus bounded capped relative squared error .01077 [.01042,.01113]. Bounded mean 3.396e-6 (rounded to zero by the inherited summary), 0/12288 nonfinite scenes vs cubic 3455/12288. Typical scene errors and pooled errors both favor bounded here. Zero observed failures does not prove stability.
+
+Self-audit. The bounded residual has the same parameter count and local inputs as cubic. Its saturation resembles the known law. This is a human prior, not evidence for autonomous construction. R13 split, leakage controls, simulator and single-law limits apply. R12 environment. Run python ../R12/check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. Archived bounded.csv includes uncapped values. R13 stress.csv replay after feature extension matched byte for byte. Next select on source-only validation with no access to thermal labels.

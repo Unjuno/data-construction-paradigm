@@ -1,0 +1,4 @@
+## R282 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+At .75 frozen .011295, adapted .015779, true degradation on empirical tables .015790, adapted fixed .015763. Gain over frozen .004485 (95% CI .004164 to .004805), about .224 accuracy points. Difference vs adapted fixed only .000016 signed. At .25 adaptation slightly reduced mean separation. Source fit .066 s, calibration with simulation .169 s plus 3072 readings per target profile, excluding law setup.
+Middle redraw preserves endpoint equality. Given equal endpoints the chance of a constant triple is 1/4, otherwise the chance of one change is 1/2. This yields a known linear kernel. Source and target adjacent agreement estimate the relative retention. Population transport was exact to tolerance. Sampling uses no target labels. The main gain came from updating decisions. The independence assumption about the two replacements remains to be tested.

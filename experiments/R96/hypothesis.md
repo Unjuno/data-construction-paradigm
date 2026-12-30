@@ -1,0 +1,6 @@
+## R96 adaptation under hidden dependence
+H. A two-stage allocation inferred from initial signs beats both fixed designs at equal 40-block cost without a supplied mechanism identity.
+T. Four equally likely persistent states (R95 family crossed with rate). Start with two eight-block worlds. Choose six four-block worlds if posterior beta probability exceeds half, otherwise three eight-block worlds. Reuse initial signs in the final joint posterior for rate estimation. Fixed controls ten four-block or five eight-block worlds. Include a fair random branch control with identical prefix. Every block has four pairs. Common first two worlds for all eight-prefix arms, shared simulated continuations for paired comparisons. 32 fresh seeds 9600–9631 each 4096 histories balanced over states. Record branch shares, world and reset costs, R91 scaled risk and calibration costs.
+D. PASS when both fixed minus adaptive seed mean 97.5% t intervals have lower above zero, FAIL if either upper below zero else UNCERTAIN. Random comparator descriptive.
+C. Mechanism classification may be a poor surrogate for posterior error reduction. A prior over two candidates is supplied. Fixed early observations may impose an unrecoverable cost.
+U. Sampling over specified calibration draws only. No free world resets assumed. No target feedback.

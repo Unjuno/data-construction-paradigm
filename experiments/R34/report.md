@@ -1,0 +1,6 @@
+## R34 population paired search
+FAIL. At 10% redraw the paired winner used only x>=2, where x is the original-phase count. Its risk .01764633 exceeded .01354314 for the flag and .01326920 for the best target-aware partition. At zero redraw the flag was target-optimal but paired MI selected x>=1. At 50% and 100% the paired choice coincided with the target optimum (mask 65224). Four searches took .11434 s excluding construction of source likelihoods and post-selection target evaluation.
+
+Self-audit. Each partition acts on the 16 internal states of R30. Optimize MI using conditional code probabilities, then evaluate target error. Complement symmetry permits fixing state zero to zero. The target-aware exhaustive minimum is strictly a comparator. Source pairs share a phase that affects observations but not the target. Test whether resampling phase independently removes that nuisance. Exact source probabilities imply privileged knowledge even without target labels.
+
+R25 CPU environment. OPENBLAS_NUM_THREADS=1 python -W error run.py fresh.csv then python analyze.py fresh.csv. masks.csv lists winners, flag, oracle and mean over partitions. Membership characters follow index 4x+y from left to right. Costs repeated per redraw. Direct joint, posterior and R32 flag checks passed.

@@ -1,0 +1,6 @@
+## R113 unlabeled partition discovery
+H. With a hidden permutation of the R112 half-copy sensor, grouping slots by measured dependence beats fixed parity by >.0005 at L=32.
+T. Seeds 11300–11331. Draw a uniform permutation of 128 slots per seed, fixed over worlds. Expose only the first 256 L=4 training arrays to discovery. Score pairs by mean squared difference. Greedily match disjoint slots in ascending score order, group the first 32 matched pairs by smallest slot index into one half, rest into other. Same R112 learning and test budget. Compare parity, contiguous, shuffled row correspondence per slot for discovery only, and known wiring parity. Record true-edge recovery after locking, fraction cut and costs. Verify permutation invariance of final features. No target or orientation labels in discovery.
+D. Parity minus learned paired 95% t lower >.0005 PASS, upper below FAIL else UNCERTAIN. Other comparisons descriptive.
+C. A pair matching prior is designed. A random partition already keeps some copies together. High recovery may fail at other rates or changing layouts.
+U. Independent layouts and source draws. One persistent sensor per seed. Transfer of fitted aggregate reliability, not sensing hidden order at inference.

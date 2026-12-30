@@ -1,0 +1,4 @@
+## R291 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+At 65536 transitions clock 7 MAE .123973, clock 4 .264220, split 4+7 .018996, 6 .033741 and 8 .069574. Primary gain .104977 (95% CI .103451 to .106502). Count generation .069 s, posterior inference .141 s excluding hypothesis setup.
+Two worlds with a=d have identical clock-7 kernels and target values .289112 and .784595. Each has prior 1/4. Triangle inequality gives risk at least .123871 even with infinite data. Observed excess .000102 (95% CI −.001459 to .001662) is consistent with the bound. The split identifies all four rates jointly. Seed replicates estimate risk conditional on four worlds, not broad transfer. The posterior uses analytically specified candidate values. Next remove this discrete-world advantage.

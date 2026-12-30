@@ -1,0 +1,6 @@
+## R84 shared errors reverse average transfer
+PASS. Relative to zero probes, mean target MSE in millionths was −51.751 for familiar noise, +16.319 for common flips with frozen decoding and −9.559 with supplied decoding. At ratio two the frozen decoder still helped (−5.070). Ratio one selected zero. At ratios three through eight frozen decoding hurt. Supplying the law improved mean risk by 25.878 millionths without changing acquisition.
+
+Self-audit. Source selection replayed all R75 mixed risks. Zero and one probes match across laws. Given h informative probes all reports agree, so the early absolute lead counts informative probes. Conditional squared order error equals Bernoulli variance plus squared decoder bias. Gate mass equality and identical transitions checked. Priors and dynamics are known, the shared flip was absent from source selection. Analytical deployment evaluation uses the true law but frozen predictions use only source noise. New uncertainty concerns learning a correction from short calibration episodes.
+
+R25 CPU. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. sensor.csv source selection .978 s, reference .134 s, evaluation including checks 5.806 s. No sampling intervals.

@@ -1,0 +1,6 @@
+## R448 — PASS
+Cloud CPU Python NumPy SciPy mpmath scikit-learn. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. Simulation 27.35 s with imports. Sixteen paired refits, each with 4096 laws per arm, 1024 target laws and 1024 probes per law. Each fit scores nine short-time actions and trains 64 trees.
+
+Extreme minus graded MAE .000408 [.000270,.000547]. Extreme minus graded targeting benefit .000323 [.000198,.000447] (paired 97.5%). The reassignment risk difference .000731 accounts for the total gap after subtracting that targeting difference. Positive targeting arose for 13/16 extreme and 7/16 graded fits. Mean graded targeting −.000033 is descriptive. R447's negative sign was not consistent across fits. Fixed half .013494 still had lower mean risk than graded .013728 and extreme .014136.
+
+No future outcomes entered choice. Conditional permutation preserves frequencies within strata. A better frequency mix can coexist with less useful correspondence to individual observations. Neither model demonstrates superiority over fixed sharing. Absolute feature differences discard direction and state-specific transition levels. Next test whether retaining those measurements helps on the same budget.

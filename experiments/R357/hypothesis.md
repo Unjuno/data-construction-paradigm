@@ -1,0 +1,6 @@
+## Label-free selection by retaining forest paths
+H. Selecting the expansion with greatest fine-to-coarse terminal leaf agreement on source calibration stays within .001 MAE of fixed unit mass and beats duplication by >.01.
+T. Eight independent R352 fits seeds 357000–357007. Use 128 additional fine source calibrations [357,seed,0] with R352 odd geometries and reflections. Simulate width-six OR, expand by R356 mass grid, maximize fraction of matching tree leaves vs fine across panels and trees, first maximum. No extra query labels. Evaluate selected, unit and duplicate with fresh [357,seed,1] R352 target grid. Reuse predictions for identical arms. Include random-grid expected source agreement and report search cost.
+D. Fit-level paired Bonferroni 97.5% t intervals on unit minus selected and duplicate minus selected above −.001 and .01 PASS, either upper below threshold FAIL, else UNCERTAIN. Identical arms imply zero observed difference, no population equivalence claim.
+C. Exact leaf overlap can favor activation sparsity over utility. Source calibration pairs require a known bin map. Fine source measurements are available, fine deployment measurements excluded from selection.
+U. No extra reward supervision for selection. Initial forest still depends on empirical query outcomes. Same decoder and scope as R356.

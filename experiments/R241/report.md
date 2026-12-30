@@ -1,0 +1,4 @@
+## R241 — FAIL
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+At 16 calibration worlds diverse / fixed regime error was .00684 / .12639, yet query accuracy was .71120 / .71614. Diverse minus fixed −.00495 (95% CI −.00614 to −.00375). At 64 worlds fixed error remained .11504 with accuracy .71861. Mixture .64638. Training 6.79 s, query audit 1.17 s and nested calibration 31.82 s.
+Queries were integrated separately for each map, matching pooled mixture scores. Calibration worlds were independent of queries but shared the installed map by design. A worse strength estimate improved downstream classification on average. A map-specific bias could route queries to a better threshold even when the inferred regime is wrong. Test by breaking the calibration-query map link while keeping regime errors unchanged.

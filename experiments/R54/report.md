@@ -1,0 +1,6 @@
+## R54 sequential evidence
+PASS. At 5% orientation noise lead two risk .004493051 vs .004494520 for fixed eight, best fixed within 0–8. Gain .000001470. Lead two averaged 4.216 probes, using 16375.57 expected transitions vs 16368 fixed. At 20%, 40% and 50% it lost to the best fixed alternative. The predeclared advantage is small.
+
+For depth d, h mixed reports, signed lead k, the policy's accepted path multiplicity multiplies the likelihood for one fixed set of h mixed locations. Given order, the directional weight is a binomial monomial with (h+k)/2 positive reports. Conditional on this history the drift and order posteriors factor. The decoder averages the resulting conditional variances. All path multiplicities checked against exhaustive histories up to eight. R53 fixed zero, seven and lead one replayed, maximum mass residual 2.11e-15.
+
+Self-audit. This is a human-specified policy with known orientation noise. Equal reads do not imply equal physical work. Improving with a two-report lead suggests testing whether short calibration observations can select the threshold without long target labels. R25 environment. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. Archive lead.csv.

@@ -1,0 +1,5 @@
+## R332 — PASS
+Cloud CPU, NumPy SciPy scikit-learn 1.8.0. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+For internal spacings 1/2/3 learned MAE .067044/.074903/.084077, threshold two .069315/.078347/.088625 and oracle .064643/.070952/.074596. Primary improvement .004548 [.003765,.005332]. Fixed dominant was best fixed at spacing three (.089025). The learned advantage grew while oracle regret rose from .002401 to .009481. The control degraded faster. This is limited robustness, not invariance.
+
+Each fit averaged 4504688 source readings. Across eight fits generation 9.301 s, training 16.672 s, deployment calibration including consistency checks 6.423 s, batch inference .362 s excluding scoring. Same 1920 plus 16 readings. Every spacing-one panel exactly matched the original generator. Spacing never entered model features directly. At g=4 spacing three still has adjacent middle sites. Wider support changes extent along with pair distances. This tests new supports under a fixed sensor. Next vary sensor resolution alone.

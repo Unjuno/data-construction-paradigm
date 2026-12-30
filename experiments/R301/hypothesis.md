@@ -1,0 +1,6 @@
+## Learning a relative observation schedule
+H. Greedy acquisition learned on L8 transfers within .01 endpoint MAE of a contiguous reference on L12 with the same metadata convention.
+T. R300 mechanism with bin size eight, reliability .8, eight distinct input positions probed twice each, offsets −12 through 19 relative to reported bin start. Learn offsets by greedy maximization of empirical probability of detecting two distinct changes on 2048 independent full training panels per width at L8. Random tie breaks, 64 seeds 301640–301703. Compare first eight positions, uniform random subset and learned subset. Evaluate L12 analytically under unchanged convention and hidden shift of reported coordinate by +8. Use same final count rule. Include known-shift correction. Save selected offsets, search costs and full training panel cost.
+D. Paired seed 95% t interval on learned minus reference unshifted risk wholly below .01 PASS, above FAIL else UNCERTAIN.
+C. First marginal gain always zero, so greedy search can waste observations. Uniform controls need no labeled calibration. Hidden coordinate changes can invalidate relative strategies.
+U. Known region width and fixed two-change decoder, full counterfactual panels at training, uniform hidden start. Simulator control is additional access.

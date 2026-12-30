@@ -1,0 +1,4 @@
+## R309 — FAIL
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Positive covariance whole-row/window .09303/.05710, thresholded whole-row/window .05244/.05244. Primary gain .00467 (95% CI .00234 to .00699) below .01. Informative rows retained 348/1698/618/1702 on average, including false detections. Noisy pair-greedy .05175. Fit totals .639/.754/.581/.691/.225 s including ordering charged per arm. Same full training panels, 262144 readings per seed.
+Densest windows helped when ordering was imperfect. Thresholding was useful for whole-row filtering. Supervised fitting saw noisy width-four panels only, same count rule and clean queries. Pair-greedy looked stronger than in clean runs with other seeds. This is exploratory and could reflect a different optimum for intermediate shifts. Test noise injection with identical source panels and seed pairing.

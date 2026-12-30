@@ -1,0 +1,6 @@
+## R77 replacing privileged probability labels
+H. At 4096 source episodes with one realized first-passage outcome per episode, the mixed family still improves mean target risk over equally many static choices.
+T. Fresh seeds 7700–7731. R76 worlds, budgets, paired policies and known-model predictors. For each validation world, generate an independent aligned 64-step path conditional on its drift and orientation, record the single event of hitting +7. Compare selection by Brier score against that event and selection by squared error against the exact probability on the same world. Lock before L=18 evaluation. Record score differences, chosen policies, deployment risks, physical read and simulation costs. Verify the path generator against R50 probabilities independently. Use shared candidate risk memoization, no target-based tuning.
+D. At one outcome, fixed minus mixed equally weighted target MSE across ratios, seed-paired 95% t lower >1e-6 PASS, upper below FAIL, otherwise UNCERTAIN.
+C. Label noise adds the same expected irreducible term for all policies but may scramble rankings. Model-based drift and direction readouts still use supplied dynamics. This is a validation-label intervention only.
+U. Historical target, fresh sources. No observation of target outcomes, no general finding about conditional sensing without decoder knowledge.

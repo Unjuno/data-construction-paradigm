@@ -1,0 +1,6 @@
+## R330 — PASS
+Cloud CPU, NumPy, SciPy, scikit-learn 1.8.0. Run python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. Exhaustive start enumeration agreed within 1e-12 on 35 layouts. The analysis checks permutation expectations by direct indexing.
+
+Expected MAE .066936 learned vs .078697 frequency matched and .069581 threshold two. Bonferroni intervals on improvements .011761 [.010867,.012655] and .002645 [.002331,.002959]. Best fixed index in hindsight was dominant at .069761. Index counts in R328 order were 825,138,9,2316,744. Same grid with independent source fits and deployments.
+
+Mean 4507848 source readings/fit. Totals 18.775 s generation, 32.455 s fitting, 3.586 s deployment simulation and features, .446 s batch prediction excluding verification. Each target uses 1920 calibration readings then 16 per query. Selection uses no target labels. The permutation diagnostic preserves frequencies and still constructs each candidate from local counts. Conditioning the index helps, but this could reflect differences between gaps alone. Next hold both gap and shift fixed when exchanging choices. No inference about unrestricted acquisition or recovery of the transition law.

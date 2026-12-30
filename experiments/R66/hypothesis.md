@@ -1,0 +1,6 @@
+## R66 unknown switching time scale
+H. Causally mixing filters over switch rates reduces average loss relative to R65 fixed 1/128 at unseen intermediate rates.
+T. 32 new source seeds 6600–6631, R65 selection-free observation model. Four candidate hazards 0,1/128,1/16,.5 with equal prior. True held-out hazards 1/512,1/64,1/32,1/4 equally weighted. 128 histories of 512 deployments each. Infer hazard weights by predictive likelihood of earlier reports only, with the same candidate likelihoods and state filter as R65. Compare fixed blend, fixed 1/128, equal filter average without evidence update, and supplied true hazard. Track final hazard posterior and relative log evidence. Verify no lookahead and direct short sequence enumeration.
+D. Mean across held-out hazards per seed, paired 95% t interval for fixed 1/128 minus evidence mixture MSE lower >1e-8 PASS, upper below FAIL else UNCERTAIN.
+C. Estimated likelihoods may confound observation misspecification and persistence. Static averaging may suffice. Supplied true hazard is not a perfect decoder.
+U. Shared exogenous draws across hazards, one family of synthetic environments. No target outcomes observed. No claim about arbitrary rates.

@@ -1,0 +1,6 @@
+## R107 validation selects useful but suboptimal scaling
+PASS against uniform. Selected MSE .006253 vs uniform .010072, paired difference .003819 [.002867,.004772]. Hand a=b=1 achieved .004848, beating selected by .001405 [.000780,.002029]. Even a=1 with b uniformly drawn averaged .005126. Post hoc minimum .00484763 is an unavailable benchmark. Selection chose a=.5 on 17 seeds, 1 on 14 and 0 on one. Only seven of 32 selected the hand pair.
+
+Self-audit. The likelihood of a short realized hit is noisy and validation extrapolates only to L=12. All candidate transforms are invertible given size. Hand feature parity with R106 passed. R72 reference verifies against independent probability flow. No target predictions entered selection. This is a constrained search whose positive result is sensitive to inclusion of weak candidates. Next estimate scaling from unlabeled changes in dispersion rather than outcome rankings alone.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. powers.csv source 1.227 s, search 3.631 s, refit .238 s selected and 4.442 s full grid, test .124 s, prediction .048 s selected and 1.072 s full grid, reference .241 s. Per L=28 world 12544 reset transition equivalents vs 784-step label process. No inference speedup implied.

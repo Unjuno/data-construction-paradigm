@@ -1,0 +1,8 @@
+## R50 order-only counterexample
+PASS. Mean odd-barrier up-first advantage .01791743 at L=32. Mean unavoidable MSE .00008358853 with known k and hidden equiprobable order. Even-barrier differences were exactly zero. Mean odd gap decreased from .152024 at 4 to .008928 at 64. No asymptotic lower bound inferred.
+
+Couple worlds using identical pair up counts. At every even time the position is a sum of identical pair increments. Consequently even the entire aligned even-time path has the same distribution under either ordering. This holds for unbounded source walks with no stopping flag. Even levels can first be reached only at even times. To reach L−1 from below with down-first mixed pairs, the crossing pair must be two ups and also reaches L. Up-first can instead touch L−1 and return. The extra paths create a positive gap. With k given, both laws have the same observation likelihood, hence the optimal estimate is the midpoint and error variance is gap²/4.
+
+Self-audit. This is an information limit on a restricted channel. It does not apply to shifted or odd-time observations, duration metadata from stopped paths, or laws with known order. The supplied integer recurrence counts surviving unsorted paths by total ups, with multiplicity two for mixed pairs. Exhaustive weighted 3^8 pair paths at L=4 match all counts, and the even result matches R49. No learned inversion claim. Next test a costed sparse within-pair observation.
+
+R25 environment, no seeds. python check.py then python run.py fresh.csv and python analyze.py fresh.csv. order.csv stores floating ratios from integer arithmetic.

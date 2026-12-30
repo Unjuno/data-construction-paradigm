@@ -1,0 +1,5 @@
+## R397 — PASS (exploratory)
+Cloud CPU NumPy SciPy scikit-learn, three workers. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Four fits, learned .013744 vs residual .25 fixed .018073, gain .004329 [.003687,.004971]. Source-selected constant was residual .75 in every fit, .015050, and raw .018538. Choice counts by increasing residual 12/142/169/149/241/55. At h=8,10,12 learned trailed the source constant. Action quality drove training via independent validation scans. No exact target reward enters the model. The exact evaluator computes counterfactual risks for all arms.
+
+Per fit 256 × 2560 source scans (20971520 nominal binary readings) and 256 × 8192 source code labels. Evaluation 32 source codes × six laws × 512 input scans. Worker seconds 43.42 source including tables, 2.03 fitting, 10.64 target with scoring, .139 prediction. The source-law family and location were shared. Four fits limit precision. Change bias shape and compare to the stronger constant.

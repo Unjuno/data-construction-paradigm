@@ -1,0 +1,6 @@
+## R21 fixed-width messages
+PASS. At n=1024 quantile coding gives MSE .00081976 for flips and .00126731 for half-horizon endpoints, difference .00044754. Both occupy 16 codes with entropy 3.998 and 3.988 bits. Clipping at 15 reverses the order (.00472602 vs .00416660, entropy 1.269 vs 1.460). Signs persist at all four tested horizons. Maximum normalization residual 1.33e-15.
+
+Self-audit. Quantile boundaries depend only on the uniform source mixture. Decoding assumes known dynamics. Grouping loses information before compression but can reduce saturation. This is a comparison of two fixed coding rules. The richer observation could emulate endpoint statistics with access to the full sequence. Only transmitted width is matched. Finite internal memory motivates a streaming test.
+
+The first run initial.csv had invalid raw entropy and truncated numerical support from underflow. channels.csv uses positive marginal terms for entropy and analytical full support (all binomial probabilities strictly between zero and one, every code reachable). Risk columns replayed identically. R20 raw risks agree within 1e-10. R19 CPU environment. Run python -W error run.py fresh.csv then python analyze.py fresh.csv.

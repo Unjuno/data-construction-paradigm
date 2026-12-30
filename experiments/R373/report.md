@@ -1,0 +1,5 @@
+## R373 — PASS
+Cloud CPU Python NumPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Independent bit-mask enumeration and single-panel count products reproduced all 147 R372 joint minima and aggregate binary losses. Checked every partition (up to 877 per cell), including noncontiguous assignments. Relative to the largest task-specific minimum, encoding before disclosure cost zero extra symbols in 100 cells, one in 42 and two in five. For equal priors on gaps 2 and 4 the four minima were 2,3,3,2 but the joint minimum was five. This changes the minimum fixed-length message from two bits in the worst known task to three when the task is disclosed later.
+
+The result applies to exact expected utility preservation with free known decoder tables and an encoder that sees both calibration pairs. It is neither sample efficiency nor an estimate of representation learning performance. Multiple optimal codes could differ on an unseen task. Measure the range without choosing by held-out performance next.

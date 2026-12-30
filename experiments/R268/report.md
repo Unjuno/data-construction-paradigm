@@ -1,0 +1,4 @@
+## R268 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+At 32/128/512 unlabeled groups, graph hits 106/128/128 and joint graph plus edge alignment hits 91/128/128 out of 128. Signed separation .022263/.028186/.028186, raw approximately zero and oracle .028186. Primary margin .002819 (95% CI .002776 to .002861). Training .133 s, assignment .079 s, population audit .171 s excluding setup and calibration sampling.
+Fixed source decisions reached mean accuracy .51409 with 512 groups. Calibration sees only unlabeled coded observations. Independent population integration includes possible repeated discrete outcomes. Bijective coding preserves evidence and preregistered structure is supplied. No claim about lossy sensors. Next distinguish coding errors from information destruction under random replacement.

@@ -1,0 +1,6 @@
+## R213 Uninformed classifier transfer
+H. A classifier fitted to source worlds only exceeds .55 accuracy at both R212 shifts with automatically discovered Fourier codes.
+T. Fresh seeds 21300–21331. R212 discovery unchanged. Use separate 4096 worlds per class at L12 rho .6 with 64 views to fit Gaussian kernel ridge approximated with 256 random Fourier directions (bandwidth .10, mean squared objective plus .001 squared coefficient norm, centered classes ±1). Features are four-bin frequencies only. Compare automatic Fourier, naive and equality code on paired test samples of 1024 worlds per strength, L32 rho .45/.75, 256 views. Also audit matched source-like 64 views, target informed likelihood and shuffled classifier labels. Freeze classifiers before test. Report costs separately.
+D. Seed 97.5% t intervals realized accuracy. PASS both lower above .55, FAIL either upper below, else UNCERTAIN.
+C. Distribution shift in drift, persistence and view count can break prediction even with informative observations. Independent classifier data double labeled source acquisition.
+U. No deployment adaptation, known class semantics. Human-defined candidate family and model. Informed likelihood for audit only.

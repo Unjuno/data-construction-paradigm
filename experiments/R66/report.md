@@ -1,0 +1,6 @@
+## R66 held-out switch rates
+FAIL. Fixed 1/128 minus evidence mixture mean 4.9073e−9 [4.0283e−9,5.7862e−9], positive but below the registered 1e−8. Static filter average minus evidence mixture 1.786e−9. Supplying the true rate improved on the mixture by 2.394e−8. At 1/4 the mixture lost to the equal prediction blend by 3.025e−8. Across the four test conditions the largest mean final posterior weight ranged from .298 to .333. A diffuse average alone cannot establish weak identification in individual histories.
+
+All four filters share the source emission models. For prior state weight p and report likelihood ratio r the candidate evidence relative to redraw is 1+p(r−1). Accumulate normalized model weights after forecasting. No target labels enter filtering. Direct history sums, prefix invariance, R65 fixed filter agreement and weight normalization passed. Estimated emission mismatch and low observable signal may both matter. Next compute single-view information and adjacent-report evidence at the population level.
+
+R25 environment. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. hazard.csv stores risks, final mean posterior, mean log evidence vs redraw-only and times. Source .431 s, filter mixture 2.694 s excluding generation of target histories and scoring. No extra observation reads.

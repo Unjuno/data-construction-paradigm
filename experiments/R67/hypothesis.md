@@ -1,0 +1,6 @@
+## R67 information audit of report grouping
+H. At eight probes, retaining signed lead and mixed count together gives over twice the information about the mechanism compared to retaining only the signed lead.
+T. R66 deployment L=32, independent uniform k and direction each deployment, persistent vs redrawn noise equally likely. For probe depths 2,4,8,16,32 compute population likelihoods of (h,kappa), signed lead alone, absolute lead, mixed count and sign with ties. Compare mutual information in bits with mechanism, and with uniform switch hazard on the four R66 test rates from one vs two adjacent summaries in stationary initialization. Verify by enumerating ternary report strings for small depths. Compare mean posterior entropy vs entropy of mean posterior from new R66-style histories if needed separately; no use of history labels here.
+D. At depth 8 joint minus twice signed-lead mechanism MI > 0 PASS, below FAIL, UNCERTAIN within 1e-12 or normalization error above 1e-9.
+C. One stationary report has no marginal switch-rate signal. Joint states have higher output cost. Adjacent-pair information cannot be multiplied by sequence length to infer information of a whole history.
+U. Known synthetic likelihoods and fixed prior, deterministic finite sums. Larger depths cost two reads per probe. No terminal-performance claim.

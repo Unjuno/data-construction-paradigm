@@ -1,0 +1,5 @@
+## R39 exposure reversal
+PASS. Opposite minus original normalized MSE for shared-MI selection was +.32645 with more original trials, −.32645 after exchange. At equal counts two optimal shared codes specialize in opposite directions (±.28764), while the independent winner has zero gap. Picking a single tie winner would hide that ambiguity.
+
+Self-audit. Transposing counter coordinates maps all optima to their counterparts, swaps original and opposite risks, and preserves remaining risks. State 0 is fixed by transposition, so the canonical complement convention is preserved. Trial count is fixed but physical costs were 52425, 54610 and 56795. This is a population symmetry calculation. It does not estimate selection probabilities under finite training. Next separate readout estimation error from information loss.
+R25 environment. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. symmetry.csv stores tied winners separately. Search seconds shared within each exposure and pairing.

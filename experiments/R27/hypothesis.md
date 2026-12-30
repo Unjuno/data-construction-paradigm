@@ -1,0 +1,6 @@
+## R27 short-view interval selection
+H. Choosing a block length by empirical paired-view MI at n=64 lowers hidden-phase risk vs shuffled correspondence when the selected length scales proportionally to n=1024.
+T. 32 seeds 2700–2731. 4096 training worlds per seed, two independent reset batches conditional on k, law and phase shared within world. R26 four-bit counter, independent draws per candidate b=2,4,8,16 with same worlds and 64n transitions per batch. Permute second view across worlds once. Lock both argmax choices before evaluating by exact hidden-phase Bayes MSE. Compare b unchanged vs multiplied by 16 at deployment, and uniform mean. No terminal or latent labels used for selection. Log candidate scores and costs.
+D. Shuffled minus paired proportional risk, two-sided paired 95% t interval lower > .0001 PASS, upper < .0001 FAIL else UNCERTAIN.
+C. Proportional scaling may help nearly any choice. MI might rank nuisance phase or rate over terminal relevance. Inspect oracle and uniform controls.
+U. Known decoder, synthetic pairing, finite-sample MI bias. Training source windows at most n/4, test at most n/4. Simulation using exact distributions excludes physical acquisition timing.

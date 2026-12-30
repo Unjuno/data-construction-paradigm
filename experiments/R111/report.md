@@ -1,0 +1,6 @@
+## R111 separate signal and noise trends
+PASS for the registered noninferiority margin. Learned minus R110 MSE .0000270 [−.0000142,.0000682], upper below .0005. This is not an equivalence claim. MSE raw .038737, R110 .034635, learned .034662, total-only .049003, constant .039581, privileged .034220. Mean slopes signal −2.00514, noise .01509, total −1.35676. No clipping.
+
+Self-audit. Half alignment matched R110. Product plus quarter squared difference equals the squared mean exactly. Conditional independence converts these statistics into latent second moment and measurement variance estimates. The learner uses fitted slopes only. The shrinkage structure, power family, symmetry and order decay are designed. Reference probabilities entered only the control and audit. Next challenge the independence assumption while keeping the aggregated inputs identical.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. moments.csv shared source 2.588 s, fitting .779 s, test .630 s, prediction .230 s, audit .405 s. 256 reset transitions at deployment vs 1024-step target, source labels up to 144 steps. Prior size-dependent contrast is not an exact computation or speed guarantee.

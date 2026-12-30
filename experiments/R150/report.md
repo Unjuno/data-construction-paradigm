@@ -1,0 +1,6 @@
+## R150 reusing a deployment history
+PASS. Equal minus reused MSE .0000991 [.0000231,.0001750]. Shuffled minus reused .0000987 [.0000463,.0001511]. Reuse worsened aligned risk by .0004134 but reduced scrambled risk by .0006115. Sensor classification accuracy .63934. Correlation of the ordinary weight with invariant minus ordinary squared error was −.0820 aligned and +.1592 scrambled. Informed routing still beat reuse by .000235 on average.
+
+Self-audit. Orientation and size supplied. Input log odds use no labels. The two heads use identical views, invariant outputs replayed across conditions and R149 interface replay passed. The sum of marginal log odds ignores within-world dependence. The paired advantage is small and depends on the sensor mixture. Next learn a blend from independent short hits, including the equal and fixed alternatives.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. reuse.csv setup 9.066 s including replay of both heads, generation .847 s, predictions 1.255 s and routing .039 s across 32 seeds. No calibration worlds. 96 transitions per deployment, 64 head bit slots and access to raw triples before compression.

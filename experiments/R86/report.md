@@ -1,0 +1,6 @@
+## R86 unlabeled disagreement
+PASS. Mean regret at 32 pairs was 0.2004 millionths vs 3.8367 for always common with fallback and 12.9389 for always familiar. At 2,4,8,16 pairs the regrets were 3.482,2.607,1.434,0.582 millionths. The false common probability at 32 was .05224. No false familiar decisions under shared flips.
+
+Self-audit. No target data or trusted labels enter selection. Conditional on drift and episode error, no disagreement is the union of no positive and no negative. Enumeration matched through four pairs. Under familiar noise only unanimous histories change prediction and their probability given h is E[e^h]+E[(1−e)^h]. The gate depends on absolute lead so either sign gives identical continuation. Deployment replayed R84. Constant losses in selection.csv are per affected law, averaged with zero for the other law by analyze.py. Known marginal and closed menu drive success. This does not recover an arbitrary sensor. Next test two indistinguishable marginals.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. Source lock .871 s, cumulative evaluation 5.638 s including reference and replay. One 32-pair episode consumes 64 transitions and up to 64 reads. No fitted parameters.

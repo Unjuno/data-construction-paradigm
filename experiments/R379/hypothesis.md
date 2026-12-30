@@ -1,0 +1,6 @@
+## Finite-sample emergence of the capacity reversal
+H. At 8192 labeled source examples, fitting Brier risk causes six symbols to lose more withheld utility than five on average.
+T. R378 gaps 4/5 prior 1/4. Keep the exact seven likelihood classes and source-optimal feasibility constraints. Draw nested multinomial samples of (class,likelihood group) at 128,512,2048,8192 and 32768 using 256 independent seeds 379000–379255. At each budget minimize empirical in-sample Bernoulli squared loss with per-block empirical frequencies, empty blocks contribute zero. Canonical lexicographic ties. Select among feasible codes using at most five or six symbols. Evaluate with R378 exact held-out losses only after selection. Record winner frequencies, reversals and mean paired differences.
+D. Paired 95% t interval over seeds on six minus five held-out regret at 8192 wholly above zero PASS, wholly below FAIL else UNCERTAIN. Other sizes descriptive.
+C. More symbols can overfit class noise and finite data may select different partitions. This is empirical secondary optimization with known source constraints and oracle readout, not end-to-end training.
+U. Fixed diagnostic chosen for exact reversal. No population claim across worlds. Use exact rational tie checks when scores nearly coincide.

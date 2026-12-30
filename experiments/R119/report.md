@@ -1,0 +1,6 @@
+## R119 identical selected masks
+UNCERTAIN by the registered constant-sample rule. Paired covariance chose the equality partition (represented by inequality) on 32/32 seeds, shuffled 0/32. Selected risk .00605563 vs uniform .01385593, constant gain .00780030. Shuffled minus paired .008219 [.007428,.009009] descriptive. All observed paired outcomes identical so no primary t interval was used.
+
+Self-audit. The score sees a joint count table without k, rho, orientation, hit labels or target risk. The matched views are privileged. The first bit is fixed to zero to resolve complement symmetry. Search scores replayed by direct bit evaluation, conditional frequencies checked and R118 equality risk recovered. This is exhaustive finite discovery with a known deployment decoder. It does not show generality across worlds. Next test mask recovery with fewer observations and a binomial criterion.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. bits.csv includes 255 masks per seed and arm (ID as nine-bit big-endian vector indexed by 3x+y). Shared generation .020 s, paired scoring .0013 s, shuffled .0009 s, risk integration .015 s. Per seed 16384 training transitions vs 32 at deployment. No claim of lower overall costs.

@@ -1,0 +1,4 @@
+## R301 — FAIL
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+At L12 learned MAE .08877 vs first eight .05543 and random .14577. Paired difference .03334 (95% CI .02044 to .04624). With unannounced +8 shift these became .15313/.14368/.14487. Subtracting the known shift exactly restored baseline. Generation .625 s, search .065 s. Training required 4096 panels of 64 readings each per seed. Each query used 16 readings plus ten metadata bits.
+For width one two distinct changes are impossible, so only width four affects ranking. If k sampled sites lie in that interval, miss probability is (1+15k)/16^k. The test averages over hidden starts after locking offsets. No target samples selected sites. The first marginal gain is identically zero and isolated choices can stall. Compare joint initialization against matched restarts.

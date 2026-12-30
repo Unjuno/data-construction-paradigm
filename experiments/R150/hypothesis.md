@@ -1,0 +1,6 @@
+## R150 reuse the deployment views
+H. A soft sensor weight estimated from the 16 deployment triples alone reduces target MSE relative to equal blending.
+T. R147 frozen 32 pairs. Fresh 8192 test worlds per seed, L=32, same R149 observation pairing using namespace 150. Sum R148 source log odds over the 16 measured triples per world, logistic weight for ordinary. No auxiliary worlds. Compare equal, known and both standalone predictions, and a control permuting estimated weights across worlds within each condition. Report mean weights, accuracy, correlation with per-world head loss difference and paired squared loss. Verify R149 feature interface, no reuse of label information and identical invariant outputs.
+D. Equal minus reused soft paired 95% t lower above zero PASS, upper below FAIL else UNCERTAIN. Shuffled contrast descriptive.
+C. The triples share latent state, violating independence in the diagnostic model. The sensor statistic may reflect world properties correlated with target error. Per-world weighting may hurt even with above-chance sensor classification.
+U. Historical fits and new deployment data only. Same 96 transitions and two heads, but diagnostic requires raw category access before compression.

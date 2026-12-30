@@ -1,0 +1,9 @@
+import sys
+import numpy as np
+from scipy.stats import t,sem
+a = np.genfromtxt(sys.argv[1],delimiter=',',names=True).reshape(64,7,9)
+for k in a.dtype.names[5:-1]:
+    print(k,a[k].mean())
+d = (a['true_gap']-a['true_anchor']).mean((1,2))
+print(d.mean(),d.mean()+np.array([-1,1])*t.ppf(.975,63)*sem(d))
+print(a['seconds'].sum(),(a['estimate']<0).sum())

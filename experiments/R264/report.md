@@ -1,0 +1,4 @@
+## R264 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Initial signature correct .63867/.99023 at 64/512. Conditional recovery .88867/.97852 (primary Wilson .96194 to .98796), random .78125/.81445, fixed 1/1. Agreement audit .50041/.65572/.74957 vs .5/.65625/.75. Generation including audit 1.14 s, decisions 1.87 s plus earlier plan construction.
+Conditional means 3944/6663 bits including initial measurements. Fixed with same initial samples costs 4495/7183, but can skip them entirely and use 4111 bits on average for 512 follow-up groups. The script prints both-stage costs. No efficiency advantage follows. Simulation generates hidden bits to couple comparisons. Only visible pair terms contribute, graph and full state used for simulation and audit. Each follow-up prediction searches all graphs. Test matched budgets including a direct fixed strategy.

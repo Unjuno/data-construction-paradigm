@@ -1,0 +1,4 @@
+## R260 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+All 729 population comparisons reproduced moments 1/2,5/16,0. With random polarity, corrected hits 134/228/256/256 out of 256 vs correlation 98/121/124/109. Primary Wilson interval .98522 to 1. Combined sampling and evaluation .232 s excluding population audit.
+For a single reset state, singleton events are identical or disjoint. Their joint probability reaches a feasible bound, preserved under bit flips. Independent redraws dilute covariance by the corresponding persistence moment. Normalization recovers that moment without knowing category identity. No target labels or downstream classifiers used. This relies on extremal overlap. Test balanced projections of a four-state process where two independent bits can erase associations.

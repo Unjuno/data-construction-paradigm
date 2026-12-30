@@ -1,0 +1,4 @@
+## R257 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Recovery 95/128, 125/128, 128/128 at 32,128,512 unlabeled groups. Final Wilson 95% interval .97086 to 1. Signed fractions .60660/.76014/.77441 vs known .77441 and random .03908. Final accuracy is only .50599. Graph feature construction .388 s, sampling and ranking .096 s, labeled sampling and all fits .173 s using multinomial sufficient counts.
+Both laws have equality 3/8 + (5/8) E[q^d] with moments .5 and 5/16 for one and two steps. Independent starts give cross-path agreement 3/8 even conditional on rate. Exact mass checks passed for every pair. The common correlations reveal connectivity without label information. Classification still uses separate labels and the two-path family is supplied. Test unknown symbol alignment next.

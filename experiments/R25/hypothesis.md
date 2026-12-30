@@ -1,0 +1,6 @@
+## R25 identifiability boundary
+H. At equal primitive observation cost, retaining two-step endpoints materially improves terminal MSE when short reset trials conceal temporal dependence.
+T. Uniform independent priors on k=1..8 and law IID vs repeated pairs. Each trajectory starts aligned to a pair boundary. Each pair either draws two independent flips or repeats its first flip. Each primitive flip has marginal k/(8n). At n=16,64,256,1024 compare 64n independent one-step reset observations vs 32n independent two-step reset endpoints. Use R24 empirical modal counter (.5,.05) for both, plus raw counts. Compute Bayes risk from exact-model finite sums over 16 hypotheses with known likelihoods. Check terminal probabilities against integer recurrence for IID and enumeration for both laws through n=16. No simulation seeds. Derive the irreducible one-step ambiguity given k.
+D. At 1024 four-bit one-step minus two-step MSE > .005 PASS, below FAIL, within 1e-10 or residual >1e-9 UNCERTAIN.
+C. Two-step success may depend entirely on alignment and designed cancellation. Compare to law-known decoders and perfect-k lower bound. One-step data are independent fresh resets, not successive flips.
+U. Designed finite counterexample, matched transitions but unequal reset count and access. No conclusion on arbitrary correlated processes.

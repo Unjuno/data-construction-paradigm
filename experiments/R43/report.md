@@ -1,0 +1,7 @@
+## R43 matched calibration budget
+PASS. At most 5,242,752 primitive transitions per calibration set allowed 78 one-label worlds (5,191,524 steps) or 64 with 16 outcomes each. One-label coarse minus 16-label learned risk .18644 [.18020,.19268]. Holding readout fixed, coarse .78911 to .63018 and learned .87166 to .60267. Learned .60170 at 32 and .63519 at 128. No claim that the minimum is unique.
+
+The R40 conditional label variance for a bin gains E[t(1−t)|bin]/r. Apply this to positive-count and empty fallback training terms, leaving evaluation against probabilities unchanged. Across 16 coarse/full checks the largest absolute discrepancy was 1.79 estimated simulation standard errors or less.
+
+Self-audit. The comparison assumes repeated paths at fixed latent state, a costly input and cheap terminal outcomes. The primary also changes readout. Nested worlds and labels reduce contrast noise. Simulated draws use binomial sufficiency rather than sequential paths. Source selection represents two 4096-view batches at 65534 steps per view once per seed, with an additional unused control generated. Selection and simulated view generation .257 s across seeds, separate from calibration. No speedup claim. Next change sensor exposure itself.
+R25 environment, OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. allocation.csv repeats seed selection time per allocation and method.

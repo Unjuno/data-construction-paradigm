@@ -1,0 +1,5 @@
+## R18 paired comparison
+PASS for directional interaction .00167 [.00128,.00205]. Hand minus selected was −.00077 [−.00111,−.00044] under saturation and .00089 [.00073,.00106] under decay. 30/32 seed pairs reversed in the predicted direction. Search .611 s, audit 7.638 s total, excluding source generation.
+
+Self-audit. Only the force law changes within a pair. Training and reference outputs both respond to that intervention. Relative error normalization also changes, so magnitude is not a common absolute physical unit. No universally preferred transform or zero-shot adaptation follows. R17 practical failure stands. The next question is how limited source information affects prediction of costly aggregate observations.
+R12 CPU environment. Run python ../R17/check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. See paired.csv. R16 replay matched every non-timing column after extending the simulator. Search uses the one-step training/validation split only.

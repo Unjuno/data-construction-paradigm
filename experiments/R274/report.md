@@ -1,0 +1,5 @@
+## R274 — PASS
+Cloud CPU Python fractions and NumPy. python run.py fresh.csv then python analyze.py fresh.csv. Generation .431 s.
+The crossover is between 1089465/2097152 and 34862881/67108864 (.51949739456 to .51949740947). Signed TV gaps at the bounds are about +1.91e−10 and −1.29e−11. All R273 rates were reproduced by grouping exact coefficients before evaluation.
+Let V(r) denote two-full-group TV and E two-endpoint TV. For s>r and r<1 compose an extra uniform replacement of probability t=(s−r)/(1−r) on each of four middles. With probability t^4 all are replaced and TV equals E. Other masks are common channels with TV at most V(r). Convexity gives V(s) ≤ V(r)−t^4(V(r)−E). Thus strict decrease holds whenever V(r)>E. Three-endpoint TV exceeds E and V is continuous as a finite sum of absolute polynomials. Opposite bracket signs give a unique crossing.
+This compares two fixed observation schedules only. Querying stored middles after inspecting endpoints might improve on both if random access is allowed.

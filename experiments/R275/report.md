@@ -1,0 +1,4 @@
+## R275 — FAIL
+Cloud CPU Python fractions and NumPy. python run.py fresh.csv then python analyze.py fresh.csv. adaptive.csv is header-only from an incorrect reused bin key caught by R273 verification. Iterating key-value pairs and asserting four endpoint patterns fixed it. adaptive2.csv completed in .297 s.
+At .5 conditional TV .01974010 vs best fixed .01956940, gain .00017070 below .0005. At .52 gain .00027363. At .25/.75/1 gain zero. Expected group counts were 2, 2.231, 2.231, 2.488, 2.488 respectively in ascending rate order with ties favoring stored middles.
+The per-pattern utility uses both likelihoods and no sampled label. Summing each action alone reproduced both fixed policy scores. The policy uses population knowledge and access to stored middles, whose buffering cost is omitted. Real sequential observations may lack this access. Next test an acquisition order that never queries a past state.

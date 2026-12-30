@@ -1,0 +1,4 @@
+## R408 — UNCERTAIN
+Cloud CPU Python NumPy SciPy scikit-learn, three workers. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+At margin eight, own gain .001503 vs swapped .001474. Difference .000029 [−.000158,.000216]. Switch disagreement 20.08%. At zero difference .000148 [−.000078,.000373], disagreement 22.11%. Equal selection counts by construction. No within-sample benefit established. This is not an equivalence result.
+128 policies × 10 laws × two batches of 512 scans. No additional observations at deployment. The same law and code held fixed, including latent mixture weights. This measures decision transfer between samples under a shared law. The two-hit score is a proxy that assumes at most one narrow detection in earlier endpoint work. Return to long-horizon outcomes and break that assumption.

@@ -1,0 +1,6 @@
+## Derived reversal — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. Exhaustive check and distribution audit .138 s.
+
+For raw reversal R and symbol map f, a function g satisfying g(f(x)) = f(Rx) exists iff f(Rx) is constant on each fiber of f. Necessity follows by applying g to the same symbol. Sufficiency follows by defining g from any representative. For menu 22500 raw indices 0 and 5 (000 and 012 in base three) both encode to 3 but reverse to symbols 3 and 2. Witnesses saved per map. All 64 staged maps failed. Equality bits swap and raw triples reverse exactly.
+Under the source marginal all inputs have positive probability. With J the joint table of original and reversed symbols, the optimal single-symbol error is 1 minus the sum of row maxima. Across menus min / mean / max .11212 / .24362 / .33692. Conditional entropy .53787 / .90878 / 1.17209 bits.
+Self-audit. Exact per-symbol reconstruction only. This does not rule out randomized augmentation or better inference across a sequence. A known symmetry constraint on maps could preserve the desired operation without preserving the entire input. Test search within this class.

@@ -1,0 +1,6 @@
+## R133 spectral discovery from raw counts
+PASS. Paired TV fraction .86598 [.80393,.92804] vs shuffled .16524. Exact partition recovery 15/32 vs 0/32. Deployment MSE .013874 vs .021635. The population eigenvector recovered the R132 partition exactly, with MSE .011512. Its top eigenvalues .001859 and .001650 are close.
+
+Self-audit. The search uses only a 27-category encoding, world matching, empirical cross-view covariance and a zero threshold. No mask primitives, k, law or target labels enter fitting. Independent mode draws per global view and pair-specific persistence in local views were checked against analytic frequencies. Explicit distinct-view matrix replay passed. The TV metric measures single-probe separation. Risk still uses supplied k, order and the true channel likelihoods. Next challenge the shared drift variation as an alternative covariance source.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. spectral.csv orientation-normalized masks in lexicographic triple order. Generation .168 s, fits .129 s, audits .058 s. 196608 training transitions per paired seed, same draws reused by shuffle. Deployment 96 transitions and 16 bits.

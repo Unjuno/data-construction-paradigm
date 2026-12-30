@@ -1,0 +1,6 @@
+## R24 short-view calibration
+PASS. Mean risk .00200853 vs shuffled .01124111, constant .01109816 and oracle .00199762. Paired improvement .00923 [.00912,.00935]. Mean oracle gap .00001091. Search 4.395 s included in 4.570 s training across all seeds and controls, excluding evaluation.
+
+Self-audit. No hidden index, terminal labels or oracle probabilities enter search or decoder fitting. The decoder learns sixteen conditional averages from separate source pairs. The proxy deliberately incorporates the binary law, exposure and rate scaling. Independent views are essential for the conditional expectation argument. R24 does not show discovery of that structure or exact inference. The exact-model risk integrates over unseen deployment draws after fitting. Prior, independence and known rate scaling are strong assumptions. Next construct a counterexample with identical short observations but correlated deployment flips.
+
+R19 environment. Run python check.py to verify proxy expectation by full source sums against integer oracle and check empty codes, then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. readouts.csv contains every decoder, costs repeated across controls.

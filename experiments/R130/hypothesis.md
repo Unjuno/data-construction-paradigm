@@ -1,0 +1,6 @@
+## R130 interpolate the latent menu
+H. At rho=.3, adding a uniform 17-point persistence grid by interpolating both short likelihoods and predicted hit probabilities reduces R129 affine error by >.005.
+T. Frozen R128 affine models and actions, same 32 seeds, 2048 trajectories per state. No new observed trajectories. Interpolate each four-step probability and hit estimate across endpoints at fixed k and orientation. Condition on all 64 observations with one common latent grid point per deployment. Compare two, 17 and 33 points with equal prior mass, and a control that shrinks the two-point prediction halfway toward its prior mean over persistence holding posterior drift. Verify 2-point replay and 17/33 sensitivity. Audit R129 panel plus off-grid .27 after locking. Record per-strength risk, timing and endpoint losses.
+D. Paired 95% t lower for two minus 17 at .3 above .005 PASS, upper below FAIL else UNCERTAIN. Off-grid and endpoint performance descriptive.
+C. A richer prior is hand-designed after the failure. A middle-strength improvement might reflect generic shrinkage or overfit to a grid containing .3. Endpoint cost can offset the gain.
+U. Pilot uses reused fits. Parameter interpolation is a model assumption, not discovery of the law.

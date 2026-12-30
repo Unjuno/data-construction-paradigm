@@ -1,0 +1,6 @@
+## Controlled refresh acquisition
+H. A regressor trained only on small worlds attains mean absolute error below .025 for unseen rate factors at L=32.
+T. Four states, physical refresh lambda/2^L. Additional access permits accelerated threshold lambda/16 without revealing lambda, preserving uniform reset. 4096 observations of consecutive transitions per test case. Compare frozen linear interpolation of learned knots, passive input to same model, source mean, and analytic rate plug-in. Train lambda grid 0,.25,...,2, target midpoints. Per knot estimate feature from 65536 accelerated transitions and target from 8192 independent direct endpoint matches at L=8 (256 steps). Test L=16,32,64 by R287 formula only. 32 seeds 29512–29543. Verify direct endpoint rates against formula with .04 tolerance. Count teacher trajectory transitions and wall time.
+D. Seed t 95% interval on mean test MAE over midpoints at L32 wholly below .025 PASS, above FAIL else UNCERTAIN.
+C. Intervention gives additional simulator access and assumes rate scaling across clocks. Plug-in uses supplied analytic knowledge. Response may saturate or change across clocks.
+U. Fixed precision population target. No long target labels used for fitting. Accelerated observation is a direct mechanism unavailable from a passive record.

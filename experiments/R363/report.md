@@ -1,0 +1,5 @@
+## R363 — PASS
+Cloud CPU NumPy SciPy scikit-learn, three workers. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Joint MAE fine-to-uniform .093503, fine-to-weighted .087163, sparse-to-uniform .081920, sparse-to-weighted .077270. Frozen weighting benefit .006339 [.004160,.008519], additional matched training benefit .009894 [.006409,.013378]. Training with the weighted mask also helped on uniform deployment, suggesting that general sparse exposure might matter.
+
+All unmasked source reconstructions, label and sampled risk checks passed. 3932160 unique source readings per fit, regenerated once for verification. Full calibration was available to design masks. Deployment uses 320 nominal calibration readings, 160 bits and 16 query readings. Worker seconds 15.38 source including replay, 18.02 training, 18.72 common, 123.14 search excluding target generation and scoring. Masks have shared random keys across designs. Test independent weighted masks to distinguish exact correspondence from sparsity.

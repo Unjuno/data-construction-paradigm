@@ -1,0 +1,6 @@
+## R37 frozen-code transfer matrix
+H. Removing shared phase in R36 harms transfer to the probability of an odd event in the next original-phase two-step reset, even though it helped aligned terminal prediction.
+T. All 32 archived R36 seed pairs, 4096-view winners frozen. No new selection. R35 e=.1 phase-specific likelihoods. Targets are aligned terminal probability, original-phase odd probability at b=2, opposite-phase odd probability, hidden rate, law bit and phase bit. Score posterior-mean MSE divided by each target prior variance. Include full internal code and constant. Verify R36 raw terminal risk replay, exact independence of phase and rate priors and probability bounds.
+D. Primary independent minus shared normalized risk at original phase b=2. Paired 95% t lower > .05 PASS, upper < .05 FAIL else UNCERTAIN. Other cells descriptive.
+C. Original-phase event probability closely resembles one measured channel. This is an expected probability, not a new realized event. Supervised oracle readouts recalibrated per target. Opposite phase may behave differently.
+U. Reusing R36 makes this an exploratory transfer audit, not independent confirmation. Seed variability only covers selection.

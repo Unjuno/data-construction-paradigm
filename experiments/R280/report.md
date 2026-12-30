@@ -1,0 +1,4 @@
+## R280 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+At 1024/8192/65536 full groups per law, learned separation .007135/.017168/.023228 vs fixed .007093/.016697/.022273. Exact routing recovered 14/23/75 of 128. Largest paired gain .000955 (95% CI .000880 to .001031), equivalent to .04776 accuracy points. True terminal scoring of learned routing .024287 at largest budget. Multinomial simulation .010 s and fitting .021 s excluding setup.
+Full training data cost 786432 readings at largest budget per trial. Both methods use the same empirical frequencies and exchangeability prior. Product estimates use independent groups at inference. Population scores were checked against exact R279 branch masses. Small finite advantage does not establish general adaptive transfer. Freeze the learned policies across a wider rate range next.

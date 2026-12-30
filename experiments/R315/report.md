@@ -1,0 +1,4 @@
+## R315 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Original/all/odd/odd-all MAE .068949/.069545/.057428/.056970. Uniform .069249, fixed .059782, target-informed .056097. Primary gain .011980 (95% CI .010416 to .013543). Changing only shifts gained .011521, changing only validation set −.000596. Fixed minus odd-all .002812 (descriptive interval .001513 to .004112).
+All initial hits matched R314. Odd validation reuses the same physical panels without extra acquisition, with .442 s for scoring over 64 trials plus 1.704 s bank generation and 6.824 s R314 search. Re-generation for verification excluded. R314 acquisition cost still applies. The test and validation shifts were disjoint but both interpolate between training shifts. The improvement could reflect an interpolation prior rather than broad source quality. Test external shifts next.

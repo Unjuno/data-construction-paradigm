@@ -1,0 +1,5 @@
+## R371 — FAIL
+Cloud CPU Python NumPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Let p be the gap-4 prior. At the ambiguous observation the posterior is p. For each action maximizing the definite class, intersect the linear inequalities against every distinct reward vector. All intervals include the appropriate pure-class endpoint, so their union is determined by the furthest boundary. Thresholds 1, 3 and 4 all give the same crossover 2/3. Threshold 2 allows both merges at every p. All R370 binary results reproduced.
+
+Merge ambiguity with gap 8 for p ≤ 2/3, with gap 4 for p ≥ 2/3. Either works at equality. No single prior requires three symbols. At pure priors one symbol suffices. Interior priors require at least two since threshold one lacks a common pure-class maximizer and both definite observations occur. A frozen symbol map spanning both open regions still needs three. No learning was used. Test whether synchronized crossovers survive a change of support geometry.

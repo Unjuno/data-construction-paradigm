@@ -1,0 +1,6 @@
+## Equal transmission with fewer physical reads
+H. Cycling one sampled site per six-site block across 16 independent panels stays within .005 endpoint MAE of unit-mass OR and beats sampling the same site by >.002.
+T. Eight fresh R352 fine fits 361000–361007, target streams [361,seed,1]. Compare six-site OR with unit expansion, direct sampled sparse bits at phase zero and at panel index modulo six. Both direct arms place bits only at known sampled sites, missing filled with zeros. Use matched full random tapes to simulate each sensor, verify sampled-site reads against masked fine panels. Measure observed positives, joint MAE and marginal, overlap. Same 160 bits, nominal 320 vs 1920 calibration readings.
+D. Paired fit Bonferroni 97.5% t intervals for pooled minus cycling and fixed minus cycling. Both lower above −.005 and .002 respectively PASS, either upper below its threshold FAIL else UNCERTAIN.
+C. The forest sees zeros for missing sites. Fewer events, sampling phase and feature shift can all degrade performance. Reading savings are simulated sensor counts, not wall time.
+U. No new fitting to missingness. Common clean two-hit query at 16 readings. Known deterministic sampling schedules, no metadata charge.

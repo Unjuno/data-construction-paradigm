@@ -1,0 +1,4 @@
+## R307 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Mean intermediate MAE spectral .052416, hidden raw .094647, known .052436, pair .066509. Spectral minus known −.000020 (95% CI −.000052 to .000011). Spectral discarded .175% of informative panels versus 98.63% raw. Fit times .648/.342/.380/.167 s across seeds excluding shared training panels and evaluation.
+Unlabeled positions carry co-change evidence, enabling near-reference placement without privileged order. Width one contributes no edges. The downstream optimizer used width-four panels. Only the known-order comparator had the inverse permutation. Deployment has the same candidate identities. Intermediate risk can beat the source-optimal layout, so the tiny negative gap does not imply exact layout recovery. Test reduced panels and contamination that adds spurious long edges.

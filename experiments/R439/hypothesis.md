@@ -1,0 +1,6 @@
+## Discovering which state identities to keep
+H. A balanced two-group partition learned on eight-step returns improves long-time MAE versus four separate rows on alternating mechanisms but increases it on adjacent mechanisms by >.01.
+T. 64 independent searches using streams [439,rep,split,component]. Each has 256 alternating source laws and 256 independent test laws paired across alternating and adjacent patterns. Random cyclic shift of [.15,.85,.15,.85] or [.15,.15,.85,.85], rate uniform [.4,.8]. 16 probes per row. Enumerate all three balanced partitions, choose minimum mean squared eight-step return error against 16 independent accelerated paths per law (activation .25). Freeze. Evaluate 2^32 return MAE from start zero. Include all rows and pooled. Verify matrix construction and group count conservation.
+D. Paired 97.5% t intervals across searches on row minus selected for alternating and selected minus row for adjacent above zero and .01 respectively PASS, either upper below FAIL else UNCERTAIN.
+C. Selection could memorize the source symmetry. New patterns differ in structure but share marginal displacement rates. Human choices include the partition class.
+U. Same Markov composition, known clock, phase hidden. No target labels for selection.

@@ -1,0 +1,4 @@
+## Range-only variance check — UNCERTAIN
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. Fits 10.30 s, data and ordering 1.31 s, evaluation .11 s, references 1.23 s.
+Mean estimated signal .005363 persistence, −.000005 random, .025120 law. Mean variance bound .029875. No rejection in any of 32 seeds per ordering. Guarded MSE equals adaptive .023486, .026337, .053133 respectively. Law pooled .026665. Both contrasts exactly zero in this sample. Initial SciPy call returned NaN intervals with zero scale. Analysis now explicitly flags undefined t intervals. No valid preregistered interval decision, observed benefit absent.
+Self-audit. Law tags only set up grouping. The variance bound ignores location. A distribution may have variance below the bound while placing group means outside the endpoint range. Non-rejection offers no assurance of valid interpolation. Test a one-sided check on lower endpoint violations.

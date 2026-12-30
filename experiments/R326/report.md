@@ -1,0 +1,4 @@
+## R326 — UNCERTAIN
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+At false-positive rates 0/.001/.005 strict fallback .02059/.50050/.96453. Primary 95% CI .48408 to .51691 crosses .5. Strict MAE .05998/.06289/.07046 vs row filtering .05986/.06002/.06262, filtered known-gap .05983/.05994/.06069. At .005 strict shift error 1.232 vs filtered .402 sites. Placement and diagnostics 18.01 s, same 1920 readings per cell.
+A strict failure is a deployment-level event across 960 combined detection cells. It does not imply loss of all observations. Discarding only incompatible rows preserves considerable evidence. Known gap is a diagnostic. Estimated gaps can be biased by spurious long spans. Test a joint model using an explicit false-positive channel.

@@ -1,0 +1,7 @@
+## R51 sparse probes
+PASS. At L=32 one full pair reduced Bayes MSE from .004570818 to .004529858 (gain .000040960). It resolved the ordering with probability .49980. The lowest tested risk occurred at eight probes for all five sizes. At L=32 that risk .004492118 was close to the free-order risk .004491794 at the same number of transitions. Further probes raise drift uncertainty by reducing the number of pairs. No global optimum inferred from this grid.
+
+Given total up count j, the likelihood for each compatible path is proportional to p^j(1−p)^(2(B−r)−j). Whether a mixed pair was found contributes only a multiplicity independent of p. Thus known-order risk integrates over the unconditional binomial count. For unresolved observations add the variance across the two posterior order-specific means, weighted by the joint mass of j and no observed mixed pair. With k supplied, the unresolved penalty uses the true gap instead. Code uses R50 references only to define the known-model target.
+
+Self-audit. Order is constant across trajectories and reads are noiseless. Independent resets are free; equal reads imply unequal transitions. Direct enumeration for B=2..7 and all feasible r agrees with likelihoods and risk. r=0 marginal check passed. Maximum residual 4.0e-15. Next stop at the first mixed pair.
+R25 environment, no seeds. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. Archive probes.csv.

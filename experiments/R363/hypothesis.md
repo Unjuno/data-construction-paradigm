@@ -1,0 +1,6 @@
+## Does matching sparsity improve transfer?
+H. On fresh cases source-weighted beats uniform by >.002 with the frozen fine model, and matching the training mask improves weighted by >.002.
+T. Eight independent fits seeds 363000–363007. R362 uniform and weighted schedules from source histograms and keys [363,seed], target [363,seed,1]. Fit original fine and masked weighted forests on identical 1024 R352 calibration tapes with identical wide query labels. Same trees, features and greedy planner. Evaluate fine-to-uniform, fine-to-weighted, masked-to-weighted and masked-to-uniform on shared cells. Verify unmasked source reconstruction and record risks, times, observations.
+D. Paired Bonferroni 97.5% t intervals across fits for fine uniform minus fine weighted and fine weighted minus matched weighted. Both lower bounds >.002 PASS, either upper below FAIL else UNCERTAIN.
+C. Matched masks may compensate for systematic sampling but induce dependence on the exact schedule. Full source information is still used to design the weighted mask.
+U. Physical cost accounts for generating full source data. Sparse target counts are simulated. Secondary mismatched evaluation measures fragility under schedule change only.

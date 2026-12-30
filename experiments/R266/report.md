@@ -1,0 +1,4 @@
+## R266 — PASS
+Cloud CPU NumPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. Generation .343 s.
+Dual TV .0296631 versus two independent single-channel groups mean .00213343, ratio 13.904. Using the same bit everywhere twice reached .00920105. Fixed minimal universal upgrades averaged .00764465 at 8.0625 bits. All 64 single-group TVs matched R261. Integer masses normalized and nested projections preserved the expected inequalities.
+Even the favorable common-bit baseline lost to dual at 12 readings. The ratio describes separation. Equal-prior dual accuracy is only .51483. The dual observation exploits within-state dependencies on shared redraws. Independent groups cost more trajectories, while the dual design requires simultaneous channels. Known likelihoods and graph; test finite sample extraction next.

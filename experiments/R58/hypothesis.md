@@ -1,0 +1,6 @@
+## R58 joint direction and reliability inference
+H. With no calibration outside the deployment budget, a decoder integrating unknown noise from short reports lowers average risk relative to assuming .05 error.
+T. L=32, 8192 reads inclusive. R57 common-error grid with uniform prior, true e=.05+.9c. Use a single independent report per mixed pair, no duplicate calibration events. R54 fixed eight probes, lead two capped at eight and no probes. Each strategy uses remaining reads for endpoints. Compute posterior order by integrating the report likelihood over the shared noise prior, condition on signed lead AND report count. Compare .05 plug-in, known noise oracle and prior-mean plug-in. Exact sums, per-noise outcomes, transitions and order posterior. Replay R57 and compare direct enumeration at small budgets.
+D. Primary .05 minus integrated MSE averaged uniformly at fixed eight > .000005 PASS, below FAIL, UNCERTAIN within 1e-11 or verification discrepancy >1e-9.
+C. Prior is privileged. Improvement may arise simply from shrinking confidence. Compare posterior using only final signed lead at fixed depth. Selecting a favorable policy retrospectively is excluded.
+U. Fixed prior on a known synthetic grid. No sampling inference or claim of identifying event-specific common errors.

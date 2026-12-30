@@ -1,0 +1,6 @@
+## R128 empirical short trajectories
+PASS. At 2048 trajectories per indexed short state, frozen minus affine mean total MSE .004473 [.004395,.004551]. Total .028338 vs .023865. Affine allocation regret .00000051 and posterior bias loss .0001785. At 128 the gain was .004200 [.003810,.004590]. The smaller affine state-table MSE .005653 at 128 samples exceeds its posterior bias loss .000687, illustrating averaging over states.
+
+Self-audit. New source draws and test sizes L=44,48 with horizons 1936 and 2304 vs maximum training length 64. No long hit values in fitting or selection. Four-step likelihoods, orientation and known drift and law grid remain supplied. Short trajectories require state-indexed simulator access. Cross-checks against R117 empirical frequencies and independent direct weighted loss passed. No unknown-law claim.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. empirical.csv form setup .159 s, generation 8.926 s, fits .056 s, selection .032 s, long references 7.275 s, audits .431 s. Per seed 221184 simulated training trajectories including the nested subset, 8552448 short transitions. Each deployment 256 transitions and 64 retained bits. This moves computation into training. No asymptotic speedup claim.

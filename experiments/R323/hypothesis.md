@@ -1,0 +1,6 @@
+## Estimating support before planning
+H. Inferring common support geometry from 16 panels improves mean query MAE over span routing by >.005.
+T. Fresh seeds 323000–323127. R322 protocol on gaps 4,6,8,10,12,16,20, all nine shifts. Infer gap as rounded median within-panel span minus one among rows with two or more changes (min 2). Infer first-site center of the eight start positions as median of the minimum detected sites in those rows. Score candidate schedules by two-hit probability averaged over eight likely starts around the inferred center. Include contiguous, aligned, outward, dominant, first and model-generated eight consecutive positions at estimated first center. Fallback span if no qualifying rows. Compare actual risk, inferred parameters and oracle candidate choice. Estimate without target width labels. Check exact evaluation by scalar score.
+D. Paired seed t 95% interval span minus planner across all shifts and gaps wholly above .005 PASS, below FAIL else UNCERTAIN.
+C. Missing left sites and noisy metadata bias anchor estimation. Strong two-pair prior; more candidates can confound attribution. Include same five-candidate ablation.
+U. Synthetic mechanism family supplied. No extra acquisition beyond R322 span.

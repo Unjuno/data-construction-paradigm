@@ -1,0 +1,5 @@
+## R37 cross-target audit
+PASS (exploratory). Independent minus shared normalized MSE for original phase was +.20663 [.20038,.21287]. For opposite phase it was −.20541, for terminal −.17658, law −.12745, rate +.02403 and phase +.07142. Both methods use identical four-bit inputs with frozen one-bit mappings. The full-input oracle did better for every target. Constant normalized risk is one.
+
+Self-audit. Independent pairing suppresses phase sensitivity. Original-phase probability is directly related to the first counter, which receives more trials than the second. This imbalance could explain why shared selection favors it. Known-model conditional means measure accessible information, not sample efficiency. R36 data reuse limits independent inference. Next replicate with fresh selections and finite supervised calibration, then equalize trial counts.
+R25 CPU environment. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. Archived transfer.csv. Seed zero denotes deterministic references. Probability, rate-phase independence, risk ordering and raw R36 replay assertions passed.

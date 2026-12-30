@@ -1,0 +1,5 @@
+## R31 joint presence
+PASS. At n=1024 b=2 full risk .01084149, sum .01449666, augmented sum .01104056. Adding joint presence recovered 94.55% of the .00365517 gap, at nine possible messages vs seven. The one-bit flag alone (.01167422) beat the seven-value sum despite lower entropy (.889 vs 2.657 bits). Its law MI .407 bits exceeded the sum's .273. Known-law risk instead favored sum .002635 over flag .003855.
+
+Self-audit. All codes use the same stored pair, transitions, random acceptance and saturation. A seven-message sum to nine-message augmented code requires a fourth transmitted bit. The flag is a human-designed test for the cancellation structure. Both nonzero excludes repeated pairs exactly. Imperfect repetition may eliminate this advantage. R30 uncompressed results and all refinement inequalities checked. No claim about finite-sample learning or reduced acquisition memory.
+R25 environment. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. codes.csv uses ordered for ascending sorted pair. No seeds.

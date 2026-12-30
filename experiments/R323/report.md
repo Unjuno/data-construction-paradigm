@@ -1,0 +1,4 @@
+## R323 — FAIL
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Span .062269, five-candidate planner .062225, six .064843, conditional oracle .060278. Primary gain −.002574 (95% CI −.002816 to −.002332). Even perfect selection among these candidates offered only .001991 on this sample, less than the preregistered threshold. Gap recovery .97532, mean absolute anchor error 1.127 sites. Planning took 7.354 s for 8064 cells, plus 1920 readings per cell and 16 per query. The shared generator creates 64 panels but only the first 16 enter estimation.
+At gap 8 the model improved .06339 to .05246 but harmed wider separations. Estimated geometry is accurate in one parameter yet a noisy anchor can favor a poorly centered extra layout. Fresh query integration uses R312 scalar scores, with no query labels in selection. Isolate each source of error before changing the estimator.

@@ -1,0 +1,6 @@
+## R27 source-only selection
+UNCERTAIN. Shuffled minus paired proportional risk .00005838 (95% t bounds round to .00000 and .00012). The interval straddles .0001. Paired selection picked b=8 in 21/32 draws and never b=16. Mean scaled risk .001308 vs shuffled .001366, uniform .001346, retrospective minimum .001239. With unchanged lengths paired risk .007795 vs uniform .008715 and retrospective minimum .002229. Acquisition simulation .116 s, shared score computation .0145 s across seeds excluding target evaluation.
+
+Self-audit. Candidate observations sampled from matrix-power laws, given the same hidden world but independent reset batches. Selection sees only two code vectors per length. Target risk uses the known posterior after locking both choices. The imposed scaling rule matters more here than the candidate choice. No conclusion that correspondence is ineffective. Test intermediate growth that may separate phase from rate without accumulating too many flips inside an interval.
+
+R25 environment. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. pairs.csv repeats generation and score timing per seed. Each seed represents 4096 worlds times four lengths times two views times 4096 primitive transitions, simulated by draws from the counter likelihood.

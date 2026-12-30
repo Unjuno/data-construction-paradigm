@@ -1,0 +1,6 @@
+## R63 passive reuse
+H. Causal rolling disagreement selection beats a fixed equal prediction blend at 512 deployments, without extra reads.
+T. 32 fresh R61-style source seeds 6300–6331. For each law simulate 128 histories of 512 independent deployments with one stable mechanism. Use equal prediction blend until 128 previous deployments are available. Then select by the R61 threshold from the preceding 128 only, fallback blend for no pairs. Integrate fresh conditional loss at each time since current reports are independent of choice given mechanism. Include learned, plug-in, equal prediction average (not randomized), and full reuse of past cumulative disagreement as secondary. Track reads. Verify no lookahead by perturbing future reports and check mixture loss identity.
+D. Paired across-seed 95% t interval for blend minus rolling, equally weighted laws and times, PASS lower >1e-8, FAIL upper below, otherwise UNCERTAIN.
+C. Squared loss favors prediction averaging. Hard selection may discard useful uncertainty. A stable environment is assumed. Simulation reuses sufficient statistics, not actual target labels.
+U. Training and history draws only. No deployment labels or mechanism metadata exposed to selector.

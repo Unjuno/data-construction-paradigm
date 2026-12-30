@@ -1,0 +1,5 @@
+## R234 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Augmented free vs exchange accuracy at L32 was .50740 vs .51742 (.35), .51990 vs .54071 (.60), .50619 vs .51845 (.85). Mean shifted gain .01114 (paired 95% CI .00974 to .01255). Even without augmentation the gap was .00907 (.00789 to .01025). Augmentation added .00157 free and .00364 exchange. These secondary comparisons are descriptive.
+Shared generation 1.59 s. Free / exchange base fits 9.62 / 9.23 s, additional augmented fits 9.72 / 9.35 s, integrated audits 8.14 / 8.03 s plus prior R233 search.
+Counts matched raw reversal exactly. The classifier learned a weak order signal across scale with the same sensor. Fixed training draws per comparison and independent population scoring exclude split leakage. Symmetry is supplied and selected sensors differ in information, so this cannot isolate optimization efficiency. Target laws are reused. Next audit what other properties these encodings retain.

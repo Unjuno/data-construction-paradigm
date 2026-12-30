@@ -1,0 +1,6 @@
+## Learning side utility without direction labels
+H. A regressor trained on observed paired query success improves endpoint MAE by >.0003 over R344 duplicate routing.
+T. Exploratory R344 replay first eight fits in seed order. Refit identical frozen ranker, verify target risks. Generate 1024 independent L8 source cells per fit (odd gaps and shifts as R328, random reflection, paired OR sensor) with 64 independent clean wide queries each. Shared detections across union of chosen layouts. Regress right minus left success on paired rank scores, chosen indices, relative offsets from panel center, histogram and row multiplicities using 48 ExtraTrees min leaf 12. Pick right for positive prediction, left for negative, random ties. Compare shuffled source labels, duplicate and balanced.
+D. Paired fit t 95% interval on duplicate minus learned MAE above .0003 PASS, below FAIL else UNCERTAIN.
+C. Proposed features may encode position shortcuts. Geometry never enters the regressor. Matched source pooling is extra knowledge compared to fine-only R343. Deployment is size and geometry transfer, not an unseen sensor.
+U. Reused deployment cells. Report incremental source readings and compute. Human ranker candidates and two-hit reward remain supplied.

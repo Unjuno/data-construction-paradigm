@@ -1,0 +1,6 @@
+## R86 disagreement-only sensor selection
+H. With a known common marginal, one unlabeled short episode suffices on average to select the appropriate decoder for two candidate mechanisms within 1e−6 MSE of supplied identity.
+T. L=8, 32 pair reads plus 32 midpoint slots, 64 transitions. Choose familiar if any informative reports disagree, otherwise common. Under the common decoder use marginal reliability on unanimous nonempty reports and frozen fallback on disagreement. Deploy R84 policies at L=22 across six ratios. Integrate short data exactly for familiar vs shared flips with equal prior. Compute both cross-decoder penalties and compare constant choices. Check absence of disagreement against explicit enumeration to four pairs and R84 risk replay. Include 2,4,8,16 short pairs descriptively.
+D. Mean regret vs supplied across both laws and all ratios <1e−6 PASS, above FAIL, within 1e−10 or replay discrepancy >1e−9 UNCERTAIN.
+C. Unanimity alone cannot identify common flip probability without orientation labels. Matched marginal and a closed two-law menu are provided. The sensor identity persists across calibration and deployment, flip draws reset.
+U. Exact model-based calculation, no sampling uncertainty or arbitrary-law guarantee.

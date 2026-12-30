@@ -1,0 +1,6 @@
+## Transfer across ring sizes
+H. Untuned two/three-step root orientation reduces global level-32 return MAE over ridge by >.005 on rings of both 8 and 16 states at 128 paths per length.
+T. 2048 pairs per size 4,8,16. Seeds [453,size,batch,component] for 8 batches. Extend Dirichlet(8,3,2,1) to (8,3,2,1/(size−3),...) preserving total concentration and tail mass. Shift paired laws by half the ring. Use R452 sign rule for positive frequencies, enforce conjugacy, handle Nyquist as real. Generalize ridge .002 and simplex projection. Verify size four agreement with R452, noiseless reconstruction and equal even laws. Evaluate global endpoint by averaging powered Fourier eigenvalues with stable log modulus and phase, check against dense matrix squaring on first draw each batch. Report time, endpoint MAE and jump TV.
+D. Bonferroni paired 97.5% t intervals on ridge minus root at sizes 8 and 16 above .005 PASS, either upper below FAIL else UNCERTAIN. Size four diagnostic.
+C. Holding total concentration fixed yields sparse tails. A dimension effect may reflect distribution changes. Endpoint return can be accurate despite poor recovery of the full law.
+U. Known group and shared clock, fixed horizon and sample budget. No extrapolation to arbitrary graphs.

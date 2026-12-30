@@ -1,0 +1,6 @@
+## R43 calibration budget allocation
+H. Repeating labels 16 times for 64 worlds beats spending the same transition ceiling on as many one-label worlds as possible, even comparing the learned 16-repeat readout to coarse at one.
+T. Independent seeds 4300–4331. R42 world, selection and measurement. Calibration budget 64*(65534+16*1024) primitive transitions per set. For r in 1,2,4,8,16,32,64,128 use floor(budget/(65534+1024r)) worlds. Generate 256 sets per seed, nested worlds and labels. Compare coarse, learned and full for each r. Simulate incremental binomial counts of terminal successes with the known terminal probability, never pass that probability to the fit. Verify analytic expected coarse risk for each allocation using R40 plus conditional label noise.
+D. Coarse at one minus learned at 16, across-seed paired 95% t interval lower > .02 PASS, upper < .02 FAIL else UNCERTAIN. Other rankings descriptive.
+C. Favorable repeats may be driven by the high input cost. Source selection is shared and counted separately. Prior, law, access to repeated fresh trajectories conditional on a fixed world and calibration geometry are fixed.
+U. Two variance sources (source selection and finite calibration). Calibration sets within seeds are not independent model replicates. Ceiling leaves unusable remainders.

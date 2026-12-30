@@ -1,0 +1,6 @@
+## R114 two reversals confirmed
+Joint PASS. Fixed-layout parity minus learned MSE .000846 [.000659,.001034]. Learned minus parity MAE .000546 [.000324,.000768]. Fixed minus changing layout advantage in MSE .002768 [.002265,.003272]. Paired 98.34% intervals. Changing layout raised reused matching MSE to .038131 vs parity .036209. Re-matching at every size gave .035362.
+
+Self-audit. Identical source and target aggregate inputs. R113 code replay and exact half recombination passed. The discovery mask cut zero true edges at L=4 but 52.34% at L=12 under changing layout. A correct small-size partition combined with biased later ones changed the fitted signal slope to −1.524, even shallower than parity −1.598. This concerns training layout stability only. Absolute loss and squared loss rank the fixed-layout estimates differently. Next inspect the posterior for these same aggregates.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. layout.csv shared source 4.919 s including all discovery, fit 1.172 s, test .617 s, prediction .313 s, audit .372 s. Changing-layout matching .110 s at first size vs .558 s across all. Same R112 costs per example. No extra labels.

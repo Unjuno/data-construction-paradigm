@@ -1,0 +1,5 @@
+## R370 — PASS
+Cloud CPU Python NumPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Each tested prior in eighths needs only two symbols if the encoder knows the prior. For k=1 through 5 the only successful binary cut merges the ambiguous group with gap 8. For k=6 and 7 it merges with gap 4. The only shared lossless interval partition for k=2 and 6 uses three symbols. Equal prior losses reproduced after denominator adjustment.
+
+A common optimal decoder tuple for each symbol defines an interval of likelihood ratios by intersection of linear decision inequalities, even across priors. Any cover by two such intervals admits a contiguous partition. Splitting equal-likelihood observations cannot repair the failure because every used symbol must be optimal on that group. Full posterior-class transmission uses three symbols (two fixed-length bits). The decoder was allowed to change with prior and task. This is a limitation on frozen encoders, not a universal barrier to transfer. Locate exact transition boundaries next.

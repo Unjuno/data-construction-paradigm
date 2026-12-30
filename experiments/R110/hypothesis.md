@@ -1,0 +1,6 @@
+## R110 reliability of aggregate observations
+H. A shrinkage transform estimated from short replicated measurements reduces L=28 test MSE by >.001 vs raw unscaled mean displacement.
+T. 32 fresh seeds 11000–11031. R109 fixed 128 reset pairs. Save two independent half means within each world, multiply them and average L² times their product over source worlds to estimate C=E[(L m)²], m the latent mean. Use learned reliability C/(C+(L²−C)/256) to multiply L times measured mean. No target statistics. Compare raw a=0, hand a=1, shrink, constant and wrong reliability frozen at L=8. Same b=1, R107 ridge. Include R109 privileged posterior. Lock before audit. Verify half recombination, moment calculation and feature identities.
+D. Raw minus shrink paired 95% t lower above .001 PASS, upper below FAIL else UNCERTAIN. Report residual to posterior.
+C. The transform presumes stable scaled drift variance and independent replicates. It approximates a linear conditional mean. Freezing reliability at eight only rescales polynomial columns and should match hand after standardization.
+U. Same family and held size as R109, independent random draws. This tests a human sensor-noise model, not autonomous discovery.

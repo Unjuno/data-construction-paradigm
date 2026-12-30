@@ -1,0 +1,4 @@
+## R279 — PASS
+Cloud CPU Python fractions. python run.py fresh.csv then python analyze.py fresh.csv. Generation .662 s.
+Source route 2/3/3/2 by first pattern (constant, one change, return, all different). Exact TV .02449579, residual zero against full dynamic optimization. Either constant route has .02342594 TV with optimal decoding. Independent random mixing of those routes gives the same score by linearity if route is recorded.
+With route and terminal choices frozen, gains over target-informed fixed schedules at .15/.20/.30/.35 were .001170/.001261/.000679/.000214. These selected neighboring rates are exploratory. Source-zero evidence ties predict A. The first triple alone has no class information, although it helps allocate scarce observations. This simplified schedule always consumes 11 readings unlike the early stopping optimum. Next estimate its components without population likelihoods.

@@ -1,0 +1,5 @@
+## R336 — PASS
+Cloud CPU, NumPy SciPy scikit-learn 1.8.0. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Across 12 independent fits fixed .069423 and blind .067711. Gain .001712 [.001443,.001982], long minus short gain .002159 [.001482,.002837] with Bonferroni intervals. Direction accuracy .94461 including .01290 randomized ties. Gap 4 gain +.000316, so the R335 negative sign did not replicate. Direction-informed gains also varied (.000864 at gap 4 and .002858 at 20). Accuracy alone cannot explain the interaction.
+
+Source 4513067 readings/fit on average. Generation 13.545 s, fitting 25.379 s, calibration and features 11.318 s, batch inference .552 s totals excluding scoring. Calibration 1920 readings transmitted as 480 bits, then 16 clean readings. The two reconstructions returned identical side predictions and mirrored score checks passed. The signed side proxy was designed using earlier observations, not independently discovered. Next replace it with a classifier trained on fine panels only.

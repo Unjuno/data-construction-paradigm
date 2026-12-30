@@ -1,0 +1,6 @@
+## R135 multiscale direction discovery
+H. Projecting away the strongest covariance increase from L=8 to L=4 retains >.85 mean target TV and improves by >.3 over pooling without projection.
+T. 64 fresh seeds 13500–13563. Independent 1024 worlds at each of L=4,8 with 16 views. Use the leading eigenvector of C4−C8 to form a rank-one exclusion projector. Apply to average covariance and threshold its leading eigenvector at zero. No reflection or law labels. Compare unprojected average, shuffled size assignment, supplied even projection, L=8 alone with all 2048 worlds and random unit exclusion in the zero-sum subspace. Same R133 audit including exact recovery. Check orthogonality and permutation equivariance. Lock before audit.
+D. Joint PASS if 97.5% paired seed t lower bounds above .85 for retention and .3 for gain. FAIL if either upper below corresponding criterion else UNCERTAIN. Constant-sample primary uses exact two-sided 97.5% binomial lower on fraction of exact recoveries as conservative TV lower if all recoveries, otherwise UNCERTAIN.
+C. Source contrast may identify a nuisance only when sufficiently dominant. Access to two sizes and knowing which is smaller are supplied. L=8 alone may be competitive.
+U. Finite sample variation across worlds. No population identifiability outside the stated model.

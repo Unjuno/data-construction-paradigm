@@ -1,0 +1,4 @@
+## R388 — PASS
+Cloud CPU Python NumPy SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+All site probabilities exactly 15/64 in each class. Adjacent detection probabilities on alternating edges .219727 and zero for gap 4, both .109863 for gap 5. The gate used all shifts in .89844 [.85579,.94109] of paths. Raw .015506 vs all .088850, chosen .081232, known even subgroup .000623. Chosen minus raw .065726 [.062411,.069041].
+All-shift averaging erased structure while even shifts preserved population scores exactly. Same privileged frozen policies, 256 paths each with 8192 source labels and 512 scans. Frozen R387 threshold without recalibration. No location-only expectation can distinguish these laws, though sample covariance can affect a maximum statistic. Test subgroup selection from joint counts.

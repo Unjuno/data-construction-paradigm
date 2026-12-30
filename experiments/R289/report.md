@@ -1,0 +1,4 @@
+## R289 — PASS
+Cloud CPU Python standard library. python run.py fresh.csv then python analyze.py fresh.csv. Generation .128 s.
+At clock 4 both refresh probabilities equal 1/16. Every deployment observation there has identical distribution, including arbitrarily many independent trajectories. Training completed before deployment is independent of the new world. For target values a,b the triangle inequality implies equal-prior absolute risk at least |a−b|/2, attained by the midpoint. Fixed-point sixteenth-root bracketing and 192-bit outward squaring gave intervals narrower than 1e−30.
+Risk at 16/32/64 was .137154/.265578/.348138. Nominal L32 prediction errors .249951/.281205. At clock 8 change probabilities differ by .00102044. Thus the R288 acceleration assumption is material. A second clock could expose scaling, but rare changes may cost many readings. Compare candidate clocks at a fixed transition budget.

@@ -1,0 +1,4 @@
+## R276 — FAIL
+Cloud CPU Python fractions and NumPy. python run.py fresh.csv then python analyze.py fresh.csv. Generation .385 s.
+At .52 the optimum starts with four endpoints. TV .01930046 equals the best fixed schedule and falls .00027363 below the buffered policy. No adaptive TV gain over fixed at any tested rate. Mean readings .25/.5/.52/.75/1 were 11.125/10.619/9.952/9.952/9.952, starting with 6/6/4/4/4.
+At each node compare stopping utility |a−b|/2 for prefix likelihoods a,b with sums of child utilities, breaking ties by lower prior-weighted cost. Maximal fixed schedules are 4+4+4, 6+6 and 4+6, as other schedules can acquire more. Both R275 fixed scores reproduced. Early stopping preserves decisions in branches where extra evidence cannot change the winner. Known laws and noise guide choices. The action set excludes decisions between paths sharing one rate. Test that restriction next.

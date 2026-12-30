@@ -1,0 +1,6 @@
+## R131 two-count histories are insufficient
+PASS. At L=32 and rho=.6 the local and global hit means were .588963 and .291541. Mean conditional ambiguity .022221 and always-local error .044443. At rho=.3 ambiguity .005172. Six-step total variation averaged .194921 at .6. The all-equal triple event alone differed by .097460.
+
+Proof and audit. For pair probabilities a, both laws assign a[i] times (rho times the equality indicator plus (1−rho)a[j]) to each ordered two-count outcome. Count determines the sorted pair under the supplied orientation, so the full four steps agree in law. Independent resets preserve equality for every finite number of probes. At the fair prior the midpoint risk is one quarter the squared gap. In the global copy branch only two initial ups can ever reach the barrier, giving p². Tiny full enumeration, rho=1 check and R117 local replay passed. The mode must be drawn anew per reset. Persistent hardware state between resets would change this conclusion.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. matched.csv .889 s total numerical integration. No acquisition strategy limited to independent four-step trajectories can distinguish the laws. Next test a one-bit observation of the relation between consecutive changes.

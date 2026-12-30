@@ -1,0 +1,6 @@
+## Joint two- and three-step observation
+H. Without candidate laws, reconstructing a one-step cyclic distribution from active two- and three-step endpoints beats the R450 even-only oracle floor by >.01 at 512 paths of each length.
+T. 4096 new R450 pairs prefix 451. Independent paths for each length, coupled across laws. Nested n=32,128,512 per length. Estimate Fourier coefficients of one-step jumps by empirical third power divided by second, ridge denominator |second|²+.002, set DC to one, inverse transform and Euclidean projection to simplex. Compare unregularized ratio, naive treating two-step as single, and direct one-step histogram of all 5n active events as privileged same-transition control. Verify exact noiseless recovery without ridge where nonzero. Score level 32 global return, jump law total variation, projection frequency.
+D. Paired 95% t interval across pairs for even-only floor minus ridge MAE at 512 above .01 PASS, below FAIL else UNCERTAIN.
+C. Small Fourier components make division unstable. Direct access observes more endpoints. No test label used to choose ridge.
+U. Known cyclic group, homogeneous independent jumps and clock. No claim for unknown state spaces or arbitrary Markov chains.

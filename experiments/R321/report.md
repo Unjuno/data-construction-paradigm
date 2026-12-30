@@ -1,0 +1,4 @@
+## R321 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Reuse/16 fresh/48 fresh MAE .06673/.06709/.06291. Dominant16 .06630, dominant64 .06589, candidate oracle .06112. Primary gain .003393 (95% CI .003062 to .003724). Gap 4 improved .05758 to .04397 while gaps 12 and 20 worsened by about .002. Winners single/aligned/outward/dominant/first 545/435/763/932/781. Simulation plus routing 5.13 s.
+The simulation materialized 64 panels including extra sites (mean .001447 extra sites per panel, 7680.185 readings per cell). Operational 48-panel validation only needs the extra sites for those 48 panels. Dominant16 needs 1920 readings. The rule exploits a structural constraint that two distinct changes certify the wide event. Additional panels help but change the acquisition budget. A simpler near/far decision may be identifiable from the original panels.

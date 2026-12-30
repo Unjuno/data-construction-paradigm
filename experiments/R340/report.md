@@ -1,0 +1,6 @@
+## R340 — UNCERTAIN
+Cloud CPU NumPy SciPy scikit-learn, three workers. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv and python check.py.
+Empty cut accuracy .82788, MAE .067620. Peak minus empty .000627 [.000350,.000904] crossed the registered .0005. Center minus empty −.000137 [−.000289,.000015] passed the noninferiority component. No perturbation mismatches. This supports an effect of cut choice but leaves the joint margin unresolved.
+
+Both canonicalizations are invariant and return rotations. Thus f(g(x))=f(x) and g(f(x))=g(x). On their respective ranges each is the inverse of the other. Ten panels including ties, periodic and empty cases passed composition checks and all 60 rotations. Labels and side mappings remain supplied. Information equivalence holds between the two canonical forms, not relative to absolute position.
+Summed worker seconds 4.81 setup, 114.82 construction, 22.10 fitting, 29.57 prediction excluding verification and repeated center control. Same source readings as R339 and shared deployment. Comparing cuts also incurred R339 costs. Many zero columns made naive tie handling expensive. Confirm a directional effect on independent data with fast equivalent cyclic keys.

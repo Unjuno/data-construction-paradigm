@@ -1,0 +1,6 @@
+## Learning when to share
+H. A decision tree trained on simulated source geometries beats both fixed sharing rules on unseen ordered spacing pairs.
+T. R412 simulator, train 48 independent policies per pair (1,1),(2,2),(3,3),(4,5),(1,4),(2,5). Evaluate 96 per pair (6,6),(7,7),(8,8),(6,7),(7,8),(8,6). Both budgets nested. Seeds 413000+100*pair index+replicate. Tree regresses separate minus pooled exact MAE on log sample size and empirical total variation of group × detected shortest distance from independence among two-hit narrow scans. Depth 2, min leaf 32, random state 413, share for positive predictions. Freeze before evaluation. Equal weights by pair and budget.
+D. Average both budgets within seed. Bonferroni paired 97.5% t intervals across 96 replicate blocks averaged over six target pairs for fixed minus learned MAE. Both lower bounds positive PASS, either upper negative FAIL, otherwise UNCERTAIN.
+C. Dependence can fail to predict action conflicts. A budget-only rule may suffice, include same tree with budget alone.
+U. Source exact evaluations cost extra. Target rule receives neither geometry nor test labels. Novel spacing values within a known family, no novel law claim. Fixed pairs limit inference.

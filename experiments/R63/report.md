@@ -1,0 +1,6 @@
+## R63 passive causal reuse
+PASS. At 512 predictions rolling risk .00453646992 vs blend .00453654503, gain 7.5105e−8 [7.0297e−8,7.9912e−8]. Cumulative gain 1.7820e−7 [1.7329e−7,1.8310e−7]. Gains are small even relative to the small gap between static methods. Both reuse strategies use the same blend during the first 128 predictions.
+
+Self-audit. Decisions at time t use only reports before t. Conditional on mechanism the fresh world is independent of those reports, so integrating its risk is valid for expected cumulative loss, not realized loss variance. Future perturbation and direct rolling sums passed. The blend averages predictions rather than losses; quadratic identity checked. A stable environment favors cumulative reuse. Next introduce changes without announcing their times.
+
+Per deployment history 4194304 reads, including eight probes per prediction, no extra sensor reads. Source generation and fit .300 s, simulated-history decision scoring .380 s across seeds excluding history generation and integration. R25 environment. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. reuse.csv stores histogram counts over 128 histories of 512 predictions, timings shared across widths and training across laws.

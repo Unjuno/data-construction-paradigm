@@ -1,0 +1,6 @@
+## R40 finite calibration integration
+PASS. Terminal normalized risks full vs independent .676805 vs .615679 at 64 and .511921 vs .597267 at 1024. By 128 the full readout already wins (.586835 vs .605752). Original-phase full vs shared .591506 vs .571105 at 64 and .516884 vs .562227 at 128. Single-example normalized risk equals 2. The largest discrepancy across eight simulation checks was 1.212 Monte Carlo standard errors.
+
+For code c with mass p and conditional mean and variance μ and V, training count K is binomial(n,p). Conditional test risk includes V plus V/K for positive K. For K=0 the global training mean uses only non-c observations, adding (μ_out−μ)²+V_out/n. Weight by p and integrate K. At 64 the full terminal risk consists of .503308 intrinsic, .151413 occupied-bin estimation and .022083 empty-bin fallback. Variance within observed bins dominates the excess.
+
+Self-audit. This integrates over fresh training labels conditional on archived selections, not over new worlds or laws. A full observer can derive either compressed mapping. Unregularized separate means cause the crossover; test interpolation with the learned coarse grouping. R25 environment. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. sizes.csv weights unique mappings by archived frequency. Seeds 4000–4001 for calibration checks only.

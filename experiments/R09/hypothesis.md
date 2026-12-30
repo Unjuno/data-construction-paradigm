@@ -1,0 +1,6 @@
+## R09 exploratory
+H. Learning future velocity alongside temperature improves specified zero-shot heat flux vs temperature alone by exposing wave features.
+T. Seeds 900–907 fixed. R06 ring, six steps, replace linear bond force d with d + 0.3 tanh(d). Source 1024 independent initial states, adaptation 32, test 512. Fit 24–64 ReLU encoder with temperature and optional velocity heads, SGD 400 batches of 64. Apply known forward heat current .1(h_i-h_next) to predicted temperature. Compare diffusion-only, exact simulation and constant zero. Separately fit fresh zero heads with frozen or fully updated encoder for 100 full-batch steps, including random and velocity-only encoders. No flux labels in pretraining. Score MSE in units of .1 squared.
+D. Paired temperature-only minus joint zero-shot error 95% t interval above .01 PASS, below .01 FAIL, otherwise UNCERTAIN. Other comparisons exploratory.
+C. Competition for capacity or generic extra gradient. Temperature fully specifies flux, so the test concerns composition with a supplied operator. Without a specification, reversing sensor orientation is indistinguishable before labels.
+U. Joint data/model seed, single law, small sample interval. Equal updates and head sizes, joint has more supervision.

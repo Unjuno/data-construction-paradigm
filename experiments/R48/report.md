@@ -1,0 +1,5 @@
+## R48 phase allocation
+FAIL. Endpoint minimum .901399 (512 original, zero shifted), joint minimum .913770 (340 original, one shifted), difference −.012371. At the law-information optimum endpoints use 431 original and 54 shifted (.903939 MSE); joint law and terminal optima coincide. Unique at 1e-12 tolerance. Equal-split replays passed. Maximum mass residual 2.47e-14.
+
+Self-audit. Optimizing against known terminal risk bounds only these two channel families. The joint allocation uses one shifted window to exhaust a four-unit remainder. This is not evidence for an underlying phase preference independent of price. No further allocation can rescue this fixed joint design on the specified grid. Move to a different process where an exact sufficiency argument is available.
+R25 environment, no seeds. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. allocation.csv includes per-candidate likelihood and scoring times, .691 s endpoints, .654 s joint. Excludes actual observation acquisition.

@@ -1,0 +1,4 @@
+## R265 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Conditional recovery .72754/.84766/.95215 at 1024/2048/4096 bits, random .64258/.74707/.79492, fixed .93750/.99609/1 and dual .96387/.99902/1. Primary fixed gain .14844 (paired 95% CI .12613 to .17075). Actual mean primary bits conditional and random 2044.34, fixed 2045.68 and dual 2040. Generation and audit 2.04 s, decisions 1.58 s excluding precomputed plan libraries.
+Success in reducing additional positions with ideal initial information did not yield superior recovery at matched total cost. Adaptive decisions reuse noisy early evidence. Fixed and dual avoid routing mistakes. Unobserved bits used to couple simulations have zero score weight. These are graph outcomes only. Test whether the acquisition ranking persists for latent law discrimination.

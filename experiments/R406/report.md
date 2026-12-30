@@ -1,0 +1,4 @@
+## R406 — PASS
+Cloud CPU Python NumPy SciPy scikit-learn, three workers. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+At distance seven original gain −.002262, margin −.000685. Excess .000685 [.000368,.001002]. All 25 of 1280 selected switches worsened regret. At distance eight original gain .005761, margin .003642, retention 63.2%, registered contrast .000762 [.000353,.001171]. Of 480 switches 88 worsened regret. Gains were negative at j=7 and 8.
+The distance-eight generator matched R400. Same 256 policies across ten conditions, 512 scans each (41943040 nominal binary readout readings), no extra labels for selection. Worker time 49.11 s for validation. At seven the small mean loss reflects abstention. Compare the chosen episodes against rate-matched random assignment within each law.

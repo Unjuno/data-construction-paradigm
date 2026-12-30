@@ -1,0 +1,6 @@
+## R26 hidden phase
+PASS. At 1024 hidden-phase four-bit risk fell from .018521 to .009876 (difference .008645). Always aligned risk instead rose slightly from .001011 to .001012. The two-step fixed-offset endpoint depends on two independent partial pairs, just like two IID flips. Even with k supplied, the indistinguishable group has probability 3/4 and conditional target variance 2t²/9. Thus risk is at least E[t²]/6=.017847 for hidden phase at b=2. With any even offset window the interior pairs cancel and only the first and last partial pairs matter. IID probability instead changes with length.
+
+Self-audit. Likelihoods were mixed after aggregation for fixed phase, before aggregation for per-reset randomized phase. Bound and supplied-phase checks passed. At b=64 the four-bit risk .001308 was lowest among tested lengths at n=1024. This is retrospective, and at small horizons some diagnostic windows reach or exceed target duration. Next restrict source exposure to intervals shorter than the target and lock selection before evaluation. No training or timing claim.
+
+R25 CPU environment and replay commands, archive phase.csv. check.py enumerates both phases through b=16. Maximum normalization residual 7.04e-13.

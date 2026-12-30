@@ -1,0 +1,6 @@
+## R35 pairing intervention
+PASS. At 10% redraw independent phases lowered risk by .00437713 to .01326920. Independent-phase winners coincided with the target-aware R34 minima at all four grid points. At zero redraw the gain was .01070842. At 50% and 100% the mask did not change. Shared-phase covariance contribution at 10% was .04733 for its own selected code and .0000454 for the independently selected code. Two searches per condition took .21837 s total, excluding probability construction and target audit.
+
+For conditional output probabilities u and v at the two phases, the covariance lost by independent pairing is E[(u−v)²]/4 by conditioning on rate and type. Deployment observations and optimal readouts for any fixed code remain unchanged. This isolates the effect of training pair construction. The phase intervention is designed and uses exact distributions. Four agreements do not establish general optimality. Test selection with actual finite samples.
+
+R25 CPU environment. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. pairing.csv repeats the total paired-search time per condition. Direct joint checks, covariance identity, marginal equality and R34 replay passed.

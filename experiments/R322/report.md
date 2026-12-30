@@ -1,0 +1,4 @@
+## R322 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Primary span MAE .06152 vs dominant .06638 (gain .004864, 95% CI .004562 to .005165) and validation48 .06295. All primary far decisions matched the gap categories and no panel batches were silent. At held-out gap 8 the rule always chose dominant .06303 while single .05248 and validation48 .05442 were better. Secondary gaps 6/10/16 span .04659/.07146/.07070.
+The span rule reads 1920 calibration bits plus 16 per query and never consumes the extra validation data. Candidate construction and span scoring 3.797 s across all cells. The simulator also generated controls costing 7680 readings plus extra sites (mean .00273 per panel). This prior about spatial span is inexpensive but fails near its threshold. Compare with an inferred coverage model on unseen gaps without selecting a tuned threshold.

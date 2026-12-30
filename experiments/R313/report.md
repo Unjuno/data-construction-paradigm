@@ -1,0 +1,4 @@
+## R313 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Contiguous/separated/mixed mean MAE .08143/.06350/.05930. Mean per-seed 90th percentile .09750/.07660/.06958 and maximum .10635/.08689/.07683. Average single minus mixed .01316 (95% CI .01181 to .01451). Search times .316/.286/.306 s excluding shared panel creation and audits. Equal individual training budgets of 2048 wide and 2048 narrow panels, 16 test readings. Joint simulation of both wide sources shares random draws.
+Neither training support occurs among the 33 tests. Vectorized risks agreed with R312 scalar values. Layouts are a finite population sharing an anchor. Better average performance may reflect disparate spread of training shapes rather than an advantage of mixtures generally. Test source selection without access to held-out layouts next.

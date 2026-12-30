@@ -1,0 +1,6 @@
+## R137 restoring the excluded direction
+H. With hidden k, two complementary binary channels from the same views beat duplicating the temporal bit by .0005 target MSE.
+T. 32 fresh seeds 13700–13731. R136 discovery and supervised observations, same hit labels, L=32 test. Never pass k to fitting or prediction. Keep orientation. Learn temporal bit T from projected pooled covariance and bit D from signs of the excluded C4−C8 eigenvector. Compare (T,D),(T,T),(D,D),(T,shuffled D),(T,random mask), and no bits. Permute D across worlds within size for the shuffled arm independently at test. Uniform 32-bit slots per 16-view input, no extra transitions. Ridge on all monomials up to total degree two in the two frequencies crossed with 1,1/L,order/L. Same regularization and independent seed streams as R136. Check mask replay and swap invariance. Include MAE and signed bias.
+D. Duplicate T minus joint paired 95% t lower >.0005 PASS, upper below FAIL else UNCERTAIN. Other comparisons descriptive.
+C. Fixed exposure may make the drift bit weak or misleading as size grows. Extra effective degrees of freedom and duplicate collinearity are confounds. The direction is selected by scale variation, not hidden k.
+U. Same law and label access, independent draws. Equal slots do not imply equal entropy. Full readouts can overfit.

@@ -1,0 +1,6 @@
+## R117 isolated resets hide temporal persistence
+H. An unobserved change to pair persistence creates an irreducible excess MSE above .0001 for estimating 1024-step hit probability from isolated reset pairs even when drift and orientation are given.
+T. Original nine drifts, two orientations, L=32. First pair count Binomial(2,p). Thereafter retain previous count with probability rho else redraw independently. Sort within every pair as R50. Compare rho=0 and .6 equally likely. Input consists solely of independent length-two resets, no carry across resets. Compute first passage via state (position, last count) recurrence. Verify tiny exhaustive enumeration and rho=0 R72 replay. Record known-parameter Bayes ambiguity, frozen iid forecast loss, and empirical R114 readout errors descriptively. Include L=4,8,16 controls.
+D. Mean squared difference between law-specific probabilities divided by four >.0001 PASS, below FAIL, within 1e−10 or failed checks UNCERTAIN.
+C. Sequential observations can expose persistence. This is a restricted identifiability limit for independent resets. The bound does not apply to arbitrary observation mechanisms.
+U. Numerical integration, known parameter grid and deliberately matched reset distributions. No lower bound on computation.

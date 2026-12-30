@@ -1,0 +1,6 @@
+## R85 calibration from short trusted examples
+PASS. Zero minus calibrated target MSE at 64 episodes was 7.797e−6 [7.176,8.418]e−6, with losses in 2/64 seeds. At eight episodes −4.131e−6 [−8.989,0.727]e−6 with 16 losses. At 512 episodes +9.364e−6 [9.300,9.428]e−6 with none. The average gain at 64 does not guarantee improvement per draw.
+
+Self-audit. Calibration uses observed reports and a privileged orientation label per short episode. The simulator and audit know the true flip rate. The fit receives neither the rate nor target risks. Pooling was designed after R84. It cannot identify reliable consensus under arbitrary laws. The quadratic was evaluated by exact expansion with independent three-point interpolation in check.py. Frozen, zero and supplied values replayed R84 to 1e−12. Next remove trusted labels under a known marginal.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. calibration.csv shares 1.104 s source selection, .119 s generation and nested fitting, 3.366 s curve setup and replay excluding CSV output. Per calibration episode 64 transitions, 32 endpoints, 32 midpoint slots and one trusted label. At 64 episodes calibration alone costs 4096 transitions. No total runtime advantage claimed.

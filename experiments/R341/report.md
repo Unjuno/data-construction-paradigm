@@ -1,0 +1,5 @@
+## R341 — PASS for direction
+Cloud CPU NumPy SciPy scikit-learn, three workers. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Independent deployment balanced MAE .069408, peak .068810, empty .068162. Difference .000648 [.000471,.000825]. Positive means at all seven gaps (.000180 to .001546), descriptive only. Direction accuracy .63872 and .82011. The R340 .0005 margin remains unresolved.
+
+Both fast keys matched reference implementations on synthetic panels. All 6048 pairs satisfied both inverse checks. Only calibration reconstructions entered ranking and source orientation labels entered classifier training. Mean 4508341 ranker plus 1966080 classifier source readings per fit, shared by cuts. Same 1920 calibration and 16 query readings. Summed worker seconds 37.49 setup, 54.95 rank fit, 63.84 classifier construction and fits, 21.43 deployment and ranking, 7.01 prediction including inverse tests, excluding risk verification. Supervised orientation and supplied side convention remain limitations. Test whether the difference predates pooling.

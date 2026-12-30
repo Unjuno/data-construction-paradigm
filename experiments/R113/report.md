@@ -1,0 +1,6 @@
+## R113 unlabeled matching of scrambled slots
+PASS. Parity minus learned MSE .000906 [.000730,.001082]. MSE learned .035355, parity .036261, contiguous .036310, shuffled .036367, known .035361. Across 32 layouts, learned edge recovery 100% vs shuffled 1.03%. No learned edges split across halves. Parity split 50.88%. Known minus learned interval includes zero. MAE reversed descriptively (.161797 learned vs .161145 parity). Do not call this universal error reduction.
+
+Self-audit. No labels, true wiring or deployment data in matching. First 256 L=4 source observations are reused for regression. The learner is supplied the pair structure, matching statistic and persistence assumption. Equal aggregates checked in all arms. Matching exactly recovered a highly correlated sensor under strong signal. Next isolate the role of shared layout across training sizes, and replicate the MAE reversal.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. matching.csv discovery .128 s included in shared 3.588 s, fit .892 s, test .629 s, prediction .275 s, audit .383 s. Same R112 transition count. No extra calibration draws. Matching considers 8128 slot pairs per layout.

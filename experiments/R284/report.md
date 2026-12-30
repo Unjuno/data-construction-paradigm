@@ -1,0 +1,4 @@
+## R284 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+At .40 shared flags, signed separation .022358 paired vs .020953 marginal vs .020025 frozen, gain .001405 (95% CI .001302 to .001508), about .070 accuracy points. At .65 shared gain .000472. With independent flags paired estimates cost .000040/.000046 at .40/.65. Source sampling and fit .059 s, calibration and paired decoding .198 s. Source cost 786432 readings per trial and calibration 3072 per condition.
+A redraw gives conditional mean zero centered agreement. Products therefore scale by joint retention even with shared physical rates. Population transport and both moments matched. Feasible projection biases boundary estimates. No target labels entered fitting. Changing physical moments can mimic noise in these statistics. Test identifiability with endpoint controls next.

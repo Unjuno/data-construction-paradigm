@@ -1,0 +1,5 @@
+## R45 retention at 1022 transitions
+PASS. Removing thinning recovered .99998893 of the improvement available by replacing the .125 counter with raw endpoint counts. Normalized risks .98854646 (.125), .91246469 (retain all), .91246385 (raw). Raw and clipped had zero counts in both channels with probability .71234. The long-duration counter's risk was still .40916 below this short-duration raw benchmark.
+
+Self-audit. The recovery ratio refers only to encoding loss on this specific pair of endpoint streams. The denominator is .07608, not the entire gap to long-duration observation. The raw joint counts are sufficient for these conditionally independent reset endpoints. They need not capture the intermediate flips. Next use the intervening state to identify double events hidden by parity.
+R25 environment. OPENBLAS_NUM_THREADS=1 python -W error run.py fresh.csv then python analyze.py fresh.csv. retention.csv contains deterministic finite sums. Full-support computation uses float64, omitting zero numerical entropy terms. Column residual below 1.78e-15, direct clipping and R44 replay passed.

@@ -1,0 +1,6 @@
+## R105 learned long-horizon readout
+PASS exploratory. Raw minus scaled MSE .006472 [.006267,.006678]. Raw .011566, scaled .005094, order-blind .004911, shuffled .041255, constant .039295. Scaled MAE .05556 vs raw .09074. Blind minus scaled −.000183 [−.000255,−.000111] descriptively. Information about orientation is present but fitting its extrapolation may hurt.
+
+Self-audit. Source horizon at most 144 vs target 576. Independent walks supply hit labels. R72 probabilities enter evaluation only. L and observed order are legal inputs. Given L scaling is invertible but changes the polynomial approximation space. Human scaling supplies prior structure. Exhaustive 3^8 pair sequences and frequency checks passed. The model estimates probabilities rather than simulating long paths or computing exact results. A polynomial reference exists. The test consumes 9216 transition equivalents per world from reset pairs, more than one target trajectory. Sampling compressed counts exploits the simulator. No speedup claim.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. transfer.csv training data 1.233 s across seeds, fitting 1.316 s all arms, test generation .031 s, prediction .220 s, reference .107 s. Next distinguish finite sample cost of order features from a poor size extrapolation rule.

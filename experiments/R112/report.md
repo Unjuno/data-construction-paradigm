@@ -1,0 +1,6 @@
+## R112 partitioning identical aggregates
+PASS. Contiguous minus parity MSE at half copying .003393 [.003103,.003683]. Contiguous .038999, parity .035606, raw .039320, constant .039295. Estimated signal slopes −1.348 vs −2.000. Zero-copy difference .000009 [−.000022,.000040]. Full-copy difference .008811 [.007501,.010122]. All 160 full-copy contiguous noise estimates hit the floor because halves coincide.
+
+Self-audit. At rate q, let v=E[1−m²]/256. Aggregate variance from noise is (1+q)v. Cross-half covariance is 2qv for contiguous and zero for parity. This explains the product bias without changing any final aggregate feature. Exact recombination and count/moment checks passed. Success depends on lag structure. Next scramble all slots and infer groups from unlabeled short observations.
+
+R25 CPU. python check.py then OPENBLAS_NUM_THREADS=1 python run.py fresh.csv and python analyze.py fresh.csv. split.csv shared source 9.727 s, fit 1.782 s, test 2.231 s, prediction .574 s, audit .516 s. At .5, 32.002 copies per test input on average. Each input generated 128 pairs, retained about 96 distinct draws by provenance, and used at most 129 reads. Raw and constant rows repeat nuisance moment diagnostics only.
