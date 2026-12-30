@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R418",
+  "last_completed_experiment": "R419",
   "current_hypotheses": [
-    "R419: Does rate shift break fixed bit transfer and can alternating bits recover it?"
+    "R420: Compare interleaving and block schedules under nonstationary probes."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -419,7 +419,8 @@
     "Short destination observations beat the binary identifiability floor by .089671 at level 32 for two jump laws.",
     "At 16 probes per state empirical transitions lost to the privileged binary oracle at weak contrast and won at strong contrast.",
     "Matched destination sensing gained .004338 at 16, pooled empirical gained .000961 at 64.",
-    "All 512 one-bit searches found jump-type indicators, reducing MAE by .003520 on new strengths."
+    "All 512 one-bit searches found jump-type indicators, reducing MAE by .003520 on new strengths.",
+    "Two-block bit switching reduced shifted-rate MAE by .002444 versus frozen sensing."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -508,7 +509,7 @@
     "R414: dependence gain above .00001 excluded."
   ],
   "unresolved_questions": [
-    "R419: Does rate shift break fixed bit transfer and can alternating bits recover it?"
+    "R420: Compare interleaving and block schedules under nonstationary probes."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -533,7 +534,7 @@
     "R390\u2013402: Simulated query distributions, known cyclic candidate family and fixed source constraints. Selector improvements depend on mixture prevalence and compute."
   ],
   "next_experiments": [
-    "R419: Does rate shift break fixed bit transfer and can alternating bits recover it?"
+    "R420: Compare interleaving and block schedules under nonstationary probes."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -949,7 +950,8 @@
     "experiments/R415/report.md",
     "experiments/R416/report.md",
     "experiments/R417/report.md",
-    "experiments/R418/report.md"
+    "experiments/R418/report.md",
+    "experiments/R419/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1365,7 +1367,8 @@
     "cd experiments/R415 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R416 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R417 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R418 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R418 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R419 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

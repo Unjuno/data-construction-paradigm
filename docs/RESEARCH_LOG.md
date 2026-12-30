@@ -768,3 +768,5 @@ R77 motivates using the observations within the label-generation process while m
 [R417](../experiments/R417/report.md) Matched destination sensing gained .004338 at 16, pooled empirical gained .000961 at 64.
 
 [R418](../experiments/R418/report.md) All 512 one-bit searches found jump-type indicators, reducing MAE by .003520 on new strengths.
+
+[R419](../experiments/R419/report.md) Two-block bit switching reduced shifted-rate MAE by .002444 versus frozen sensing.
