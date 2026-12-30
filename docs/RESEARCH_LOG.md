@@ -758,3 +758,5 @@ R77 motivates using the observations within the label-generation process while m
 [R412](../experiments/R412/report.md) Pooling reversed sign with sample size for gaps 4 and 5, with harm .000324 at 2048 per class.
 
 [R413](../experiments/R413/report.md) Learned sharing beat fixed choices on held-out spacing pairs but yielded no clear gain over budget alone.
+
+[R414](../experiments/R414/report.md) Frozen dependence tree gain over count-only below .00001 at 2048 per class.
