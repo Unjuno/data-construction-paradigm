@@ -576,3 +576,5 @@ R77 motivates using the observations within the label-generation process while m
 [R321](../experiments/R321/report.md) Independent unlabeled validation improved average MAE .00339, concentrated at gap 4.
 
 [R322](../experiments/R322/report.md) Within-panel span reduced MAE by .00486 at matched cost but selected the worse center at unseen gap 8.
+
+[R323](../experiments/R323/report.md) Despite 97.53 percent gap recovery, six-candidate planning increased MAE .002574 over span routing.

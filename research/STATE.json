@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R322",
+  "last_completed_experiment": "R323",
   "current_hypotheses": [
-    "R323: learn relative support and plan coverage without a span cutoff"
+    "R324: separate location and gap error in planning"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -323,7 +323,8 @@
     "Two centers reduced gap-20 risk by .07257 but slightly hurt at gap 4.",
     "Staggering improved gap-20 MAE by .01915 but a single dominant cluster performed better.",
     "Independent unlabeled validation improved average MAE .00339, concentrated at gap 4.",
-    "Within-panel span reduced MAE by .00486 at matched cost but selected the worse center at unseen gap 8."
+    "Within-panel span reduced MAE by .00486 at matched cost but selected the worse center at unseen gap 8.",
+    "Despite 97.53 percent gap recovery, six-candidate planning increased MAE .002574 over span routing."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -387,10 +388,11 @@
     "R301: greedy placement within .01 of first eight",
     "R309: threshold improves window arm by over .01",
     "R312: separated geometry extension gain exceeds .005",
-    "R318: source selection beats calibrated contiguous by .002"
+    "R318: source selection beats calibrated contiguous by .002",
+    "R323: geometry planning improves by >.005"
   ],
   "unresolved_questions": [
-    "R323: learn relative support and plan coverage without a span cutoff"
+    "R324: separate location and gap error in planning"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -411,7 +413,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R323: learn relative support and plan coverage without a span cutoff"
+    "R324: separate location and gap error in planning"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -731,7 +733,8 @@
     "experiments/R319/report.md",
     "experiments/R320/report.md",
     "experiments/R321/report.md",
-    "experiments/R322/report.md"
+    "experiments/R322/report.md",
+    "experiments/R323/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1051,7 +1054,8 @@
     "cd experiments/R319 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R320 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R321 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R322 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R322 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R323 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
