@@ -516,3 +516,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R287](../experiments/R287/report.md) Passive L² transitions imply absolute risk above .23 at exponential horizon for all L>=24.
 
 [R288](../experiments/R288/report.md) Short-clock interpolation reached .01471 MAE at L32 with extra access and fixed scaling.
+
+[R289](../experiments/R289/report.md) Clock ambiguity forced .26558 absolute risk at L32 even with unlimited L4 samples.
