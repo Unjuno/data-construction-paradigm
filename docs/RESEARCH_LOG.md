@@ -804,3 +804,8 @@ R77 motivates using the observations within the label-generation process while m
 [R435](../experiments/R435/report.md) Sixteen short trajectories per law beat pure change by .002314 while single-path search worsened mean MAE.
 
 [R436](../experiments/R436/report.md) At matched source event counts breadth minus repetition .001833 with interval spanning .001.
+
+### R429–436 audit of the transfer claim
+The sensor decision moved from choosing among supplied endpoints to estimating unknown transition probabilities. R430 invalidates a direct communication comparison when full edges can be aggregated locally. R431–432 hold payload fixed and show that swapping one binary detector changes how rate errors propagate. R433 selected the same schedule as the exploratory manual choice. R434's fixed-clock control makes the dependence on privileged acceleration explicit. R435–436 replace exact training returns with short observations, retaining the known decoder and full source access. These results concern transfer of a sensing decision to a longer horizon. They do not establish that a machine inferred the time law, or that another state space would transfer. The next structural test should change transition symmetry while keeping observations and costs paired.
+
+[R437](../experiments/R437/report.md) Independent matched-event breadth minus repetition .002575 [.001916,.003235] over 256 searches.
