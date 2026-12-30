@@ -266,3 +266,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R162](../experiments/R162/report.md) Short labels select spacing 11 in 30/32 runs. Gain .016314 over adjacent 16 but trails fixed widest.
 
 [R163](../experiments/R163/report.md) Regime-specific short-label selection gains .001600 over widest, trails it at .9.
+
+[R164](../experiments/R164/report.md) Conditional selection gains .002702 vs matched search, mainly at .9.

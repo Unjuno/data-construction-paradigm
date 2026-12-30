@@ -258,3 +258,5 @@ R77 motivates using the observations within the label-generation process while m
 [R162](../experiments/R162/report.md) Short labels select spacing 11 in 30/32 runs. Gain .016314 over adjacent 16 but trails fixed widest.
 
 [R163](../experiments/R163/report.md) Regime-specific short-label selection gains .001600 over widest, trails it at .9.
+
+[R164](../experiments/R164/report.md) Conditional selection gains .002702 vs matched search, mainly at .9.
