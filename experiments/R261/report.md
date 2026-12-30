@@ -1,0 +1,4 @@
+## R261 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. Generation .898 s.
+50/64 designs admit indistinguishable alternatives despite known sensor choices. Multiplicities 1,2,4,8 occurred 14,26,16,8 times. Full and pairwise equivalence classes coincided for this true graph. TV for A versus B was zero on 48 designs and 3/512 on 16.
+Each copy component draws independent fair bits. Uniform compatible assignments and rational mask weights permit integer comparison. Simultaneous bit inversion makes agreement sufficient to specify each pair marginal. Higher-order statistics provided no extra graph distinction here. Label separation and graph recovery are separate objectives. Test whether additional selective measurements resolve the ambiguity.

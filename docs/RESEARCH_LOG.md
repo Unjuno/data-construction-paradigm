@@ -452,3 +452,5 @@ R77 motivates using the observations within the label-generation process while m
 [R259](../experiments/R259/report.md) Absolute correlation recovered only 289/729 binary sensor designs at population level.
 
 [R260](../experiments/R260/report.md) Feasible covariance normalization recovered 256/256 graphs at 2048 unlabeled groups.
+
+[R261](../experiments/R261/report.md) 50/64 balanced projections made graph identity ambiguous even with full joint laws.
