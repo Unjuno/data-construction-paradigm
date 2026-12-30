@@ -782,3 +782,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R420](../experiments/R420/report.md) Half and parity probe drift reverse the ranking of equal-cost schedules by about .0032 MAE.
 
 [R421](../experiments/R421/report.md) Schedule search gained .000428 on known periods and had uncertain transfer to held-out periods.
+
+[R422](../experiments/R422/report.md) Complementation gained .000336 on common drift and lost .000408 on opposed drift.
