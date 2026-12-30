@@ -398,3 +398,5 @@ R77 motivates using the observations within the label-generation process while m
 [R232](../experiments/R232/report.md) All 64 staged maps fail deterministic single-symbol reversal, average minimum error .24362. Equality bits succeed.
 
 [R233](../experiments/R233/report.md) Reversal-equivariant search gained .01060 mean informed accuracy over free search.
+
+[R234](../experiments/R234/report.md) Finite augmented exchange gained .01114 shifted accuracy over augmented free.
