@@ -1,0 +1,6 @@
+## Direct construction with an unseen calibration sensor
+H. A fine-trained joint planner transferred to duplicated pair OR retains >.002 MAE advantage over marginal selection and incurs <.003 MAE increase versus its own fine deployment.
+T. Eight independent R349 source fits seeds 352000–352007. Use unpooled 60-column histograms plus sorted fine panel counts for training. Same empirical wide query supervision. Freeze before fresh R349 grid streams [352,seed,1]. Compare original fine, pair OR expanded by duplication and by alternating left/right across panel rows, all on matched draws. For each compare top marginal and greedy joint and record schedule overlap with fine. Check leaf predictions and direct risk.
+D. Paired fit Bonferroni 97.5% t intervals on duplicated marginal minus duplicated joint and fine joint minus duplicated joint. Both lower limits above .002 and −.003 respectively PASS, either upper below threshold FAIL else UNCERTAIN.
+C. Duplicate expansion inflates counts. Alternating sides preserves bin totals but injects ordering. Same physical readings and known bin map, lower transmission only.
+U. The new sensor applies to calibration only. Supplied query event, sensing budget and support window. No retraining or target tuning.
