@@ -734,3 +734,5 @@ R77 motivates using the observations within the label-generation process while m
 [R400](../experiments/R400/report.md) R400: Subgroup choice beat raw by .009987 at 5:3 but rejected useful half-turn smoothing in 252/256 cases at 6:2.
 
 [R401](../experiments/R401/report.md) R401: Half-turn averaging preserves optimal actions through 6:2 despite asymmetry. Nested boundary t=781/1416.
+
+[R402](../experiments/R402/report.md) R402: Four-fold validation gained .001519 vs subgroup gate, losing in three of five laws and using 11.28 vs 1.54 s for selection.

@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R401",
+  "last_completed_experiment": "R402",
   "current_hypotheses": [
-    "R402: Choose between half-turn and raw via cross-fitted scan rewards."
+    "R403: Independently check prevalence sensitivity of decision-based selection."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -402,7 +402,8 @@
     "R398: Split bias reversed the learned advantage, losing .016000 to the source constant across eight fits.",
     "R399: Coincidence-selected subgroups beat the constant by .003650 on split-bias replay.",
     "R400: Subgroup choice beat raw by .009987 at 5:3 but rejected useful half-turn smoothing in 252/256 cases at 6:2.",
-    "R401: Half-turn averaging preserves optimal actions through 6:2 despite asymmetry. Nested boundary t=781/1416."
+    "R401: Half-turn averaging preserves optimal actions through 6:2 despite asymmetry. Nested boundary t=781/1416.",
+    "R402: Four-fold validation gained .001519 vs subgroup gate, losing in three of five laws and using 11.28 vs 1.54 s for selection."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -488,7 +489,7 @@
     "R398: Single-point training beats a source constant under split bias."
   ],
   "unresolved_questions": [
-    "R402: Choose between half-turn and raw via cross-fitted scan rewards."
+    "R403: Independently check prevalence sensitivity of decision-based selection."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -509,10 +510,11 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75",
     "R328\u2013333: Controlled access and clean queries, supplied decoder and five layout families. Source uses simulated hit labels. No general complexity result.",
     "R349\u2013351: Fixed two-hit objective and wide source scan labels. Direct learned layouts use greedy subset search and matched source pooling.",
-    "R367\u2013371: Exact conditional two-panel ring, known wide state, known law. Symbol counts refer to transmission after observation."
+    "R367\u2013371: Exact conditional two-panel ring, known wide state, known law. Symbol counts refer to transmission after observation.",
+    "R390\u2013402: Simulated query distributions, known cyclic candidate family and fixed source constraints. Selector improvements depend on mixture prevalence and compute."
   ],
   "next_experiments": [
-    "R402: Choose between half-turn and raw via cross-fitted scan rewards."
+    "R403: Independently check prevalence sensitivity of decision-based selection."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -911,7 +913,8 @@
     "experiments/R398/report.md",
     "experiments/R399/report.md",
     "experiments/R400/report.md",
-    "experiments/R401/report.md"
+    "experiments/R401/report.md",
+    "experiments/R402/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1310,7 +1313,8 @@
     "cd experiments/R398 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R399 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R400 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R401 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R401 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R402 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
