@@ -494,3 +494,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R276](../experiments/R276/report.md) At .52 causal whole-group TV matched fixed but missed buffered by .000274.
 
 [R277](../experiments/R277/report.md) Within-group scheduling reduced expected cost at .5 but did not beat fixed TV at twelve readings.
+
+[R278](../experiments/R278/report.md) Path-level decisions beat fixed schedules on 23/45 cells, maximum TV gain .001070 at budget 11.
