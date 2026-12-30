@@ -388,3 +388,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R223](../experiments/R223/report.md) Across 64 menus eight vs three source views gains .002846 but costs more and loses on five menus.
 
 [R224](../experiments/R224/report.md) Eight views on 64 vs three on 128 uncertain at wall ratio .936. Exact count workloads unequal.
+
+[R225](../experiments/R225/report.md) Staging gains .003515 over direct eight at matched states but uses 2.68x wall time. Advantage vs direct three uncertain.
