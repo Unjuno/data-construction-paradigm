@@ -478,3 +478,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R268](../experiments/R268/report.md) Unlabeled alignment restored frozen separation .028186 at 128 and 512 groups.
 
 [R269](../experiments/R269/report.md) 25 percent replacement retained .2197 of clean TV with hidden masks, .2659 disclosed.
+
+[R270](../experiments/R270/report.md) For one group parity and endpoint rules exchange optimality at half uniform replacement.
