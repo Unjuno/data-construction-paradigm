@@ -576,3 +576,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R317](../experiments/R317/report.md) 16 unlabeled panels reduced external MAE .15349 to .04788, at 1152 extra startup readings.
 
 [R318](../experiments/R318/report.md) After calibration a contiguous baseline beat learned placement by .001071 external MAE and avoided source search.
+
+[R319](../experiments/R319/report.md) Two centers reduced gap-20 risk by .07257 but slightly hurt at gap 4.
