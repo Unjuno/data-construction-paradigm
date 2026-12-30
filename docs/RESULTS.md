@@ -734,3 +734,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R396](../experiments/R396/report.md) R396: Adaptive MSE .001021 vs fixed .004929 despite worse mean action regret.
 
 [R397](../experiments/R397/report.md) R397: Validation-trained residual selector gained .004329 vs fixed .25 and .001306 vs source constant on unseen strengths.
+
+[R398](../experiments/R398/report.md) R398: Split bias reversed the learned advantage, losing .016000 to the source constant across eight fits.

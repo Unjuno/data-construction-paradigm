@@ -1,0 +1,4 @@
+## R398 — FAIL
+Cloud CPU NumPy SciPy scikit-learn, three workers. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Eight fits, learned .028999 vs source-selected constant .012999. Gain −.016000 [−.021198,−.010802], negative in all fits. Raw .015271, residual .25 .057424. At h=6 learned .091253 vs .024170 constant. At h=2 learned .009993 vs .014816. Overall choice counts 91/206/135/171/393/28. The source constant was residual .75 in every fit.
+Verified half-turn invariance, full layout reward table and prediction argmax. Worker seconds 69.14 setup and source, 3.51 fitting, 12.78 target with scoring, .151 prediction. Same source cost as R397, 128 target episodes per fit. A one-point source does not ensure useful adaptation to a split location. Test subgroup discovery on identical observations.
