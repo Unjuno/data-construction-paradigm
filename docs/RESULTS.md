@@ -336,3 +336,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R197](../experiments/R197/report.md) Crossing survives four horizons but moves from .149149 at L16 to .123680 at L48.
 
 [R198](../experiments/R198/report.md) Target-only change opposes sign reversal. Supplied scale terms dominate the small net change at spacing four.
+
+[R199](../experiments/R199/report.md) Inverse scale dominates orientation denominator for the role penalty in R198.
