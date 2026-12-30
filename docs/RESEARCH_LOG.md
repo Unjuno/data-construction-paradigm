@@ -418,3 +418,5 @@ R77 motivates using the observations within the label-generation process while m
 [R242](../experiments/R242/report.md) Matching calibration and query sensors gained .02227 at fixed regime error.
 
 [R243](../experiments/R243/report.md) Direct mean calibration gained .05417 over trained matched routing.
+
+[R244](../experiments/R244/report.md) Calibration imbalance cost .03879 mean accuracy with balanced queries.
