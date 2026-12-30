@@ -428,3 +428,5 @@ R77 motivates using the observations within the label-generation process while m
 [R247](../experiments/R247/report.md) Silent count gained .000833 informed accuracy, below .002.
 
 [R248](../experiments/R248/report.md) Selected event gained .000350 on unseen maps, below .002.
+
+[R249](../experiments/R249/report.md) Periodic local refresh transferred at .75261 while adjacent-only observations gave .5.

@@ -22,6 +22,8 @@ def distribution(p,n):
     np.testing.assert_allclose(mass.sum(1),1,atol=1e-11,rtol=0)
     np.testing.assert_allclose(mass@np.arange(32*n+1),n*(p@np.arange(33)),atol=1e-9,rtol=0)
     direct = np.polynomial.polynomial.polypow(p[0],n)
+    # Polynomial powers drop trailing zeros for bounded-support observations.
+    direct = np.pad(direct,(0,mass.shape[1]-len(direct)))
     np.testing.assert_allclose(mass[0],direct,atol=1e-12,rtol=0)
     return mass
 

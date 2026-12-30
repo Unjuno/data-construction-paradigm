@@ -436,3 +436,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R247](../experiments/R247/report.md) Silent count gained .000833 informed accuracy, below .002.
 
 [R248](../experiments/R248/report.md) Selected event gained .000350 on unseen maps, below .002.
+
+[R249](../experiments/R249/report.md) Periodic local refresh transferred at .75261 while adjacent-only observations gave .5.

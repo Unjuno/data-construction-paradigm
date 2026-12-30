@@ -1,0 +1,5 @@
+## R249 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Periodic accuracy .71930/.78592 at .35/.85, mean .75261 (95% CI .75010 to .75512). Original .70939/.75925, paired gain .01829 (.01782 to .01875). Periodic direct .71568/.77004, fixed .61057/.76459. Adjacent-only accuracy .5 throughout. Training 9.38 s, integration 14.38 s excluding law construction.
+periodic.csv contains 38 rows before a degenerate adjacent control exposed a polynomial check that omitted trailing zeros. R244 verification now pads to full support. Point masses at 0,1,32 passed. All 38 score rows matched periodic2.csv exactly. Timings above cover the complete run only.
+The periodic law shares adjacent statistics but refreshes completely after bounded gaps. Frozen transfer can improve when test discrimination is easier. The adjacent control duplicates the second observation by design. No target fitting or access to refresh phase. This does not establish mechanism identification. Test persistent trajectory heterogeneity approaching the global class next.
