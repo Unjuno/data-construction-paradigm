@@ -706,3 +706,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R382](../experiments/R382/report.md) R382: With 512 independent readout labels nested beat free by .00018701 but trailed five.
 
 [R383](../experiments/R383/report.md) R383: Scan-only action fitting retained .00016550 nested gain at 8192 examples, uncertain at 512.
+
+[R384](../experiments/R384/report.md) R384: At 512 uniform-start scans, translation averaging reduced nested regret by .009500 and restored a positive nested advantage.
