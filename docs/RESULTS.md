@@ -354,3 +354,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R206](../experiments/R206/report.md) Empirical two-view search fails .03 margin at 131072 pairs per class, apparent TV .01144 vs true .00061.
 
 [R207](../experiments/R207/report.md) 16 vs 2 gain .03274 uncertain at .02, exploratory 64 vs 2 .04437.
+
+[R208](../experiments/R208/report.md) 64 vs 2 direction reproduced .03092, interval [.01899,.04285] straddles .02.
