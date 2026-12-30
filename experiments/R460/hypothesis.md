@@ -1,0 +1,6 @@
+## Where endpoint errors cancel
+H. The shift gap vanishes for a parity-resolved target, and shifted laws exhibit more cancellation than unshifted by >.01 in mean endpoint TV.
+T. 4096 independent R459 pairs prefix 460, adaptive estimate. Split global endpoint into joint masses for even and odd numbers of active ticks via half sum and difference of generating functions evaluated at positive and negative jump spectra. Verify parity masses, nonnegativity, ordinary endpoint reconstruction and translation identity. Independently validate against direct augmented-state iteration at level 8 on first law in each batch. Define cancellation as joint TV minus marginalized TV. Charge no parity observation to the estimator, target diagnostic only.
+D. PASS if all joint TV gaps <1e-11 and paired 95% t lower bound on shifted minus unshifted cancellation above .01, FAIL if mathematical identity disproven or upper below .01, otherwise UNCERTAIN. Numerical check failures require debugging.
+C. Marginalization contracts TV, and the gap decomposition is an identity. The empirical magnitude is distribution-specific.
+U. Known global clock, shift order two and synchronized controlled probing. Active tick includes zero displacement events.
