@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R238",
+  "last_completed_experiment": "R239",
   "current_hypotheses": [
-    "R239: interpolate thresholds with known strength"
+    "R240: infer strength regime from independent unlabeled observations"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -239,7 +239,8 @@
     "Exchange winners gained .07593 informed law accuracy but lost .00755 drift accuracy.",
     "Law gap already .07083 before selection. Interaction \u2212.00630, CI upper .019685.",
     "Unseen exchange accuracy .63506 known pair vs .53358 hidden.",
-    "Mixed training gained .01577 overall but lost .03360 at low strength."
+    "Mixed training gained .01577 overall but lost .03360 at low strength.",
+    "Known strength interpolation reached .71368 mean unseen accuracy, reversed metadata .54506."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -289,7 +290,7 @@
     "R237: mean known-pair transfer above .65"
   ],
   "unresolved_questions": [
-    "R239: interpolate thresholds with known strength"
+    "R240: infer strength regime from independent unlabeled observations"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -310,7 +311,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R239: interpolate thresholds with known strength"
+    "R240: infer strength regime from independent unlabeled observations"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -546,7 +547,8 @@
     "experiments/R235/report.md",
     "experiments/R236/report.md",
     "experiments/R237/report.md",
-    "experiments/R238/report.md"
+    "experiments/R238/report.md",
+    "experiments/R239/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -782,7 +784,8 @@
     "cd experiments/R235 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R236 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R237 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R238 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R238 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R239 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

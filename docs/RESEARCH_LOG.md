@@ -408,3 +408,5 @@ R77 motivates using the observations within the label-generation process while m
 [R237](../experiments/R237/report.md) Unseen exchange accuracy .63506 known pair vs .53358 hidden.
 
 [R238](../experiments/R238/report.md) Mixed training gained .01577 overall but lost .03360 at low strength.
+
+[R239](../experiments/R239/report.md) Known strength interpolation reached .71368 mean unseen accuracy, reversed metadata .54506.
