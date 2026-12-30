@@ -450,3 +450,5 @@ R77 motivates using the observations within the label-generation process while m
 [R258](../experiments/R258/report.md) Unknown local bijections reduced raw recovery to 4/128, assignment restored 128/128.
 
 [R259](../experiments/R259/report.md) Absolute correlation recovered only 289/729 binary sensor designs at population level.
+
+[R260](../experiments/R260/report.md) Feasible covariance normalization recovered 256/256 graphs at 2048 unlabeled groups.

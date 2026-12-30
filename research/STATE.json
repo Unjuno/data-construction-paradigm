@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R259",
+  "last_completed_experiment": "R260",
   "current_hypotheses": [
-    "R260: correct pair attenuation using signed covariance"
+    "R261: test non-extremal event overlap and identifiability"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -260,7 +260,8 @@
     "Validation recovered 60/64 hidden graphs and .926 of optimal separation.",
     "512 unlabeled groups recovered 128/128 graphs under common symbol coding.",
     "Unknown local bijections reduced raw recovery to 4/128, assignment restored 128/128.",
-    "Absolute correlation recovered only 289/729 binary sensor designs at population level."
+    "Absolute correlation recovered only 289/729 binary sensor designs at population level.",
+    "Feasible covariance normalization recovered 256/256 graphs at 2048 unlabeled groups."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -316,7 +317,7 @@
     "R259: absolute correlation recovery above 90 percent"
   ],
   "unresolved_questions": [
-    "R260: correct pair attenuation using signed covariance"
+    "R261: test non-extremal event overlap and identifiability"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -337,7 +338,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R260: correct pair attenuation using signed covariance"
+    "R261: test non-extremal event overlap and identifiability"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -594,7 +595,8 @@
     "experiments/R256/report.md",
     "experiments/R257/report.md",
     "experiments/R258/report.md",
-    "experiments/R259/report.md"
+    "experiments/R259/report.md",
+    "experiments/R260/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -851,7 +853,8 @@
     "cd experiments/R256 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R257 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R258 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R259 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R259 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R260 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

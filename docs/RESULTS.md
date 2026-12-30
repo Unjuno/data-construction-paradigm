@@ -458,3 +458,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R258](../experiments/R258/report.md) Unknown local bijections reduced raw recovery to 4/128, assignment restored 128/128.
 
 [R259](../experiments/R259/report.md) Absolute correlation recovered only 289/729 binary sensor designs at population level.
+
+[R260](../experiments/R260/report.md) Feasible covariance normalization recovered 256/256 graphs at 2048 unlabeled groups.
