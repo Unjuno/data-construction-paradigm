@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R200",
+  "last_completed_experiment": "R201",
   "current_hypotheses": [
-    "R201: construct indistinguishable clocks with matched span and gaps"
+    "R202: test shared schedule identifiability with and without order"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -201,7 +201,8 @@
     "Crossing survives four horizons but moves from .149149 at L16 to .123680 at L48.",
     "Target-only change opposes sign reversal. Supplied scale terms dominate the small net change at spacing four.",
     "Inverse scale dominates orientation denominator for the role penalty in R198.",
-    "Same gap marginals but synchronized gaps cost .001291 vs opposite gaps."
+    "Same gap marginals but synchronized gaps cost .001291 vs opposite gaps.",
+    "Disjoint clocks with matched gap and span distributions have identical ordered-triple laws under independent scheduling."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -243,7 +244,7 @@
     "R198: target-only change explains spacing-four reversal"
   ],
   "unresolved_questions": [
-    "R201: construct indistinguishable clocks with matched span and gaps"
+    "R202: test shared schedule identifiability with and without order"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -264,7 +265,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R201: construct indistinguishable clocks with matched span and gaps"
+    "R202: test shared schedule identifiability with and without order"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -462,7 +463,8 @@
     "experiments/R197/report.md",
     "experiments/R198/report.md",
     "experiments/R199/report.md",
-    "experiments/R200/report.md"
+    "experiments/R200/report.md",
+    "experiments/R201/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -660,7 +662,8 @@
     "cd experiments/R197 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R198 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R199 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R200 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R200 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R201 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
