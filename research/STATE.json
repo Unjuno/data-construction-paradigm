@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R400",
+  "last_completed_experiment": "R401",
   "current_hypotheses": [
-    "R401: Locate population cost of forcing half-turn averaging with raw tie resolution."
+    "R402: Choose between half-turn and raw via cross-fitted scan rewards."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -401,7 +401,8 @@
     "R397: Validation-trained residual selector gained .004329 vs fixed .25 and .001306 vs source constant on unseen strengths.",
     "R398: Split bias reversed the learned advantage, losing .016000 to the source constant across eight fits.",
     "R399: Coincidence-selected subgroups beat the constant by .003650 on split-bias replay.",
-    "R400: Subgroup choice beat raw by .009987 at 5:3 but rejected useful half-turn smoothing in 252/256 cases at 6:2."
+    "R400: Subgroup choice beat raw by .009987 at 5:3 but rejected useful half-turn smoothing in 252/256 cases at 6:2.",
+    "R401: Half-turn averaging preserves optimal actions through 6:2 despite asymmetry. Nested boundary t=781/1416."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -487,7 +488,7 @@
     "R398: Single-point training beats a source constant under split bias."
   ],
   "unresolved_questions": [
-    "R401: Locate population cost of forcing half-turn averaging with raw tie resolution."
+    "R402: Choose between half-turn and raw via cross-fitted scan rewards."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -511,7 +512,7 @@
     "R367\u2013371: Exact conditional two-panel ring, known wide state, known law. Symbol counts refer to transmission after observation."
   ],
   "next_experiments": [
-    "R401: Locate population cost of forcing half-turn averaging with raw tie resolution."
+    "R402: Choose between half-turn and raw via cross-fitted scan rewards."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -909,7 +910,8 @@
     "experiments/R397/report.md",
     "experiments/R398/report.md",
     "experiments/R399/report.md",
-    "experiments/R400/report.md"
+    "experiments/R400/report.md",
+    "experiments/R401/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1307,7 +1309,8 @@
     "cd experiments/R397 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R398 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R399 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R400 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R400 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R401 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

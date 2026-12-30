@@ -740,3 +740,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R399](../experiments/R399/report.md) R399: Coincidence-selected subgroups beat the constant by .003650 on split-bias replay.
 
 [R400](../experiments/R400/report.md) R400: Subgroup choice beat raw by .009987 at 5:3 but rejected useful half-turn smoothing in 252/256 cases at 6:2.
+
+[R401](../experiments/R401/report.md) R401: Half-turn averaging preserves optimal actions through 6:2 despite asymmetry. Nested boundary t=781/1416.
