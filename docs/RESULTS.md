@@ -564,3 +564,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R311](../experiments/R311/report.md) Expected positive-noise scoring gained .01606 with improvements concentrated in extension rather than initialization.
 
 [R312](../experiments/R312/report.md) Separated geometry reduced extension gain to .002385, below .005 despite identical passive laws.
+
+[R313](../experiments/R313/report.md) Mixed placement reduced mean unseen risk to .05930 vs .08143/.06350 over 33 held-out layouts.
