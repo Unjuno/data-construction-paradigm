@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R178",
+  "last_completed_experiment": "R179",
   "current_hypotheses": [
-    "R179: test unseen spacing without refitting"
+    "R180: identify an unlabelled deployment clock among known designs"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -179,7 +179,8 @@
     "Lower-tail screen misses all 25% flip deployments, excess .007698. Initial invalid data retained.",
     "Two-moment ranking AUC 1 on persistence vs 25% law corruption, 32 paired wins; no threshold tested.",
     "Frozen two-moment fallback gains .007392 at .25 corruption, no observed persistence cost, misses .40.",
-    "Size 8 correction removes 30/32 false stops, gains .001298 but costs .000157 at .40 flips."
+    "Size 8 correction removes 30/32 false stops, gains .001298 but costs .000157 at .40 flips.",
+    "Spacing 5 to 1 penalty .012845 on persistence groups, both heads and calibration contribute."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -216,7 +217,7 @@
     "R167: own equality beats midpoint by .0005"
   ],
   "unresolved_questions": [
-    "R179: test unseen spacing without refitting"
+    "R180: identify an unlabelled deployment clock among known designs"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -237,7 +238,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R179: test unseen spacing without refitting"
+    "R180: identify an unlabelled deployment clock among known designs"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -413,7 +414,8 @@
     "experiments/R175/report.md",
     "experiments/R176/report.md",
     "experiments/R177/report.md",
-    "experiments/R178/report.md"
+    "experiments/R178/report.md",
+    "experiments/R179/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -589,7 +591,8 @@
     "cd experiments/R175 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R176 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R177 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R178 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R178 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R179 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

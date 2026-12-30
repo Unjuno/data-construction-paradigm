@@ -296,3 +296,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R177](../experiments/R177/report.md) Frozen two-moment fallback gains .007392 at .25 corruption, no observed persistence cost, misses .40.
 
 [R178](../experiments/R178/report.md) Size 8 correction removes 30/32 false stops, gains .001298 but costs .000157 at .40 flips.
+
+[R179](../experiments/R179/report.md) Spacing 5 to 1 penalty .012845 on persistence groups, both heads and calibration contribute.
