@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R311",
+  "last_completed_experiment": "R312",
   "current_hypotheses": [
-    "R312: test disconnected rare-event regions and span sensitivity"
+    "R313: test mixed placement against held-out support geometries"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -312,7 +312,8 @@
     "Centering gain at 1 percent spurious detections was uncertain and reversed at 5 percent.",
     "Threshold gain .00467 below criterion; pair-greedy on noisy panels unexpectedly reached .05175.",
     "Adding 5 percent training detections improved intermediate MAE by .01882 in paired confirmation.",
-    "Expected positive-noise scoring gained .01606 with improvements concentrated in extension rather than initialization."
+    "Expected positive-noise scoring gained .01606 with improvements concentrated in extension rather than initialization.",
+    "Separated geometry reduced extension gain to .002385, below .005 despite identical passive laws."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -374,10 +375,11 @@
     "R286: mean fraction gain exceeds .08",
     "R292: continuous 4+7 slope MAE below .05",
     "R301: greedy placement within .01 of first eight",
-    "R309: threshold improves window arm by over .01"
+    "R309: threshold improves window arm by over .01",
+    "R312: separated geometry extension gain exceeds .005"
   ],
   "unresolved_questions": [
-    "R312: test disconnected rare-event regions and span sensitivity"
+    "R313: test mixed placement against held-out support geometries"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -398,7 +400,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R312: test disconnected rare-event regions and span sensitivity"
+    "R313: test mixed placement against held-out support geometries"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -707,7 +709,8 @@
     "experiments/R308/report.md",
     "experiments/R309/report.md",
     "experiments/R310/report.md",
-    "experiments/R311/report.md"
+    "experiments/R311/report.md",
+    "experiments/R312/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1016,7 +1019,8 @@
     "cd experiments/R308 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R309 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R310 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R311 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R311 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R312 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

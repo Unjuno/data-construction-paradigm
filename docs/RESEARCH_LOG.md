@@ -554,3 +554,5 @@ R77 motivates using the observations within the label-generation process while m
 [R310](../experiments/R310/report.md) Adding 5 percent training detections improved intermediate MAE by .01882 in paired confirmation.
 
 [R311](../experiments/R311/report.md) Expected positive-noise scoring gained .01606 with improvements concentrated in extension rather than initialization.
+
+[R312](../experiments/R312/report.md) Separated geometry reduced extension gain to .002385, below .005 despite identical passive laws.
