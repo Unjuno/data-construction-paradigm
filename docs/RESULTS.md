@@ -752,3 +752,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R405](../experiments/R405/report.md) R405: Margin eight retained 66.3% of distance-eight benefit on replay but all 35 remaining distance-seven switches harmed.
 
 [R406](../experiments/R406/report.md) R406: Margin replicated, but all 25 distance-seven switches harmed. Distance-eight retained 63.2% gain.
+
+[R407](../experiments/R407/report.md) R407: Within-law rate-matched margin advantage −.000034 with interval spanning zero.
