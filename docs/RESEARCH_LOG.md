@@ -478,3 +478,5 @@ R77 motivates using the observations within the label-generation process while m
 [R272](../experiments/R272/report.md) Unlabeled calibration recovered 507/512 joint switches, gaining .001423 signed separation over endpoints.
 
 [R273](../experiments/R273/report.md) Middle observations at .75 improve two-group evidence, but three endpoint groups win at equal readings.
+
+[R274](../experiments/R274/report.md) Unique fixed-policy crossover certified between .51949739456 and .51949740947.
