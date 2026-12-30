@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R236",
+  "last_completed_experiment": "R237",
   "current_hypotheses": [
-    "R237: transfer persistence to unseen exchange sensors"
+    "R238: test mixed training and calibration ceilings"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -237,7 +237,8 @@
     "Reversal-equivariant search gained .01060 mean informed accuracy over free search.",
     "Finite augmented exchange gained .01114 shifted accuracy over augmented free.",
     "Exchange winners gained .07593 informed law accuracy but lost .00755 drift accuracy.",
-    "Law gap already .07083 before selection. Interaction \u2212.00630, CI upper .019685."
+    "Law gap already .07083 before selection. Interaction \u2212.00630, CI upper .019685.",
+    "Unseen exchange accuracy .63506 known pair vs .53358 hidden."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -283,10 +284,11 @@
     "R216: discovery diversity improves shifted performance above .01",
     "R221: witness reversal persists at both held-out strengths at 64 views",
     "R235: exchange winners lose law information by >.01 accuracy",
-    "R236: order selection amplifies law gap by >.02"
+    "R236: order selection amplifies law gap by >.02",
+    "R237: mean known-pair transfer above .65"
   ],
   "unresolved_questions": [
-    "R237: transfer persistence to unseen exchange sensors"
+    "R238: test mixed training and calibration ceilings"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -307,7 +309,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R237: transfer persistence to unseen exchange sensors"
+    "R238: test mixed training and calibration ceilings"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -541,7 +543,8 @@
     "experiments/R233/report.md",
     "experiments/R234/report.md",
     "experiments/R235/report.md",
-    "experiments/R236/report.md"
+    "experiments/R236/report.md",
+    "experiments/R237/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -775,7 +778,8 @@
     "cd experiments/R233 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R234 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R235 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R236 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R236 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R237 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

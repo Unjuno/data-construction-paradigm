@@ -1,0 +1,4 @@
+## R237 — FAIL
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+unseen.csv is header only from a matrix orientation error before fitting. Transposed pair indicators and ran unseen2.csv. Source accuracy .76240. Known pair at .35/.85 gave .63770/.63243, mean .63506 (95% CI .63200 to .63813). Wrong fixed pair .49998, hidden .53358. Cuts 5/6/7 occurred 12/48/4 times. Training including menus took 3.15 s and audit .96 s.
+Threshold learned on source laws transferred above chance across disjoint encodings, below criterion. The supplied pair exposes departures from constant trajectories without directly computing the law. Labels and target statistics never enter fitting. Hidden performance measures a particular rule averaged over relabelings, no impossibility result. Shift in persistence strength may make one threshold inadequate. Test mixed training and compare with calibrated ceilings.

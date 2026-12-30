@@ -404,3 +404,5 @@ R77 motivates using the observations within the label-generation process while m
 [R235](../experiments/R235/report.md) Exchange winners gained .07593 informed law accuracy but lost .00755 drift accuracy.
 
 [R236](../experiments/R236/report.md) Law gap already .07083 before selection. Interaction −.00630, CI upper .019685.
+
+[R237](../experiments/R237/report.md) Unseen exchange accuracy .63506 known pair vs .53358 hidden.
