@@ -1,0 +1,6 @@
+## State identity as a modality
+H. Two state-dependent jump mechanisms can have identical pooled displacement counts yet a mean binary-ambiguous endpoint MAE floor above .01. Retaining state identity beats this floor at 256 probes per state.
+T. 4096 independent paired draws, seeds [438,batch,component] for 16 batches of 256. R430 rate uniform [.4,.8], jump-two probabilities [.15,.85,.15,.85] or cyclic shift by one. Uniform independent interventions per state at stationary rate, couple worlds by permuting rows. Check pooled displacement histogram equality per draw. Nested 16,64,256 probes per state. Compare empirical row transition powers, pooled symmetric powers and privileged pair midpoint. Use 2^32 ticks with same clock. Verify true endpoint against independent eigensystem or high precision powering on first draw per batch and direct iteration at level 8.
+D. Bonferroni paired 97.5% t intervals over draws for midpoint MAE above .01 and midpoint minus row MAE at 256 above zero PASS, either upper below FAIL else UNCERTAIN.
+C. Row-specific estimation raises variance. Uniform averaging over initial states instead of a fixed start at zero may erase the distinction. Verify trace invariance.
+U. Paired balanced prior, hidden mechanism, state-aware intervention access, known Markov composition. No claim of general identifiability.
