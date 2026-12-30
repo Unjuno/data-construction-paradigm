@@ -808,3 +808,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R433](../experiments/R433/report.md) Eight-step search chose 32/32 jump-one, matching manual and gaining .003817 over pure change at 2^32.
 
 [R434](../experiments/R434/report.md) Matching expected activations instead of holding the slow clock fixed reduced MAE by .003765 across 32 searches.
+
+[R435](../experiments/R435/report.md) Sixteen short trajectories per law beat pure change by .002314 while single-path search worsened mean MAE.
