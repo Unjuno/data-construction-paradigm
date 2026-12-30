@@ -414,3 +414,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R236](../experiments/R236/report.md) Law gap already .07083 before selection. Interaction −.00630, CI upper .019685.
 
 [R237](../experiments/R237/report.md) Unseen exchange accuracy .63506 known pair vs .53358 hidden.
+
+[R238](../experiments/R238/report.md) Mixed training gained .01577 overall but lost .03360 at low strength.
