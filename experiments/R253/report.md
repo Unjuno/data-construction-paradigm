@@ -1,0 +1,5 @@
+## R253 — PASS
+Cloud CPU Python standard library. python run.py fresh.csv then python analyze.py fresh.csv. Generation .581 s, analysis .208 s.
+All 729 outcomes normalized with matching three-state marginals for each short replicate. Independent TV 0, shared 507/32768, continuous plus singleton 267/16384. Ratio shared to continuous 169/178. Both-return binary TV 75/16384.
+Equal-prior optimal accuracy and distant absolute risk respectively were .500000/.039063 independent, .507736/.038458 shared, .508148/.038426 continuous, .502289/.038884 both-return. For two candidate probabilities, posterior median chooses the more likely law. Risk equals half their gap times (1−TV), using R252 midpoint of the certified gap interval with error below 3.19e−17.
+Same number of observations and transitions, different conditional dependence. The shared acquisition supplies information missing under independent resampling. One group still gives weak evidence. The fourth-degree coefficient changes sign with every unequal transition. Test a binary encoding of this sign and whether it retains evidence across repeated groups.
