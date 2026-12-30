@@ -310,3 +310,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R184](../experiments/R184/report.md) Four reads achieve .827 at 256, three paired reads descriptively higher at .857.
 
 [R185](../experiments/R185/report.md) Extra read with equal averaging reduces marginal variance but raises contrast variance and costs 7.03 accuracy points.
+
+[R186](../experiments/R186/report.md) Learned extra weights near .18 at spacing three, gain .03516 vs equal uncertain at .02 margin.
