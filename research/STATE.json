@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R444",
+  "last_completed_experiment": "R445",
   "current_hypotheses": [
-    "R445: Learn pooling strength on short tasks and transfer to unseen amplitudes."
+    "R446: Compare extreme and graded source distributions at equal search cost."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -445,7 +445,8 @@
     "Unlabeled regrouping beat frozen and separate rows at 256, factorized pooling helped when rates were shared.",
     "Crossed mechanisms favored separate group discovery by .005017 over rows and .116670 over joint pooling at 256.",
     "At .12 deviations separate pooling lost .014016 to rows, reversing its .004805 gain at exact symmetry.",
-    "Component-specific grouping saved .013610 under rate-only and .001502 under jump-only deviations versus grouping both."
+    "Component-specific grouping saved .013610 under rate-only and .001502 under jump-only deviations versus grouping both.",
+    "Short-trained tree lost .000762 to fixed half sharing on intermediate strengths."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -533,10 +534,11 @@
     "R412: harm above .001 excluded at 2048.",
     "R414: dependence gain above .00001 excluded.",
     "R431: direct 48/16 jump-two split failed against pure change.",
-    "R439: adjacent symmetry did not make transferred grouping worse than separate rows at 16 probes."
+    "R439: adjacent symmetry did not make transferred grouping worse than separate rows at 16 probes.",
+    "R445: learned sharing failed to beat source-fixed weights on withheld strengths."
   ],
   "unresolved_questions": [
-    "R445: Learn pooling strength on short tasks and transfer to unseen amplitudes."
+    "R446: Compare extreme and graded source distributions at equal search cost."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -565,7 +567,7 @@
     "R438\u2013442: fixed four-state return, controlled row access and three balanced partitions. Strong contrasts and exact within-group symmetry favor regrouping."
   ],
   "next_experiments": [
-    "R445: Learn pooling strength on short tasks and transfer to unseen amplitudes."
+    "R446: Compare extreme and graded source distributions at equal search cost."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -1007,7 +1009,8 @@
     "experiments/R441/report.md",
     "experiments/R442/report.md",
     "experiments/R443/report.md",
-    "experiments/R444/report.md"
+    "experiments/R444/report.md",
+    "experiments/R445/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1449,7 +1452,8 @@
     "cd experiments/R441 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R442 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R443 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R444 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R444 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R445 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

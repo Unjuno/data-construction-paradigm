@@ -823,3 +823,5 @@ The sensor decision moved from choosing among supplied endpoints to estimating u
 [R443](../experiments/R443/report.md) At .12 deviations separate pooling lost .014016 to rows, reversing its .004805 gain at exact symmetry.
 
 [R444](../experiments/R444/report.md) Component-specific grouping saved .013610 under rate-only and .001502 under jump-only deviations versus grouping both.
+
+[R445](../experiments/R445/report.md) Short-trained tree lost .000762 to fixed half sharing on intermediate strengths.
