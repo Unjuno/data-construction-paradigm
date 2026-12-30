@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R344",
+  "last_completed_experiment": "R345",
   "current_hypotheses": [
-    "R345: Compare perfect direction with an oracle choosing between restorations."
+    "R346: Train side utility on small worlds using simulated query outcomes."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -345,7 +345,8 @@
     "R341: Independent MAE advantage .000648 for empty versus peak cut on equivalent rotation orbits.",
     "R342: Fine cut gap .12880 vs pooled .18138. Interaction uncertain at .05 criterion.",
     "R343: Duplicated pooled accuracy .83073 beat fine .80642 and equivalent single-site .81200.",
-    "R344: Direction gains did not establish endpoint gains. Of 633 corrections vs fine, 442 tied and 75 worsened risk."
+    "R344: Direction gains did not establish endpoint gains. Of 633 corrections vs fine, 442 tied and 75 worsened risk.",
+    "R345: Perfect direction with fixed side convention captured 41.34% of oracle headroom."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -413,10 +414,11 @@
     "R323: geometry planning improves by >.005",
     "R329: Three-panel routing closes half the learned advantage.",
     "R331: Within-geometry exchange retains half the penalty.",
-    "R333: Duplicate reconstruction penalty exceeds .001."
+    "R333: Duplicate reconstruction penalty exceeds .001.",
+    "R345: Fixed perfect-direction mapping captures half of local oracle headroom."
   ],
   "unresolved_questions": [
-    "R345: Compare perfect direction with an oracle choosing between restorations."
+    "R346: Train side utility on small worlds using simulated query outcomes."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -438,7 +440,7 @@
     "R328\u2013333: Controlled access and clean queries, supplied decoder and five layout families. Source uses simulated hit labels. No general complexity result."
   ],
   "next_experiments": [
-    "R345: Compare perfect direction with an oracle choosing between restorations."
+    "R346: Train side utility on small worlds using simulated query outcomes."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -780,7 +782,8 @@
     "experiments/R341/report.md",
     "experiments/R342/report.md",
     "experiments/R343/report.md",
-    "experiments/R344/report.md"
+    "experiments/R344/report.md",
+    "experiments/R345/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1122,7 +1125,8 @@
     "cd experiments/R341 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R342 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R343 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R344 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R344 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R345 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
