@@ -1,0 +1,4 @@
+## R242 — PASS
+Cloud CPU Python 3.12.14 NumPy 2.3.5 SciPy 1.17.0. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Matched .71345 versus independently reassigned .69117 at identical .12635 regime error. Paired gain .02227 (95% CI .02085 to .02370), .03413 at .35 and .01041 at .85. Known regime .70991 and mixture .65175. Training 7.30 s counted once, query integration 1.31 s, calibration and intervention 9.53 s.
+For sensor i let r_i denote weak routing frequency and g_i the weak minus strong threshold accuracy. Matching adds E[r g] − E[r]E[g], verified against the full reassignment matrix. Sensor-specific routing explains an advantage at fixed error. The known-regime rule is a restricted reference. No query labels enter routing. Worlds are independent conditional on sensor and strength, the action is supplied and both laws equally likely. Test whether direct calibration avoids discrete routing.

@@ -414,3 +414,5 @@ R77 motivates using the observations within the label-generation process while m
 [R240](../experiments/R240/report.md) Unlabeled 16-world calibration gained .05422 using 512 extra views per regime.
 
 [R241](../experiments/R241/report.md) Fixed sensors increased regime error but gained .00495 query accuracy over diverse calibration.
+
+[R242](../experiments/R242/report.md) Matching calibration and query sensors gained .02227 at fixed regime error.
