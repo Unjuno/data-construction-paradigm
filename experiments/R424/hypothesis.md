@@ -1,0 +1,6 @@
+## Transfer from binary calibration to schedule choice
+H. A single 64-bit calibration panel reduces MAE by >.00005 against a uniform schedule at equal deployment budget but loses against two independent uniform panels at equal total bits.
+T. 2048 seeds 424000–426047. R423 conditional type-two bit, all four modes equally weighted. One independent balanced temporal vector per panel shared across states up to mode signs. Choose minimum summed squared signed projection of calibration change indicators onto four modes over time, uniform tie via random ordering. Evaluate on fresh temporal vector with same mode. Compare first random mode and two independent random panels by summed margin. Calibration and second control panel use same underlying events. Average two mixtures. Include exact orthogonal lower reference from R423.
+D. Paired 97.5% t intervals across seeds for single minus adaptive and adaptive minus double above .00005 and zero respectively PASS, either upper below FAIL else UNCERTAIN.
+C. Calibration consumes a full second panel. Shared structure may be too weak to compensate. Report alignment rate and break-even amortization condition without treating extra probes as free.
+U. Known mode dictionary, balanced trajectories, stable across panels. Supplied endpoints and synchronized codebook.
