@@ -326,3 +326,5 @@ R77 motivates using the observations within the label-generation process while m
 [R196](../experiments/R196/report.md) Continuous memory response numerically increasing for five strengths, no crossing at .30 or .45.
 
 [R197](../experiments/R197/report.md) Crossing survives four horizons but moves from .149149 at L16 to .123680 at L48.
+
+[R198](../experiments/R198/report.md) Target-only change opposes sign reversal. Supplied scale terms dominate the small net change at spacing four.
