@@ -378,3 +378,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R218](../experiments/R218/report.md) Population objective removes .05307 empirical diversity penalty. Exact source TV falls by more than half.
 
 [R219](../experiments/R219/report.md) Proved two-view TV factorization, peak .59307, R218 mixture retains .4555 of single signal.
+
+[R220](../experiments/R220/report.md) Three-view objective breaks proportionality, 12753 sampled map pairs reverse at .3 vs .9.
