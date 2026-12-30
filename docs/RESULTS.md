@@ -648,3 +648,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R353](../experiments/R353/report.md) R353: Width three already exceeded tolerance at +.007442 MAE. Width six +.026215.
 
 [R354](../experiments/R354/report.md) R354: Unit mass recovered 82.62% of width-six duplicate loss using identical 160 bits.
+
+[R355](../experiments/R355/report.md) R355: Staggering gain .000471 uncertain. Fixed unit MAE .068233 vs duplicate .089974 on fresh draws.
