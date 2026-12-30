@@ -402,3 +402,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R230](../experiments/R230/report.md) Population ridge recovers .007669 at .85, leaving .001365 to exact mixture rule.
 
 [R231](../experiments/R231/report.md) Reversal gain .001880 straddles .002 margin. Better than wrong swap, uncertain vs independent doubling.
+
+[R232](../experiments/R232/report.md) All 64 staged maps fail deterministic single-symbol reversal, average minimum error .24362. Equality bits succeed.
