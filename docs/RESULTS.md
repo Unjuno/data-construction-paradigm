@@ -480,3 +480,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R269](../experiments/R269/report.md) 25 percent replacement retained .2197 of clean TV with hidden masks, .2659 disclosed.
 
 [R270](../experiments/R270/report.md) For one group parity and endpoint rules exchange optimality at half uniform replacement.
+
+[R271](../experiments/R271/report.md) Site-specific omission preserved one-group TV on all 729 profiles.
