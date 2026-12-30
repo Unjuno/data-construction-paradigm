@@ -837,3 +837,5 @@ The sensor decision moved from choosing among supplied endpoints to estimating u
 [R450](../experiments/R450/report.md) Even active probes had global MAE floor .065675 despite zero active eight-step separation, mixed probes saved .062421.
 
 [R451](../experiments/R451/report.md) Two- and three-step ratio at 512 paths beat the even-only floor by .024854 but lost to naive at 32 and 128.
+
+[R452](../experiments/R452/report.md) Root orientation beat ridge by .050168 at 32 and .025114 at 512 paths per length.
