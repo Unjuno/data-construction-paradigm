@@ -398,3 +398,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R228](../experiments/R228/report.md) Source likelihood mixture gains .005703 at .85 but costs .001286 at .60.
 
 [R229](../experiments/R229/report.md) Finite mixture gain .000899 uncertain at .85 and negative .002656 at .35.
+
+[R230](../experiments/R230/report.md) Population ridge recovers .007669 at .85, leaving .001365 to exact mixture rule.
