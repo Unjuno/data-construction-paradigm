@@ -498,3 +498,5 @@ R77 motivates using the observations within the label-generation process while m
 [R282](../experiments/R282/report.md) Unlabeled decoder adaptation gained .004485 at .75 but differed little from adapted fixed.
 
 [R283](../experiments/R283/report.md) Shared-mask decoder regret .000354 at .75, larger .001697 at .35 despite identical marginals.
+
+[R284](../experiments/R284/report.md) Paired calibration gained .001405 at .40 shared noise, with small losses under independent noise.
