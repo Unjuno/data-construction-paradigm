@@ -586,3 +586,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R322](../experiments/R322/report.md) Within-panel span reduced MAE by .00486 at matched cost but selected the worse center at unseen gap 8.
 
 [R323](../experiments/R323/report.md) Despite 97.53 percent gap recovery, six-candidate planning increased MAE .002574 over span routing.
+
+[R324](../experiments/R324/report.md) True anchor improved ranking by .00442 over true gap at fixed schedules.
