@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R426",
+  "last_completed_experiment": "R427",
   "current_hypotheses": [
-    "R427: Can prior one-bit query messages replace dedicated calibration?"
+    "R428: Independently confirm realized gain and audit full refresh."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -427,7 +427,8 @@
     "Exact four-mode risks .00486423 aligned, .00443525 orthogonal, .00455763 independent.",
     "Alignment fell to .003052 but single-panel comparison uncertain and double beat adaptive by .001186.",
     "Calibration reuse crossed over at 11.638 queries against one prespecified extra panel under stable drift.",
-    "At 10% uniform mode refresh even ideal fixed calibration cannot recover its probe cost, at 5% learned reuse won by query 20."
+    "At 10% uniform mode refresh even ideal fixed calibration cannot recover its probe cost, at 5% learned reuse won by query 20.",
+    "Online bit reuse gained .00004586 at 10% refresh, full-refresh conditional interval narrowly missed analytic zero."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -516,7 +517,7 @@
     "R414: dependence gain above .00001 excluded."
   ],
   "unresolved_questions": [
-    "R427: Can prior one-bit query messages replace dedicated calibration?"
+    "R428: Independently confirm realized gain and audit full refresh."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -541,7 +542,7 @@
     "R390\u2013402: Simulated query distributions, known cyclic candidate family and fixed source constraints. Selector improvements depend on mixture prevalence and compute."
   ],
   "next_experiments": [
-    "R427: Can prior one-bit query messages replace dedicated calibration?"
+    "R428: Independently confirm realized gain and audit full refresh."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -965,7 +966,8 @@
     "experiments/R423/report.md",
     "experiments/R424/report.md",
     "experiments/R425/report.md",
-    "experiments/R426/report.md"
+    "experiments/R426/report.md",
+    "experiments/R427/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1389,7 +1391,8 @@
     "cd experiments/R423 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R424 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R425 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R426 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R426 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R427 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
