@@ -678,3 +678,5 @@ R77 motivates using the observations within the label-generation process while m
 [R372](../experiments/R372/report.md) R372: 87/147 geometry-prior cells need more than two symbols, including 47/91 with exactly three likelihood groups.
 
 [R373](../experiments/R373/report.md) R373: Unrestricted enumeration confirmed all R372 values. Late task disclosure increased required alphabet in 47/147 cases.
+
+[R374](../experiments/R374/report.md) R374: Nine of 588 withheld-task folds had unequal transfer among minimum source codes, six with a lossless choice.
