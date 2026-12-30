@@ -364,3 +364,5 @@ R77 motivates using the observations within the label-generation process while m
 [R215](../experiments/R215/report.md) Classifier diversity failed on automatic code, shifted change −.00287, while equality gained .01707.
 
 [R216](../experiments/R216/report.md) Diversifying discovery harms shifted accuracy by .04433, reversal success drops 32 to 20.
+
+[R217](../experiments/R217/report.md) Oracle exchange recovers .01619 uncertain vs .02, still trails single discovery by .02814.

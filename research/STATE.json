@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R216",
+  "last_completed_experiment": "R217",
   "current_hypotheses": [
-    "R217: intervene on exchange selection alone"
+    "R218: distinguish signal attenuation from finite sensor search error"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -217,7 +217,8 @@
     "Source-only automatic codes classify shifted clocks at .59256 and .56958, both above .55.",
     "Strength shift .60 to .75 widens automatic transfer gap .07050 at L32 and 256 views.",
     "Classifier diversity failed on automatic code, shifted change \u2212.00287, while equality gained .01707.",
-    "Diversifying discovery harms shifted accuracy by .04433, reversal success drops 32 to 20."
+    "Diversifying discovery harms shifted accuracy by .04433, reversal success drops 32 to 20.",
+    "Oracle exchange recovers .01619 uncertain vs .02, still trails single discovery by .02814."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -263,7 +264,7 @@
     "R216: discovery diversity improves shifted performance above .01"
   ],
   "unresolved_questions": [
-    "R217: intervene on exchange selection alone"
+    "R218: distinguish signal attenuation from finite sensor search error"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -284,7 +285,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R217: intervene on exchange selection alone"
+    "R218: distinguish signal attenuation from finite sensor search error"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -498,7 +499,8 @@
     "experiments/R213/report.md",
     "experiments/R214/report.md",
     "experiments/R215/report.md",
-    "experiments/R216/report.md"
+    "experiments/R216/report.md",
+    "experiments/R217/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -712,7 +714,8 @@
     "cd experiments/R213 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R214 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R215 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R216 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R216 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R217 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
