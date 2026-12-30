@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R264",
+  "last_completed_experiment": "R265",
   "current_hypotheses": [
-    "R265: compare all strategies under equal total bit budgets"
+    "R266: compare graph and law information at fixed acquisition cost"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -265,7 +265,8 @@
     "50/64 balanced projections made graph identity ambiguous even with full joint laws.",
     "Universal pair identification required three upgrades for 20/64 designs.",
     "Conditional population plans reduced worst-case upgrades from three to two and mean from 2.0625 to 1.03125.",
-    "Noisy conditional acquisition recovered 501/512 graphs, but fixed plans can skip initial acquisition."
+    "Noisy conditional acquisition recovered 501/512 graphs, but fixed plans can skip initial acquisition.",
+    "At 2048 bits fixed exceeded adaptive graph recovery by .14844, dual reached .99902."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -322,7 +323,7 @@
     "R262: two universal upgrades suffice for every design"
   ],
   "unresolved_questions": [
-    "R265: compare all strategies under equal total bit budgets"
+    "R266: compare graph and law information at fixed acquisition cost"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -343,7 +344,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R265: compare all strategies under equal total bit budgets"
+    "R266: compare graph and law information at fixed acquisition cost"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -605,7 +606,8 @@
     "experiments/R261/report.md",
     "experiments/R262/report.md",
     "experiments/R263/report.md",
-    "experiments/R264/report.md"
+    "experiments/R264/report.md",
+    "experiments/R265/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -867,7 +869,8 @@
     "cd experiments/R261 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R262 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R263 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R264 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R264 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R265 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
