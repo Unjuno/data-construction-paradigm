@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R157",
+  "last_completed_experiment": "R158",
   "current_hypotheses": [
-    "R158: test repeat probability shift without refitting"
+    "R159: separate observation shift from target shift"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -158,7 +158,8 @@
     "Matched decisions: same-block reuse raises global MSE .00621 and lowers local MSE .00407.",
     "Weighted inverse ensemble beats hard on average, gain vs invariant uncertain at .001 margin.",
     "Mixture improves pooled risk .000384 but misses .0005 margin and harms local worlds.",
-    "Fresh models confirm local harm .000830 and global gain .001554 from mixture."
+    "Fresh models confirm local harm .000830 and global gain .001554 from mixture.",
+    "Global mixture gain at .3 confirmed, equal better still. Local .9 mixture MSE .155213."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -193,7 +194,7 @@
     "R156: gain above .0005 over single likelihood"
   ],
   "unresolved_questions": [
-    "R158: test repeat probability shift without refitting"
+    "R159: separate observation shift from target shift"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -214,7 +215,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R158: test repeat probability shift without refitting"
+    "R159: separate observation shift from target shift"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -369,7 +370,8 @@
     "experiments/R154/report.md",
     "experiments/R155/report.md",
     "experiments/R156/report.md",
-    "experiments/R157/report.md"
+    "experiments/R157/report.md",
+    "experiments/R158/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -524,7 +526,8 @@
     "cd experiments/R154 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R155 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R156 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R157 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R157 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R158 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
