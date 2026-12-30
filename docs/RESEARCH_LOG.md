@@ -704,3 +704,5 @@ R77 motivates using the observations within the label-generation process while m
 [R385](../experiments/R385/report.md) R385: A quarter point-mass mixture reversed the augmentation gain into .127037 excess regret.
 
 [R386](../experiments/R386/report.md) R386: Validation gained .005549 at zero bias but lost .001408 averaged over five laws.
+
+[R387](../experiments/R387/report.md) R387: Maximum-count gate gained .001322 over five laws with 524288 null scans, still lost at weak bias.
