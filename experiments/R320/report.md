@@ -1,0 +1,4 @@
+## R320 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+At gap 20 aligned/outward/dominant/first MAE .09786/.07870/.07064/.07065. Primary gain .01915 (95% CI .01858 to .01973). Mean covered correct-bin starts 4.625/6.277/6.828/6.827 of eight. Gap 12 showed similar ranking. Gap 4 reversed it, aligned .04556 vs outward .07981. Total placement .912 s excluding shared panel generation and scoring.
+All four use 1920 calibration readings per cell and 16 per query. One cluster already contains a pair, so detecting both in that cluster can suffice. Dominant and first are nearly tied because width-one observations concentrate on the first. Geography alone is not the objective. Test label-free routing based on observed repeated hits rather than supplied gap.
