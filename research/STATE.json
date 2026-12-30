@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R332",
+  "last_completed_experiment": "R333",
   "current_hypotheses": [
-    "R333: Transfer through a held-out pooled calibration sensor."
+    "R334: Does the preferred reconstruction direction reverse in mirrored worlds?"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -333,7 +333,8 @@
     "R329: Three-panel routing closed only 4.75% of the learned advantage in replay.",
     "R330: Independent conditional ranking reduced MAE by .011761 vs marginal and .002645 vs threshold two.",
     "R331: Within-geometry exchange retained 36.27% of the global penalty.",
-    "R332: At spacing three learned ranking beat threshold two by .004548 but oracle regret rose to .009481."
+    "R332: At spacing three learned ranking beat threshold two by .004548 but oracle regret rose to .009481.",
+    "R333: Duplicate minus random .000139, left minus right .003287 on unseen OR pooling."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -400,10 +401,11 @@
     "R318: source selection beats calibrated contiguous by .002",
     "R323: geometry planning improves by >.005",
     "R329: Three-panel routing closes half the learned advantage.",
-    "R331: Within-geometry exchange retains half the penalty."
+    "R331: Within-geometry exchange retains half the penalty.",
+    "R333: Duplicate reconstruction penalty exceeds .001."
   ],
   "unresolved_questions": [
-    "R333: Transfer through a held-out pooled calibration sensor."
+    "R334: Does the preferred reconstruction direction reverse in mirrored worlds?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -421,10 +423,11 @@
     "R51\u201354 use known priors and read budgets, with transition counts varying by policy",
     "R59 uses labeled source orientation and supplied long-horizon drift model",
     "R65 two-state filter depends on a supplied hazard; measured gains are small",
-    "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
+    "R76 uses exact probability labels and known-model posterior predictors, same target as R75",
+    "R328\u2013333: Controlled access and clean queries, supplied decoder and five layout families. Source uses simulated hit labels. No general complexity result."
   ],
   "next_experiments": [
-    "R333: Transfer through a held-out pooled calibration sensor."
+    "R334: Does the preferred reconstruction direction reverse in mirrored worlds?"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -754,7 +757,8 @@
     "experiments/R329/report.md",
     "experiments/R330/report.md",
     "experiments/R331/report.md",
-    "experiments/R332/report.md"
+    "experiments/R332/report.md",
+    "experiments/R333/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1084,7 +1088,8 @@
     "cd experiments/R329 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R330 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R331 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R332 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R332 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R333 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

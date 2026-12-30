@@ -596,3 +596,5 @@ R77 motivates using the observations within the label-generation process while m
 [R331](../experiments/R331/report.md) R331: Within-geometry exchange retained 36.27% of the global penalty.
 
 [R332](../experiments/R332/report.md) R332: At spacing three learned ranking beat threshold two by .004548 but oracle regret rose to .009481.
+
+[R333](../experiments/R333/report.md) R333: Duplicate minus random .000139, left minus right .003287 on unseen OR pooling.
