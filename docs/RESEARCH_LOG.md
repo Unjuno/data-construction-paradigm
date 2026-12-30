@@ -688,3 +688,5 @@ R77 motivates using the observations within the label-generation process while m
 [R377](../experiments/R377/report.md) R377: Five of 984 increments worsened transfer, three with unique Brier optima at both budgets.
 
 [R378](../experiments/R378/report.md) R378: Independent exhaustive audit reproduced strict Brier improvement with class error unchanged at 1/6, and identified conflicting block 6.
+
+[R379](../experiments/R379/report.md) R379: Six minus five regret +.00015348 at 8192 examples, exploratory −.00028647 at 128.

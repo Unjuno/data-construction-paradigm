@@ -1,0 +1,5 @@
+## R379 — PASS
+Cloud CPU Python NumPy SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. 256 independent nested sample paths, exact rational empirical scores. Totals per path 32768 labeled observations drawn as sufficient counts. At most five or six symbols, three fixed-length bits for either maximum.
+At 8192 examples mean regret increase .00015348 [.00012356,.00018340], 124 increases and 21 decreases. At 128 the sign reversed (−.00028647), 512 −.00012666, 2048 +.00002533, 32768 +.00030398. At the largest budget the exact five- and six-symbol optima won 240 and 222 times respectively. Greater empirical class fidelity can converge to a worse action partition. This is not proof that either arm alone worsens monotonically with data.
+
+The two source-only selectors never consult held-out loss to choose a code. The likelihood groups, source feasibility and final decoder are known analytically. Costs are finite table optimization and source draws, no simulated long-horizon steps. This is a deliberately selected witness. Check both endpoints on independent seeds under tie averaging.

@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R378",
+  "last_completed_experiment": "R379",
   "current_hypotheses": [
-    "R379: Measure the reversal under finite source supervision."
+    "R380: Independently confirm sign reversal with uniform empirical tie averaging."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -379,7 +379,8 @@
     "R375: Brier minimization missed the best withheld value in five folds, four strictly.",
     "R376: One extra symbol reduced lossy folds from 113 to 43 under Brier reoptimization with no increases.",
     "R377: Five of 984 increments worsened transfer, three with unique Brier optima at both budgets.",
-    "R378: Independent exhaustive audit reproduced strict Brier improvement with class error unchanged at 1/6, and identified conflicting block 6."
+    "R378: Independent exhaustive audit reproduced strict Brier improvement with class error unchanged at 1/6, and identified conflicting block 6.",
+    "R379: Six minus five regret +.00015348 at 8192 examples, exploratory \u2212.00028647 at 128."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -460,7 +461,7 @@
     "R377: Brier reoptimization preserves or improves all withheld values as capacity increases."
   ],
   "unresolved_questions": [
-    "R379: Measure the reversal under finite source supervision."
+    "R380: Independently confirm sign reversal with uniform empirical tie averaging."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -484,7 +485,7 @@
     "R367\u2013371: Exact conditional two-panel ring, known wide state, known law. Symbol counts refer to transmission after observation."
   ],
   "next_experiments": [
-    "R379: Measure the reversal under finite source supervision."
+    "R380: Independently confirm sign reversal with uniform empirical tie averaging."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -860,7 +861,8 @@
     "experiments/R375/report.md",
     "experiments/R376/report.md",
     "experiments/R377/report.md",
-    "experiments/R378/report.md"
+    "experiments/R378/report.md",
+    "experiments/R379/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1236,7 +1238,8 @@
     "cd experiments/R375 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R376 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R377 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R378 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R378 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R379 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
