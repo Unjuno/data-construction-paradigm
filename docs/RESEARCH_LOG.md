@@ -296,3 +296,5 @@ R77 motivates using the observations within the label-generation process while m
 [R181](../experiments/R181/report.md) Changing strength distribution alone flips spacing three to five. Scale shift alone preserves classification.
 
 [R182](../experiments/R182/report.md) One reference fails to resolve spacing three in 32 trials.
+
+[R183](../experiments/R183/report.md) Paired bracketing identifies spacing three .985 at 256 worlds, independent .826, triple read count.
