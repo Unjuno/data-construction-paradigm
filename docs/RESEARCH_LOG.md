@@ -552,3 +552,5 @@ R77 motivates using the observations within the label-generation process while m
 [R309](../experiments/R309/report.md) Threshold gain .00467 below criterion; pair-greedy on noisy panels unexpectedly reached .05175.
 
 [R310](../experiments/R310/report.md) Adding 5 percent training detections improved intermediate MAE by .01882 in paired confirmation.
+
+[R311](../experiments/R311/report.md) Expected positive-noise scoring gained .01606 with improvements concentrated in extension rather than initialization.

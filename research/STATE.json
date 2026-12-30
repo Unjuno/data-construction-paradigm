@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R310",
+  "last_completed_experiment": "R311",
   "current_hypotheses": [
-    "R311: replace simulated corruption with expected greedy gains"
+    "R312: test disconnected rare-event regions and span sensitivity"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -311,7 +311,8 @@
     "Spectral ordering matched known-order placement within .005 while dropping .175 percent of informative rows.",
     "Centering gain at 1 percent spurious detections was uncertain and reversed at 5 percent.",
     "Threshold gain .00467 below criterion; pair-greedy on noisy panels unexpectedly reached .05175.",
-    "Adding 5 percent training detections improved intermediate MAE by .01882 in paired confirmation."
+    "Adding 5 percent training detections improved intermediate MAE by .01882 in paired confirmation.",
+    "Expected positive-noise scoring gained .01606 with improvements concentrated in extension rather than initialization."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -376,7 +377,7 @@
     "R309: threshold improves window arm by over .01"
   ],
   "unresolved_questions": [
-    "R311: replace simulated corruption with expected greedy gains"
+    "R312: test disconnected rare-event regions and span sensitivity"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -397,7 +398,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R311: replace simulated corruption with expected greedy gains"
+    "R312: test disconnected rare-event regions and span sensitivity"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -705,7 +706,8 @@
     "experiments/R307/report.md",
     "experiments/R308/report.md",
     "experiments/R309/report.md",
-    "experiments/R310/report.md"
+    "experiments/R310/report.md",
+    "experiments/R311/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1013,7 +1015,8 @@
     "cd experiments/R307 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R308 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R309 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R310 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R310 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R311 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
