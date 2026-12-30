@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R448",
+  "last_completed_experiment": "R449",
   "current_hypotheses": [
-    "R449: Test signed state-resolved features for targeting and fixed-policy superiority."
+    "R450: Test temporal subsampling ambiguity under active versus global clocks."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -449,7 +449,8 @@
     "Short-trained tree lost .000762 to fixed half sharing on intermediate strengths.",
     "Graded source coverage improved mean over extremes by .000266 but both registered thresholds remain unresolved.",
     "Graded assignment lost .000085 to exact matched-frequency reassignment while extreme gained descriptively.",
-    "Across 16 fits graded MAE improved .000408 but case targeting weakened .000323. Fixed half remained best on average."
+    "Across 16 fits graded MAE improved .000408 but case targeting weakened .000323. Fixed half remained best on average.",
+    "Directional features improved targeting by .000151 but did not establish superiority to fixed half."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -542,7 +543,7 @@
     "R447: graded choice did worse than matched-frequency reassignment on new targets."
   ],
   "unresolved_questions": [
-    "R449: Test signed state-resolved features for targeting and fixed-policy superiority."
+    "R450: Test temporal subsampling ambiguity under active versus global clocks."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -571,7 +572,7 @@
     "R438\u2013442: fixed four-state return, controlled row access and three balanced partitions. Strong contrasts and exact within-group symmetry favor regrouping."
   ],
   "next_experiments": [
-    "R449: Test signed state-resolved features for targeting and fixed-policy superiority."
+    "R450: Test temporal subsampling ambiguity under active versus global clocks."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -1017,7 +1018,8 @@
     "experiments/R445/report.md",
     "experiments/R446/report.md",
     "experiments/R447/report.md",
-    "experiments/R448/report.md"
+    "experiments/R448/report.md",
+    "experiments/R449/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1463,7 +1465,8 @@
     "cd experiments/R445 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R446 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R447 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R448 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R448 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R449 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

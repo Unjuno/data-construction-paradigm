@@ -831,3 +831,5 @@ The sensor decision moved from choosing among supplied endpoints to estimating u
 [R447](../experiments/R447/report.md) Graded assignment lost .000085 to exact matched-frequency reassignment while extreme gained descriptively.
 
 [R448](../experiments/R448/report.md) Across 16 fits graded MAE improved .000408 but case targeting weakened .000323. Fixed half remained best on average.
+
+[R449](../experiments/R449/report.md) Directional features improved targeting by .000151 but did not establish superiority to fixed half.
