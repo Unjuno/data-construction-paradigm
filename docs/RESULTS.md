@@ -652,3 +652,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R355](../experiments/R355/report.md) R355: Staggering gain .000471 uncertain. Fixed unit MAE .068233 vs duplicate .089974 on fresh draws.
 
 [R356](../experiments/R356/report.md) R356: All eight source validations selected unit mass, reproducing fixed unit schedules at 1228800 extra readings per fit.
+
+[R357](../experiments/R357/report.md) R357: Leaf agreement chose 1.5 in eight fits and lost .002250 MAE to unit, failing noninferiority.

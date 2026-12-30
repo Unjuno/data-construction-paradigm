@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R356",
+  "last_completed_experiment": "R357",
   "current_hypotheses": [
-    "R357: Test label-free selection by preserving fine forest leaf assignments."
+    "R358: Select by predicted success under fine source forest distributions."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -357,7 +357,8 @@
     "R353: Width three already exceeded tolerance at +.007442 MAE. Width six +.026215.",
     "R354: Unit mass recovered 82.62% of width-six duplicate loss using identical 160 bits.",
     "R355: Staggering gain .000471 uncertain. Fixed unit MAE .068233 vs duplicate .089974 on fresh draws.",
-    "R356: All eight source validations selected unit mass, reproducing fixed unit schedules at 1228800 extra readings per fit."
+    "R356: All eight source validations selected unit mass, reproducing fixed unit schedules at 1228800 extra readings per fit.",
+    "R357: Leaf agreement chose 1.5 in eight fits and lost .002250 MAE to unit, failing noninferiority."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -427,10 +428,11 @@
     "R331: Within-geometry exchange retains half the penalty.",
     "R333: Duplicate reconstruction penalty exceeds .001.",
     "R345: Fixed perfect-direction mapping captures half of local oracle headroom.",
-    "R353: Triplet duplication stays within .003 MAE of fine calibration."
+    "R353: Triplet duplication stays within .003 MAE of fine calibration.",
+    "R357: Preserving leaf identities selects a strength within .001 of unit mass."
   ],
   "unresolved_questions": [
-    "R357: Test label-free selection by preserving fine forest leaf assignments."
+    "R358: Select by predicted success under fine source forest distributions."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -453,7 +455,7 @@
     "R349\u2013351: Fixed two-hit objective and wide source scan labels. Direct learned layouts use greedy subset search and matched source pooling."
   ],
   "next_experiments": [
-    "R357: Test label-free selection by preserving fine forest leaf assignments."
+    "R358: Select by predicted success under fine source forest distributions."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -807,7 +809,8 @@
     "experiments/R353/report.md",
     "experiments/R354/report.md",
     "experiments/R355/report.md",
-    "experiments/R356/report.md"
+    "experiments/R356/report.md",
+    "experiments/R357/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1161,7 +1164,8 @@
     "cd experiments/R353 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R354 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R355 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R356 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R356 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R357 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
