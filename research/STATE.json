@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R452",
+  "last_completed_experiment": "R453",
   "current_hypotheses": [
-    "R453: Test mixed-interval reconstruction on unseen ring sizes."
+    "R454: Test diffuse jump laws and distinguish full-law recovery from endpoint risk."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -453,7 +453,8 @@
     "Directional features improved targeting by .000151 but did not establish superiority to fixed half.",
     "Even active probes had global MAE floor .065675 despite zero active eight-step separation, mixed probes saved .062421.",
     "Two- and three-step ratio at 512 paths beat the even-only floor by .024854 but lost to naive at 32 and 128.",
-    "Root orientation beat ridge by .050168 at 32 and .025114 at 512 paths per length."
+    "Root orientation beat ridge by .050168 at 32 and .025114 at 512 paths per length.",
+    "Root recovery transferred to 8 and 16 states, saving .032753 and .028087 MAE under sparse tails."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -546,7 +547,7 @@
     "R447: graded choice did worse than matched-frequency reassignment on new targets."
   ],
   "unresolved_questions": [
-    "R453: Test mixed-interval reconstruction on unseen ring sizes."
+    "R454: Test diffuse jump laws and distinguish full-law recovery from endpoint risk."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -572,10 +573,11 @@
     "R409\u2013428: supplied clocks and typically supplied endpoint candidates. One-bit schedules assume synchronized access and uncharged configuration.",
     "R429\u2013437: controlled active probes, four-state symmetric transition family, stationary target rates and analytic matrix composition. 2^32 denotes a specified horizon, not a complexity lower bound.",
     "R433\u2013437: searches see full calibration events and accelerated short trajectories. Nominal event matching excludes reset, candidate scoring and discarded vectorized draws.",
-    "R438\u2013442: fixed four-state return, controlled row access and three balanced partitions. Strong contrasts and exact within-group symmetry favor regrouping."
+    "R438\u2013442: fixed four-state return, controlled row access and three balanced partitions. Strong contrasts and exact within-group symmetry favor regrouping.",
+    "R450\u2013453: controlled active-clock endpoints, iid cyclic jumps and known global activation rate. Sparse Dirichlet tails do not establish diffuse-law transfer."
   ],
   "next_experiments": [
-    "R453: Test mixed-interval reconstruction on unseen ring sizes."
+    "R454: Test diffuse jump laws and distinguish full-law recovery from endpoint risk."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -1025,7 +1027,8 @@
     "experiments/R449/report.md",
     "experiments/R450/report.md",
     "experiments/R451/report.md",
-    "experiments/R452/report.md"
+    "experiments/R452/report.md",
+    "experiments/R453/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1475,7 +1478,8 @@
     "cd experiments/R449 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R450 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R451 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R452 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R452 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R453 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

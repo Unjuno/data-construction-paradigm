@@ -844,3 +844,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R451](../experiments/R451/report.md) Two- and three-step ratio at 512 paths beat the even-only floor by .024854 but lost to naive at 32 and 128.
 
 [R452](../experiments/R452/report.md) Root orientation beat ridge by .050168 at 32 and .025114 at 512 paths per length.
+
+[R453](../experiments/R453/report.md) Root recovery transferred to 8 and 16 states, saving .032753 and .028087 MAE under sparse tails.
