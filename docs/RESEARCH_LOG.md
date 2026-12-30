@@ -600,3 +600,5 @@ R77 motivates using the observations within the label-generation process while m
 [R333](../experiments/R333/report.md) R333: Duplicate minus random .000139, left minus right .003287 on unseen OR pooling.
 
 [R334](../experiments/R334/report.md) R334: Reconstruction preference reversed under reflection, with oriented gains .003545 and .003350.
+
+[R335](../experiments/R335/report.md) R335: Blind reconstruction gained .001577 on replay but gap four gain was slightly negative.
