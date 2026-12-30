@@ -300,3 +300,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R179](../experiments/R179/report.md) Spacing 5 to 1 penalty .012845 on persistence groups, both heads and calibration contribute.
 
 [R180](../experiments/R180/report.md) Routing gains .003868 vs fixed five but misidentifies spacing three as five in 32/32.
+
+[R181](../experiments/R181/report.md) Changing strength distribution alone flips spacing three to five. Scale shift alone preserves classification.
