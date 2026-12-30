@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R411",
+  "last_completed_experiment": "R412",
   "current_hypotheses": [
-    "R412: Does gap-dependent narrow geometry reverse pooling gains?"
+    "R413: Learn sharing across unseen spacing pairs."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -412,7 +412,8 @@
     "R408: Own minus exchanged gain .000029 with interval spanning zero despite 20.08% disagreement.",
     "R409: With a two-site narrow support, discrimination gained .006897 endpoint MAE at L=32 but used extra labeled scans.",
     "R410: Balanced readout at fixed total reduced L32 MAE by .005478 vs wide-only despite higher misses.",
-    "Sharing 64 narrow scans beat separate balanced training by .001199 endpoint MAE."
+    "Sharing 64 narrow scans beat separate balanced training by .001199 endpoint MAE.",
+    "Pooling reversed sign with sample size for gaps 4 and 5, with harm .000324 at 2048 per class."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -496,10 +497,11 @@
     "R394: First shape penalty begins below 1/32.",
     "R395: Variance-adaptive shrinkage beats fixed averaging by .001.",
     "R398: Single-point training beats a source constant under split bias.",
-    "R404: R402 transfer to distance seven stays within .002 of raw."
+    "R404: R402 transfer to distance seven stays within .002 of raw.",
+    "R412: harm above .001 excluded at 2048."
   ],
   "unresolved_questions": [
-    "R412: Does gap-dependent narrow geometry reverse pooling gains?"
+    "R413: Learn sharing across unseen spacing pairs."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -524,7 +526,7 @@
     "R390\u2013402: Simulated query distributions, known cyclic candidate family and fixed source constraints. Selector improvements depend on mixture prevalence and compute."
   ],
   "next_experiments": [
-    "R412: Does gap-dependent narrow geometry reverse pooling gains?"
+    "R413: Learn sharing across unseen spacing pairs."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -933,7 +935,8 @@
     "experiments/R408/report.md",
     "experiments/R409/report.md",
     "experiments/R410/report.md",
-    "experiments/R411/report.md"
+    "experiments/R411/report.md",
+    "experiments/R412/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1342,7 +1345,8 @@
     "cd experiments/R408 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R409 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R410 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R411 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R411 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R412 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

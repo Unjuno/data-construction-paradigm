@@ -754,3 +754,5 @@ R77 motivates using the observations within the label-generation process while m
 [R410](../experiments/R410/report.md) R410: Balanced readout at fixed total reduced L32 MAE by .005478 vs wide-only despite higher misses.
 
 [R411](../experiments/R411/report.md) Sharing 64 narrow scans beat separate balanced training by .001199 endpoint MAE.
+
+[R412](../experiments/R412/report.md) Pooling reversed sign with sample size for gaps 4 and 5, with harm .000324 at 2048 per class.
