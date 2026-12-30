@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R272",
+  "last_completed_experiment": "R273",
   "current_hypotheses": [
-    "R273: test repeated-group value of omitted middle observations"
+    "R274: certify the fixed-budget noise crossover"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -273,7 +273,8 @@
     "25 percent replacement retained .2197 of clean TV with hidden masks, .2659 disclosed.",
     "For one group parity and endpoint rules exchange optimality at half uniform replacement.",
     "Site-specific omission preserved one-group TV on all 729 profiles.",
-    "Unlabeled calibration recovered 507/512 joint switches, gaining .001423 signed separation over endpoints."
+    "Unlabeled calibration recovered 507/512 joint switches, gaining .001423 signed separation over endpoints.",
+    "Middle observations at .75 improve two-group evidence, but three endpoint groups win at equal readings."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -330,7 +331,7 @@
     "R262: two universal upgrades suffice for every design"
   ],
   "unresolved_questions": [
-    "R273: test repeated-group value of omitted middle observations"
+    "R274: certify the fixed-budget noise crossover"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -351,7 +352,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R273: test repeated-group value of omitted middle observations"
+    "R274: certify the fixed-budget noise crossover"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -621,7 +622,8 @@
     "experiments/R269/report.md",
     "experiments/R270/report.md",
     "experiments/R271/report.md",
-    "experiments/R272/report.md"
+    "experiments/R272/report.md",
+    "experiments/R273/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -891,7 +893,8 @@
     "cd experiments/R269 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R270 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R271 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R272 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R272 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R273 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

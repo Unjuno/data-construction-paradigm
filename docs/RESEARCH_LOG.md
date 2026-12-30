@@ -476,3 +476,5 @@ R77 motivates using the observations within the label-generation process while m
 [R271](../experiments/R271/report.md) Site-specific omission preserved one-group TV on all 729 profiles.
 
 [R272](../experiments/R272/report.md) Unlabeled calibration recovered 507/512 joint switches, gaining .001423 signed separation over endpoints.
+
+[R273](../experiments/R273/report.md) Middle observations at .75 improve two-group evidence, but three endpoint groups win at equal readings.
