@@ -276,3 +276,5 @@ R77 motivates using the observations within the label-generation process while m
 [R171](../experiments/R171/report.md) Unlabelled variance shrinkage gains .000357 over peer and .001396 over pooled across two deployments.
 
 [R172](../experiments/R172/report.md) Sorting by law induces .979 sharing and .027023 excess over pooled on the same worlds.
+
+[R173](../experiments/R173/report.md) Variance bound never triggered, no empirical benefit, zero-variance t decision undefined.

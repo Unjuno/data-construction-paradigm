@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R172",
+  "last_completed_experiment": "R173",
   "current_hypotheses": [
-    "R173: test variance bound for safe interpolation"
+    "R174: test lower endpoint violations directly"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -173,7 +173,8 @@
     "Matched context beats mean weight .002695 in homogeneous groups but loses .000609 in balanced groups.",
     "Exact balance shifts permutation gain downward by .000108 vs iid. Both trail pooled constant.",
     "Unlabelled variance shrinkage gains .000357 over peer and .001396 over pooled across two deployments.",
-    "Sorting by law induces .979 sharing and .027023 excess over pooled on the same worlds."
+    "Sorting by law induces .979 sharing and .027023 excess over pooled on the same worlds.",
+    "Variance bound never triggered, no empirical benefit, zero-variance t decision undefined."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -210,7 +211,7 @@
     "R167: own equality beats midpoint by .0005"
   ],
   "unresolved_questions": [
-    "R173: test variance bound for safe interpolation"
+    "R174: test lower endpoint violations directly"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -231,7 +232,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R173: test variance bound for safe interpolation"
+    "R174: test lower endpoint violations directly"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -401,7 +402,8 @@
     "experiments/R169/report.md",
     "experiments/R170/report.md",
     "experiments/R171/report.md",
-    "experiments/R172/report.md"
+    "experiments/R172/report.md",
+    "experiments/R173/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -571,7 +573,8 @@
     "cd experiments/R169 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R170 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R171 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R172 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R172 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R173 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
