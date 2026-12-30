@@ -344,3 +344,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R201](../experiments/R201/report.md) Disjoint clocks with matched gap and span distributions have identical ordered-triple laws under independent scheduling.
 
 [R202](../experiments/R202/report.md) Shared ordered schedule is identifiable but Bayes accuracy only .5013 or less for two views. Removing order restores equality.
+
+[R203](../experiments/R203/report.md) Bayes accuracy .699 and .726 at 256 views, analytic limit .75 from global ambiguity.
