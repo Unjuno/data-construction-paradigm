@@ -456,3 +456,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R257](../experiments/R257/report.md) 512 unlabeled groups recovered 128/128 graphs under common symbol coding.
 
 [R258](../experiments/R258/report.md) Unknown local bijections reduced raw recovery to 4/128, assignment restored 128/128.
+
+[R259](../experiments/R259/report.md) Absolute correlation recovered only 289/729 binary sensor designs at population level.

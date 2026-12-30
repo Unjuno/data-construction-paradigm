@@ -1,0 +1,4 @@
+## R259 — FAIL
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. No search training. All 729 designs and 90 graphs evaluated.
+Strict graph recovery correlation 289, raw 9, assignment 165 with 4 top ties for assignment. Retained TV fraction ranged .02367 to .37870, mean .14143. Mean retention for correct correlation graphs .09467 vs .17214 for failures. The latter comparison is descriptive and design-dependent.
+For common paths covariance is the copy moment times the covariance of two category indicators of a single reset draw. Correlation magnitudes therefore scale by 1, 1/3 or 1/sqrt(3). Integer sign comparisons in Q(sqrt(3)) verified all correlation rankings. Population estimates remove sampling noise but still reflect category choice. Higher graph recovery need not imply higher class separation. Use covariance sign to infer indicator overlap and normalize by possible covariance next.
