@@ -790,3 +790,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R424](../experiments/R424/report.md) Alignment fell to .003052 but single-panel comparison uncertain and double beat adaptive by .001186.
 
 [R425](../experiments/R425/report.md) Calibration reuse crossed over at 11.638 queries against one prespecified extra panel under stable drift.
+
+[R426](../experiments/R426/report.md) At 10% uniform mode refresh even ideal fixed calibration cannot recover its probe cost, at 5% learned reuse won by query 20.
