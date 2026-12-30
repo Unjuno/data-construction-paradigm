@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R445",
+  "last_completed_experiment": "R446",
   "current_hypotheses": [
-    "R446: Compare extreme and graded source distributions at equal search cost."
+    "R447: Measure the value of observation-specific assignment at fixed action frequencies."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -446,7 +446,8 @@
     "Crossed mechanisms favored separate group discovery by .005017 over rows and .116670 over joint pooling at 256.",
     "At .12 deviations separate pooling lost .014016 to rows, reversing its .004805 gain at exact symmetry.",
     "Component-specific grouping saved .013610 under rate-only and .001502 under jump-only deviations versus grouping both.",
-    "Short-trained tree lost .000762 to fixed half sharing on intermediate strengths."
+    "Short-trained tree lost .000762 to fixed half sharing on intermediate strengths.",
+    "Graded source coverage improved mean over extremes by .000266 but both registered thresholds remain unresolved."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -538,7 +539,7 @@
     "R445: learned sharing failed to beat source-fixed weights on withheld strengths."
   ],
   "unresolved_questions": [
-    "R446: Compare extreme and graded source distributions at equal search cost."
+    "R447: Measure the value of observation-specific assignment at fixed action frequencies."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -567,7 +568,7 @@
     "R438\u2013442: fixed four-state return, controlled row access and three balanced partitions. Strong contrasts and exact within-group symmetry favor regrouping."
   ],
   "next_experiments": [
-    "R446: Compare extreme and graded source distributions at equal search cost."
+    "R447: Measure the value of observation-specific assignment at fixed action frequencies."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -1010,7 +1011,8 @@
     "experiments/R442/report.md",
     "experiments/R443/report.md",
     "experiments/R444/report.md",
-    "experiments/R445/report.md"
+    "experiments/R445/report.md",
+    "experiments/R446/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1453,7 +1455,8 @@
     "cd experiments/R442 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R443 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R444 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R445 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R445 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R446 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

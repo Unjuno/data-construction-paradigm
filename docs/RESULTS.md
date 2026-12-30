@@ -830,3 +830,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R444](../experiments/R444/report.md) Component-specific grouping saved .013610 under rate-only and .001502 under jump-only deviations versus grouping both.
 
 [R445](../experiments/R445/report.md) Short-trained tree lost .000762 to fixed half sharing on intermediate strengths.
+
+[R446](../experiments/R446/report.md) Graded source coverage improved mean over extremes by .000266 but both registered thresholds remain unresolved.
