@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R303",
+  "last_completed_experiment": "R304",
   "current_hypotheses": [
-    "R304: train across two coordinate conventions and test unseen shifts"
+    "R305: quantify unseen risk variation among tied source-optimal schedules"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -304,7 +304,8 @@
     "At .8 metadata reliability the localized 22-reading rule reached .03546 exact risk, simulation .03464.",
     "Greedy placement exceeded contiguous MAE by .03334 and failed under a hidden coordinate shift.",
     "Pair gain .00799 over restarts with interval spanning .005, shifted risk .16430.",
-    "Independent pair gain .01110 over restarts, equal medians but fewer severe failures."
+    "Independent pair gain .01110 over restarts, equal medians but fewer severe failures.",
+    "Mixed conventions improved mean unseen shift MAE by .02844 but harmed +2 and \u22124."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -368,7 +369,7 @@
     "R301: greedy placement within .01 of first eight"
   ],
   "unresolved_questions": [
-    "R304: train across two coordinate conventions and test unseen shifts"
+    "R305: quantify unseen risk variation among tied source-optimal schedules"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -389,7 +390,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R304: train across two coordinate conventions and test unseen shifts"
+    "R305: quantify unseen risk variation among tied source-optimal schedules"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -690,7 +691,8 @@
     "experiments/R300/report.md",
     "experiments/R301/report.md",
     "experiments/R302/report.md",
-    "experiments/R303/report.md"
+    "experiments/R303/report.md",
+    "experiments/R304/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -991,7 +993,8 @@
     "cd experiments/R300 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R301 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R302 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R303 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R303 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R304 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

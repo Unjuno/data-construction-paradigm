@@ -546,3 +546,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R302](../experiments/R302/report.md) Pair gain .00799 over restarts with interval spanning .005, shifted risk .16430.
 
 [R303](../experiments/R303/report.md) Independent pair gain .01110 over restarts, equal medians but fewer severe failures.
+
+[R304](../experiments/R304/report.md) Mixed conventions improved mean unseen shift MAE by .02844 but harmed +2 and −4.

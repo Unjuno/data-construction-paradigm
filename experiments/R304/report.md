@@ -1,0 +1,4 @@
+## R304 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+At unseen shifts 2/4/6 single MAE .06045/.09560/.13074 and mixed .06956/.06276/.06914. Mean gain .02844 (95% CI .02562 to .03126). Mixed hurt at 2. At 0/8 single .03747/.16515, mixed .09243/.09120. At −4/12 mixed .14911/.14819 vs .09498/.17668. Search .133/.115 s, 276 pairs plus 117 greedy scores per arm. Training 262144 readings per seed shared across arms.
+Known shifts reindex full source panels without new measurements. Learned positions remained fixed before target scoring. Better intermediate performance can arise from coverage of overlapping event regions without inferring a convention. Next enumerate the full design space to isolate this effect and variation among equivalent optima.
