@@ -778,3 +778,5 @@ R77 motivates using the observations within the label-generation process while m
 [R422](../experiments/R422/report.md) Complementation gained .000336 on common drift and lost .000408 on opposed drift.
 
 [R423](../experiments/R423/report.md) Exact four-mode risks .00486423 aligned, .00443525 orthogonal, .00455763 independent.
+
+[R424](../experiments/R424/report.md) Alignment fell to .003052 but single-panel comparison uncertain and double beat adaptive by .001186.
