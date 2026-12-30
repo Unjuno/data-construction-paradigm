@@ -582,3 +582,5 @@ R77 motivates using the observations within the label-generation process while m
 [R324](../experiments/R324/report.md) True anchor improved ranking by .00442 over true gap at fixed schedules.
 
 [R325](../experiments/R325/report.md) Likelihood reduced anchor error from 1.047 to .222 sites and MAE by .004964.
+
+[R326](../experiments/R326/report.md) At .001 contamination strict fallback .50050 uncertain, filtering limited query error to .06002.

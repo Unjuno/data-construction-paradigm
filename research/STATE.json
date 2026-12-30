@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R325",
+  "last_completed_experiment": "R326",
   "current_hypotheses": [
-    "R326: test likelihood collapse from small false-positive rates"
+    "R327: joint inference with a known detection noise channel"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -326,7 +326,8 @@
     "Within-panel span reduced MAE by .00486 at matched cost but selected the worse center at unseen gap 8.",
     "Despite 97.53 percent gap recovery, six-candidate planning increased MAE .002574 over span routing.",
     "True anchor improved ranking by .00442 over true gap at fixed schedules.",
-    "Likelihood reduced anchor error from 1.047 to .222 sites and MAE by .004964."
+    "Likelihood reduced anchor error from 1.047 to .222 sites and MAE by .004964.",
+    "At .001 contamination strict fallback .50050 uncertain, filtering limited query error to .06002."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -394,7 +395,7 @@
     "R323: geometry planning improves by >.005"
   ],
   "unresolved_questions": [
-    "R326: test likelihood collapse from small false-positive rates"
+    "R327: joint inference with a known detection noise channel"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -415,7 +416,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R326: test likelihood collapse from small false-positive rates"
+    "R327: joint inference with a known detection noise channel"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -738,7 +739,8 @@
     "experiments/R322/report.md",
     "experiments/R323/report.md",
     "experiments/R324/report.md",
-    "experiments/R325/report.md"
+    "experiments/R325/report.md",
+    "experiments/R326/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1061,7 +1063,8 @@
     "cd experiments/R322 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R323 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R324 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R325 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R325 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R326 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
