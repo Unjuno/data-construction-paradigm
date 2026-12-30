@@ -284,3 +284,5 @@ R77 motivates using the observations within the label-generation process while m
 [R175](../experiments/R175/report.md) Lower-tail screen misses all 25% flip deployments, excess .007698. Initial invalid data retained.
 
 [R176](../experiments/R176/report.md) Two-moment ranking AUC 1 on persistence vs 25% law corruption, 32 paired wins; no threshold tested.
+
+[R177](../experiments/R177/report.md) Frozen two-moment fallback gains .007392 at .25 corruption, no observed persistence cost, misses .40.
