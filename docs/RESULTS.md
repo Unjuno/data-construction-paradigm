@@ -446,3 +446,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R252](../experiments/R252/report.md) All paths through four states agree, yet distant equality probabilities differ by approximately 5/64.
 
 [R253](../experiments/R253/report.md) Shared rates restored 169/178 of continuous-path TV at fixed transition budget.
+
+[R254](../experiments/R254/report.md) Parity preserved single-group TV exactly but lost two-group evidence.

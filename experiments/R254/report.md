@@ -1,0 +1,4 @@
+## R254 — PASS
+Cloud CPU Python standard library. python run.py fresh.csv then python analyze.py fresh.csv. Generation .197 s, verification .225 s.
+One group TV 507/32768 for full, parity and count. With two groups full .0231212 (13 likelihood ratios), parity .0174806, count .0220867 and both-return .0059330. Direct integer summation over 531441 ordered pairs agreed exactly with full aggregation.
+The only nonmatching moment through degree four multiplies the product of four transition slopes. Each slope is positive for a repeat and negative for a change. Parity therefore retains the sign of B−A under equal priors. It discards confidence, which matters when groups conflict. The binary rule uses no rate or sampled label but was designed from known likelihoods. Test whether a machine can discover useful binary encodings from finite paired-world samples.

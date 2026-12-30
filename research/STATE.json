@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R253",
+  "last_completed_experiment": "R254",
   "current_hypotheses": [
-    "R254: test binary parity sufficiency across groups"
+    "R255: finite supervised binary construction from equality patterns"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -254,7 +254,8 @@
     "At matched one-step persistence, heterogeneity .9 reduced accuracy to .56718 and h=1 to chance.",
     "Spacing by 64 recovered .79659 at h=.9 while full collapse stayed at chance.",
     "All paths through four states agree, yet distant equality probabilities differ by approximately 5/64.",
-    "Shared rates restored 169/178 of continuous-path TV at fixed transition budget."
+    "Shared rates restored 169/178 of continuous-path TV at fixed transition budget.",
+    "Parity preserved single-group TV exactly but lost two-group evidence."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -309,7 +310,7 @@
     "R248: source-selected event gains >.002"
   ],
   "unresolved_questions": [
-    "R254: test binary parity sufficiency across groups"
+    "R255: finite supervised binary construction from equality patterns"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -330,7 +331,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R254: test binary parity sufficiency across groups"
+    "R255: finite supervised binary construction from equality patterns"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -581,7 +582,8 @@
     "experiments/R250/report.md",
     "experiments/R251/report.md",
     "experiments/R252/report.md",
-    "experiments/R253/report.md"
+    "experiments/R253/report.md",
+    "experiments/R254/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -832,7 +834,8 @@
     "cd experiments/R250 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R251 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R252 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R253 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R253 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R254 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
