@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R427",
+  "last_completed_experiment": "R428",
   "current_hypotheses": [
-    "R428: Independently confirm realized gain and audit full refresh."
+    "R429: Remove supplied endpoints and estimate continuous mixtures from scheduled bits."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -428,7 +428,8 @@
     "Alignment fell to .003052 but single-panel comparison uncertain and double beat adaptive by .001186.",
     "Calibration reuse crossed over at 11.638 queries against one prespecified extra panel under stable drift.",
     "At 10% uniform mode refresh even ideal fixed calibration cannot recover its probe cost, at 5% learned reuse won by query 20.",
-    "Online bit reuse gained .00004586 at 10% refresh, full-refresh conditional interval narrowly missed analytic zero."
+    "Online bit reuse gained .00004586 at 10% refresh, full-refresh conditional interval narrowly missed analytic zero.",
+    "Independent realized online gain .00005926 at 10% refresh, full-refresh alignment difference within \u00b1.01."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -517,7 +518,7 @@
     "R414: dependence gain above .00001 excluded."
   ],
   "unresolved_questions": [
-    "R428: Independently confirm realized gain and audit full refresh."
+    "R429: Remove supplied endpoints and estimate continuous mixtures from scheduled bits."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -542,7 +543,7 @@
     "R390\u2013402: Simulated query distributions, known cyclic candidate family and fixed source constraints. Selector improvements depend on mixture prevalence and compute."
   ],
   "next_experiments": [
-    "R428: Independently confirm realized gain and audit full refresh."
+    "R429: Remove supplied endpoints and estimate continuous mixtures from scheduled bits."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -967,7 +968,8 @@
     "experiments/R424/report.md",
     "experiments/R425/report.md",
     "experiments/R426/report.md",
-    "experiments/R427/report.md"
+    "experiments/R427/report.md",
+    "experiments/R428/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1392,7 +1394,8 @@
     "cd experiments/R424 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R425 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R426 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R427 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R427 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R428 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

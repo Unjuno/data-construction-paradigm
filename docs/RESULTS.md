@@ -794,3 +794,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R426](../experiments/R426/report.md) At 10% uniform mode refresh even ideal fixed calibration cannot recover its probe cost, at 5% learned reuse won by query 20.
 
 [R427](../experiments/R427/report.md) Online bit reuse gained .00004586 at 10% refresh, full-refresh conditional interval narrowly missed analytic zero.
+
+[R428](../experiments/R428/report.md) Independent realized online gain .00005926 at 10% refresh, full-refresh alignment difference within ±.01.
