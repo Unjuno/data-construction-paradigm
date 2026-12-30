@@ -672,3 +672,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R365](../experiments/R365/report.md) R365: Held-out windows favored varied over fixed by .003986. Improvement vs fine uncertain at .003.
 
 [R366](../experiments/R366/report.md) R366: Windows produced more multi-hit panels but failed the .002 gain criterion against masks with matched exposure.
+
+[R367](../experiments/R367/report.md) R367: Exact Bayes error rose from 1/18 to 25/192 yet optimal two-hit success stayed 225/512.

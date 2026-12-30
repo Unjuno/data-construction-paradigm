@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R366",
+  "last_completed_experiment": "R367",
   "current_hypotheses": [
-    "R367: Enumerate information lost by omitting within-row associations."
+    "R368: Vary the detection threshold to test decision dependence."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -367,7 +367,8 @@
     "R363: Fresh activity weighting gained .006339, matched sparse training another .009894; benefits also appeared under a mask change.",
     "R364: Varying training schedules met .002 noninferiority to exact masks and gained .010248 vs fine on replay.",
     "R365: Held-out windows favored varied over fixed by .003986. Improvement vs fine uncertain at .003.",
-    "R366: Windows produced more multi-hit panels but failed the .002 gain criterion against masks with matched exposure."
+    "R366: Windows produced more multi-hit panels but failed the .002 gain criterion against masks with matched exposure.",
+    "R367: Exact Bayes error rose from 1/18 to 25/192 yet optimal two-hit success stayed 225/512."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -441,10 +442,11 @@
     "R357: Preserving leaf identities selects a strength within .001 of unit mass.",
     "R360: Cross-width source adaptation gains >.0003 vs unit.",
     "R361: Cycling stays within .005 of full-read pooled MAE.",
-    "R366: Contiguous windows gain >.002 over randomized masks preserving exposure."
+    "R366: Contiguous windows gain >.002 over randomized masks preserving exposure.",
+    "R367: Histogram information loss strictly reduces two-hit utility in this ring."
   ],
   "unresolved_questions": [
-    "R367: Enumerate information lost by omitting within-row associations."
+    "R368: Vary the detection threshold to test decision dependence."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -467,7 +469,7 @@
     "R349\u2013351: Fixed two-hit objective and wide source scan labels. Direct learned layouts use greedy subset search and matched source pooling."
   ],
   "next_experiments": [
-    "R367: Enumerate information lost by omitting within-row associations."
+    "R368: Vary the detection threshold to test decision dependence."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -831,7 +833,8 @@
     "experiments/R363/report.md",
     "experiments/R364/report.md",
     "experiments/R365/report.md",
-    "experiments/R366/report.md"
+    "experiments/R366/report.md",
+    "experiments/R367/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1195,7 +1198,8 @@
     "cd experiments/R363 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R364 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R365 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R366 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R366 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R367 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

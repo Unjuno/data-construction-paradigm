@@ -1,0 +1,5 @@
+## R367 — FAIL
+Cloud CPU Python NumPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. Enumerated 18432 calibration outcomes including multiplicities, two gaps and 1820 actions. Integer utility denominator per action 16 × 16^4. Every grouped likelihood mass and local monotonicity check passed.
+Bayes error increased from 1/18 to 25/192 but success stayed exactly 225/512. Histogram (0,1,2,7) merges two possible pairings. Gap 4 gives ((0,1),(2,7)) twice per order, gap 8 gives ((1,2),(0,7)) four times per order. Full information distinguishes these cases. Each gap admits reward numerator 460800. Four of four gap-4 maximizers also maximize gap-8 reward (20 maximizers), including (0,4,8,12). Thus a constant layout is optimal for any posterior.
+
+This rejects a necessary link between lost classification information and acquisition performance in this diagnostic. The posterior and decision rule are computed with known laws. No empirical model or target fitting. Conditional calibration and known wide state differ from R366. Change only the threshold next.
