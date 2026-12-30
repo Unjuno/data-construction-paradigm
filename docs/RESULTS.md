@@ -382,3 +382,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R220](../experiments/R220/report.md) Three-view objective breaks proportionality, 12753 sampled map pairs reverse at .3 vs .9.
 
 [R221](../experiments/R221/report.md) At .85 the short-view reversal survives 8 but not 16 views. Both individual accuracies increase.
+
+[R222](../experiments/R222/report.md) Three-view ranking correlations .8405 and .7835, but .85 regret .006269.

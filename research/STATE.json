@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R221",
+  "last_completed_experiment": "R222",
   "current_hypotheses": [
-    "R222: measure menu-wide short-to-long ranking transfer"
+    "R223: replicate eight-vs-three selection over fresh menus"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -222,7 +222,8 @@
     "Population objective removes .05307 empirical diversity penalty. Exact source TV falls by more than half.",
     "Proved two-view TV factorization, peak .59307, R218 mixture retains .4555 of single signal.",
     "Three-view objective breaks proportionality, 12753 sampled map pairs reverse at .3 vs .9.",
-    "At .85 the short-view reversal survives 8 but not 16 views. Both individual accuracies increase."
+    "At .85 the short-view reversal survives 8 but not 16 views. Both individual accuracies increase.",
+    "Three-view ranking correlations .8405 and .7835, but .85 regret .006269."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -269,7 +270,7 @@
     "R221: witness reversal persists at both held-out strengths at 64 views"
   ],
   "unresolved_questions": [
-    "R222: measure menu-wide short-to-long ranking transfer"
+    "R223: replicate eight-vs-three selection over fresh menus"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -290,7 +291,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R222: measure menu-wide short-to-long ranking transfer"
+    "R223: replicate eight-vs-three selection over fresh menus"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -509,7 +510,8 @@
     "experiments/R218/report.md",
     "experiments/R219/report.md",
     "experiments/R220/report.md",
-    "experiments/R221/report.md"
+    "experiments/R221/report.md",
+    "experiments/R222/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -728,7 +730,8 @@
     "cd experiments/R218 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R219 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R220 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R221 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R221 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R222 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
