@@ -638,3 +638,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R348](../experiments/R348/report.md) R348: Nested 16-query utility passed .0002 noninferiority vs 64 and beat direction on replay.
 
 [R349](../experiments/R349/report.md) R349: Direct joint subset construction gained .009358 vs marginal, with 54.04% novel layouts and a gap-six reversal.
+
+[R350](../experiments/R350/report.md) R350: Disrupting within-query correspondence at fixed column frequencies raised MAE .009262 on fresh draws.

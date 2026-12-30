@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R349",
+  "last_completed_experiment": "R350",
   "current_hypotheses": [
-    "R350: Preserve each cell\u2019s site marginals while breaking detection correspondence."
+    "R351: Preserve query counts as well as column totals."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -350,7 +350,8 @@
     "R346: Utility learning gained .000702 in MAE despite lower direction agreement on reused cells.",
     "R347: Matched utility advantage .000434 [.000256,.000611] with .14054 less orientation agreement. Joint margin uncertain.",
     "R348: Nested 16-query utility passed .0002 noninferiority vs 64 and beat direction on replay.",
-    "R349: Direct joint subset construction gained .009358 vs marginal, with 54.04% novel layouts and a gap-six reversal."
+    "R349: Direct joint subset construction gained .009358 vs marginal, with 54.04% novel layouts and a gap-six reversal.",
+    "R350: Disrupting within-query correspondence at fixed column frequencies raised MAE .009262 on fresh draws."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -422,7 +423,7 @@
     "R345: Fixed perfect-direction mapping captures half of local oracle headroom."
   ],
   "unresolved_questions": [
-    "R350: Preserve each cell\u2019s site marginals while breaking detection correspondence."
+    "R351: Preserve query counts as well as column totals."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -444,7 +445,7 @@
     "R328\u2013333: Controlled access and clean queries, supplied decoder and five layout families. Source uses simulated hit labels. No general complexity result."
   ],
   "next_experiments": [
-    "R350: Preserve each cell\u2019s site marginals while breaking detection correspondence."
+    "R351: Preserve query counts as well as column totals."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -791,7 +792,8 @@
     "experiments/R346/report.md",
     "experiments/R347/report.md",
     "experiments/R348/report.md",
-    "experiments/R349/report.md"
+    "experiments/R349/report.md",
+    "experiments/R350/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1138,7 +1140,8 @@
     "cd experiments/R346 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R347 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R348 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R349 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R349 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R350 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
