@@ -382,3 +382,5 @@ R77 motivates using the observations within the label-generation process while m
 [R224](../experiments/R224/report.md) Eight views on 64 vs three on 128 uncertain at wall ratio .936. Exact count workloads unequal.
 
 [R225](../experiments/R225/report.md) Staging gains .003515 over direct eight at matched states but uses 2.68x wall time. Advantage vs direct three uncertain.
+
+[R226](../experiments/R226/report.md) Source-only staged gain .001617 uncertain, mean accuracy .50517.
