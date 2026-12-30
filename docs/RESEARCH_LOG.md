@@ -446,3 +446,5 @@ R77 motivates using the observations within the label-generation process while m
 [R256](../experiments/R256/report.md) Validation recovered 60/64 hidden graphs and .926 of optimal separation.
 
 [R257](../experiments/R257/report.md) 512 unlabeled groups recovered 128/128 graphs under common symbol coding.
+
+[R258](../experiments/R258/report.md) Unknown local bijections reduced raw recovery to 4/128, assignment restored 128/128.

@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R257",
+  "last_completed_experiment": "R258",
   "current_hypotheses": [
-    "R258: test position-specific unknown symbol permutations"
+    "R259: analyze irreversible local category merging"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -258,7 +258,8 @@
     "Parity preserved single-group TV exactly but lost two-group evidence.",
     "Pattern learning retained .883 of optimal separation but recovered exact parity in 24/64 fits.",
     "Validation recovered 60/64 hidden graphs and .926 of optimal separation.",
-    "512 unlabeled groups recovered 128/128 graphs under common symbol coding."
+    "512 unlabeled groups recovered 128/128 graphs under common symbol coding.",
+    "Unknown local bijections reduced raw recovery to 4/128, assignment restored 128/128."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -313,7 +314,7 @@
     "R248: source-selected event gains >.002"
   ],
   "unresolved_questions": [
-    "R258: test position-specific unknown symbol permutations"
+    "R259: analyze irreversible local category merging"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -334,7 +335,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R258: test position-specific unknown symbol permutations"
+    "R259: analyze irreversible local category merging"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -589,7 +590,8 @@
     "experiments/R254/report.md",
     "experiments/R255/report.md",
     "experiments/R256/report.md",
-    "experiments/R257/report.md"
+    "experiments/R257/report.md",
+    "experiments/R258/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -844,7 +846,8 @@
     "cd experiments/R254 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R255 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R256 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R257 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R257 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R258 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

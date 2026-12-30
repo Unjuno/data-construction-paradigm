@@ -1,0 +1,4 @@
+## R258 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+At 32/128/512 groups assignment recovered 88/127/128 graphs out of 128, with all edge alignments correct on 85/127/128. Final graph Wilson interval .97086 to 1. Raw recovered 2/5/4 graphs with zero fully aligned. True coding recovered 90/127/128. Final signed fractions raw .00091, assignment and true coding .77637. Setup .105 s and combined sampling and ranking .227 s excluding downstream fits.
+Independent position bijections lose no information. The oracle checked edge equality after coding, without determining assignment or ranking. Calibration and labeled fits used separate samples under one fixed encoding. The relative coding on an edge is enough, absolute symbols remain ambiguous. Next remove information by merging categories.
