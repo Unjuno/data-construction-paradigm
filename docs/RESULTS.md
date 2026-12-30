@@ -666,3 +666,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R362](../experiments/R362/report.md) R362: Source activity weighting beat uniform by .006178 and cycling by .005971. Fixed top ten had most hits but worst risk.
 
 [R363](../experiments/R363/report.md) R363: Fresh activity weighting gained .006339, matched sparse training another .009894; benefits also appeared under a mask change.
+
+[R364](../experiments/R364/report.md) R364: Varying training schedules met .002 noninferiority to exact masks and gained .010248 vs fine on replay.
