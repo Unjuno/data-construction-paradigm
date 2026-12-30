@@ -612,3 +612,5 @@ R77 motivates using the observations within the label-generation process while m
 [R339](../experiments/R339/report.md) R339: Zero shift mismatches but peak cut raised MAE .000764, uncertain against .0005 margin.
 
 [R340](../experiments/R340/report.md) R340: Empty cut improved over peak by .000627 but the .0005 margin remains uncertain.
+
+[R341](../experiments/R341/report.md) R341: Independent MAE advantage .000648 for empty versus peak cut on equivalent rotation orbits.
