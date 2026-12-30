@@ -316,3 +316,5 @@ R77 motivates using the observations within the label-generation process while m
 [R191](../experiments/R191/report.md) True roles worse than random partition by .001179 and pooled by .002614.
 
 [R192](../experiments/R192/report.md) Swap averaging fixed weights reduces MSE .002353. Role cross term changes sign by spacing.
+
+[R193](../experiments/R193/report.md) Fourfold labels reduce role energy .001411. Spacing five ablation inconclusive at 4x.
