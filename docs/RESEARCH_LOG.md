@@ -260,3 +260,5 @@ R77 motivates using the observations within the label-generation process while m
 [R163](../experiments/R163/report.md) Regime-specific short-label selection gains .001600 over widest, trails it at .9.
 
 [R164](../experiments/R164/report.md) Conditional selection gains .002702 vs matched search, mainly at .9.
+
+[R165](../experiments/R165/report.md) Known intermediate strengths gain .001249 vs common, advantage over fixed 4x5 uncertain.

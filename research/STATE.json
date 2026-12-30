@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R164",
+  "last_completed_experiment": "R165",
   "current_hypotheses": [
-    "R165: transfer schedules to intermediate unseen persistence"
+    "R166: infer persistence from unlabelled auxiliary worlds"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -165,7 +165,8 @@
     "At 96 transitions, four spaced views reduce posterior risk by .013782 vs sixteen adjacent views.",
     "Short labels select spacing 11 in 30/32 runs. Gain .016314 over adjacent 16 but trails fixed widest.",
     "Regime-specific short-label selection gains .001600 over widest, trails it at .9.",
-    "Conditional selection gains .002702 vs matched search, mainly at .9."
+    "Conditional selection gains .002702 vs matched search, mainly at .9.",
+    "Known intermediate strengths gain .001249 vs common, advantage over fixed 4x5 uncertain."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -201,7 +202,7 @@
     "R159: target shift dominates observation shift by .02"
   ],
   "unresolved_questions": [
-    "R165: transfer schedules to intermediate unseen persistence"
+    "R166: infer persistence from unlabelled auxiliary worlds"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -222,7 +223,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R165: transfer schedules to intermediate unseen persistence"
+    "R166: infer persistence from unlabelled auxiliary worlds"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -384,7 +385,8 @@
     "experiments/R161/report.md",
     "experiments/R162/report.md",
     "experiments/R163/report.md",
-    "experiments/R164/report.md"
+    "experiments/R164/report.md",
+    "experiments/R165/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -546,7 +548,8 @@
     "cd experiments/R161 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R162 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R163 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R164 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R164 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R165 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
