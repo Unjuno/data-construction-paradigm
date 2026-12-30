@@ -386,3 +386,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R222](../experiments/R222/report.md) Three-view ranking correlations .8405 and .7835, but .85 regret .006269.
 
 [R223](../experiments/R223/report.md) Across 64 menus eight vs three source views gains .002846 but costs more and loses on five menus.
+
+[R224](../experiments/R224/report.md) Eight views on 64 vs three on 128 uncertain at wall ratio .936. Exact count workloads unequal.
