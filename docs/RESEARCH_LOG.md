@@ -628,3 +628,5 @@ R77 motivates using the observations within the label-generation process while m
 [R347](../experiments/R347/report.md) R347: Matched utility advantage .000434 [.000256,.000611] with .14054 less orientation agreement. Joint margin uncertain.
 
 [R348](../experiments/R348/report.md) R348: Nested 16-query utility passed .0002 noninferiority vs 64 and beat direction on replay.
+
+[R349](../experiments/R349/report.md) R349: Direct joint subset construction gained .009358 vs marginal, with 54.04% novel layouts and a gap-six reversal.
