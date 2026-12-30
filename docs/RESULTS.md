@@ -270,3 +270,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R164](../experiments/R164/report.md) Conditional selection gains .002702 vs matched search, mainly at .9.
 
 [R165](../experiments/R165/report.md) Known intermediate strengths gain .001249 vs common, advantage over fixed 4x5 uncertain.
+
+[R166](../experiments/R166/report.md) Hidden strength routing .987 at 64 diagnostics, excess .000687. Estimated fixed has lower mean MSE.
