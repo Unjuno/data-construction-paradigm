@@ -718,3 +718,5 @@ R77 motivates using the observations within the label-generation process while m
 [R392](../experiments/R392/report.md) R392: Raw tie resolution lowered 1/16 risk from .035926 to .015340, orbit-only .015346.
 
 [R393](../experiments/R393/report.md) R393: Population phase optimization still loses 225/524288 at 1/16 mixture when fully averaged shape is required.
+
+[R394](../experiments/R394/report.md) R394: Exact onset 1/25 for both codes, rejecting the below-1/32 hypothesis.

@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R393",
+  "last_completed_experiment": "R394",
   "current_hypotheses": [
-    "R394: Find first exact point-mass bias requiring shape change."
+    "R395: Estimate continuous symmetry strength from observed reward variance."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -394,7 +394,8 @@
     "R390: At weak 1/16 bias and 512 scans coincidence selection lost .012358 vs raw, outside tolerance.",
     "R391: Half averaging improved by .006317 over raw and .020443 over full at 1/16 bias.",
     "R392: Raw tie resolution lowered 1/16 risk from .035926 to .015340, orbit-only .015346.",
-    "R393: Population phase optimization still loses 225/524288 at 1/16 mixture when fully averaged shape is required."
+    "R393: Population phase optimization still loses 225/524288 at 1/16 mixture when fully averaged shape is required.",
+    "R394: Exact onset 1/25 for both codes, rejecting the below-1/32 hypothesis."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -474,10 +475,11 @@
     "R375: Brier-optimal minimal source codes always transfer optimally.",
     "R377: Brier reoptimization preserves or improves all withheld values as capacity increases.",
     "R386: Within-budget validation beats raw across five query laws.",
-    "R390: Coincidence selection stays within .003 at weak bias and 512 scans."
+    "R390: Coincidence selection stays within .003 at weak bias and 512 scans.",
+    "R394: First shape penalty begins below 1/32."
   ],
   "unresolved_questions": [
-    "R394: Find first exact point-mass bias requiring shape change."
+    "R395: Estimate continuous symmetry strength from observed reward variance."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -501,7 +503,7 @@
     "R367\u2013371: Exact conditional two-panel ring, known wide state, known law. Symbol counts refer to transmission after observation."
   ],
   "next_experiments": [
-    "R394: Find first exact point-mass bias requiring shape change."
+    "R395: Estimate continuous symmetry strength from observed reward variance."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -892,7 +894,8 @@
     "experiments/R390/report.md",
     "experiments/R391/report.md",
     "experiments/R392/report.md",
-    "experiments/R393/report.md"
+    "experiments/R393/report.md",
+    "experiments/R394/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1283,7 +1286,8 @@
     "cd experiments/R390 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R391 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R392 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R393 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R393 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R394 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
