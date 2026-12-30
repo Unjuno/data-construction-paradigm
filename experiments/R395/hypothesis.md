@@ -1,0 +1,6 @@
+## Empirical shrinkage of noninvariant reward components
+H. A scan-only continuous shrinkage rule improves equal-law mean regret by >.002 vs raw and >.001 vs fixed three-quarter averaging.
+T. 256 fresh R392 nested policies, seeds 395000–395255. Matched 512 scans [395,seed,h] at h=0,1,2,4,8 over 16. Per frozen symbol let d be the per-scan vector of action successes minus its rotation average. For n≥2 shrink the empirical residual by alpha=max(0,1−estimated trace variance of mean / squared norm of mean). Add to averaged scores. Estimate variance using unbiased sample covariance divided by n. For zero norm or n<2 use alpha zero. Use raw as secondary tie-break consistently for adaptive and fixed mixtures, uniform for remaining ties. Include full averaging with raw tie-break. Compute scores with integer arithmetic to avoid near-tie drift. Log alpha distribution and regret.
+D. Paired Bonferroni 97.5% intervals across fits for raw minus adaptive and fixed three-quarter minus adaptive above .002 and .001 PASS, either upper below threshold FAIL else UNCERTAIN.
+C. Minimizing squared reward error need not optimize discrete action choice. Decisions may depend disproportionately on near ties. Individual laws descriptive.
+U. Prior law grid for evaluation only, no bias metadata or new scans for estimation. Same source limitations.
