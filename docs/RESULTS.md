@@ -856,3 +856,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R457](../experiments/R457/report.md) After calibration Hadamard retained a .000786 diffuse gain but shifted sparse MAE in endpoint TV more than doubled for both binary arms.
 
 [R458](../experiments/R458/report.md) Count-based shrinkage saved .102341 sparse endpoint TV at .000890 diffuse penalty versus fixed tuning, still lost to no shrinkage on sparse.
+
+[R459](../experiments/R459/report.md) Equal concentration and identical active TV still gave a .019659 endpoint TV gap under displacement translation.
