@@ -592,3 +592,5 @@ R77 motivates using the observations within the label-generation process while m
 [R329](../experiments/R329/report.md) R329: Three-panel routing closed only 4.75% of the learned advantage in replay.
 
 [R330](../experiments/R330/report.md) R330: Independent conditional ranking reduced MAE by .011761 vs marginal and .002645 vs threshold two.
+
+[R331](../experiments/R331/report.md) R331: Within-geometry exchange retained 36.27% of the global penalty.
