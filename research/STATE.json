@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R206",
+  "last_completed_experiment": "R207",
   "current_hypotheses": [
-    "R207: redistribute fixed exposure across repeated views"
+    "R208: independently confirm 64 vs 2 with fixed exposure"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -207,7 +207,8 @@
     "Bayes accuracy .699 and .726 at 256 views, analytic limit .75 from global ambiguity.",
     "Two equality bits lose .00465 and .00114 at 256. One bit or unordered sum gives chance.",
     "Greedy codes beat matched random by .037/.036 but trail hand equality by .030/.031.",
-    "Empirical two-view search fails .03 margin at 131072 pairs per class, apparent TV .01144 vs true .00061."
+    "Empirical two-view search fails .03 margin at 131072 pairs per class, apparent TV .01144 vs true .00061.",
+    "16 vs 2 gain .03274 uncertain at .02, exploratory 64 vs 2 .04437."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -250,7 +251,7 @@
     "R206: empirical greedy gain >.03 with 131072 pairs per class"
   ],
   "unresolved_questions": [
-    "R207: redistribute fixed exposure across repeated views"
+    "R208: independently confirm 64 vs 2 with fixed exposure"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -271,7 +272,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R207: redistribute fixed exposure across repeated views"
+    "R208: independently confirm 64 vs 2 with fixed exposure"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -475,7 +476,8 @@
     "experiments/R203/report.md",
     "experiments/R204/report.md",
     "experiments/R205/report.md",
-    "experiments/R206/report.md"
+    "experiments/R206/report.md",
+    "experiments/R207/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -679,7 +681,8 @@
     "cd experiments/R203 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R204 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R205 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R206 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R206 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R207 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

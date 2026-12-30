@@ -352,3 +352,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R205](../experiments/R205/report.md) Greedy codes beat matched random by .037/.036 but trail hand equality by .030/.031.
 
 [R206](../experiments/R206/report.md) Empirical two-view search fails .03 margin at 131072 pairs per class, apparent TV .01144 vs true .00061.
+
+[R207](../experiments/R207/report.md) 16 vs 2 gain .03274 uncertain at .02, exploratory 64 vs 2 .04437.
