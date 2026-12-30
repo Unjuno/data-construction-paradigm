@@ -316,3 +316,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R187](../experiments/R187/report.md) Fresh 192 seeds confirm .04574 gain vs equal and .01497 vs ignoring at spacing three.
 
 [R188](../experiments/R188/report.md) Identifying the clock does not improve prediction over fixed five, MSE excess .000759.
+
+[R189](../experiments/R189/report.md) Four unknown views beat learned two-plus-two routing by .002417. Added reads help even without refitting.
