@@ -504,3 +504,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R281](../experiments/R281/report.md) Frozen routing helped at .35 but hurt at .75 where decoder mismatch dominated.
 
 [R282](../experiments/R282/report.md) Unlabeled decoder adaptation gained .004485 at .75 but differed little from adapted fixed.
+
+[R283](../experiments/R283/report.md) Shared-mask decoder regret .000354 at .75, larger .001697 at .35 despite identical marginals.

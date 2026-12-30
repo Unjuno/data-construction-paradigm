@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R282",
+  "last_completed_experiment": "R283",
   "current_hypotheses": [
-    "R283: test shared replacement masks with identical single-path laws"
+    "R284: infer dependence of noise from paired observations"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -283,7 +283,8 @@
     "A single choice attained R278 peak TV and transferred positively to four neighboring rates.",
     "Learned routing gained .000955 signed separation with 65536 full groups per law.",
     "Frozen routing helped at .35 but hurt at .75 where decoder mismatch dominated.",
-    "Unlabeled decoder adaptation gained .004485 at .75 but differed little from adapted fixed."
+    "Unlabeled decoder adaptation gained .004485 at .75 but differed little from adapted fixed.",
+    "Shared-mask decoder regret .000354 at .75, larger .001697 at .35 despite identical marginals."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -340,10 +341,11 @@
     "R262: two universal upgrades suffice for every design",
     "R275: conditional gain exceeds .0005 TV at .5",
     "R276: causal whole-group scheduling matches buffered at .52",
-    "R277: path scheduling beats buffered at .52"
+    "R277: path scheduling beats buffered at .52",
+    "R283: shared mask regret exceeds .0005 at .75"
   ],
   "unresolved_questions": [
-    "R283: test shared replacement masks with identical single-path laws"
+    "R284: infer dependence of noise from paired observations"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -364,7 +366,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R283: test shared replacement masks with identical single-path laws"
+    "R284: infer dependence of noise from paired observations"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -644,7 +646,8 @@
     "experiments/R279/report.md",
     "experiments/R280/report.md",
     "experiments/R281/report.md",
-    "experiments/R282/report.md"
+    "experiments/R282/report.md",
+    "experiments/R283/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -924,7 +927,8 @@
     "cd experiments/R279 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R280 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R281 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R282 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R282 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R283 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
