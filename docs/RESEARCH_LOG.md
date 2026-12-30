@@ -434,3 +434,5 @@ R77 motivates using the observations within the label-generation process while m
 [R250](../experiments/R250/report.md) At matched one-step persistence, heterogeneity .9 reduced accuracy to .56718 and h=1 to chance.
 
 [R251](../experiments/R251/report.md) Spacing by 64 recovered .79659 at h=.9 while full collapse stayed at chance.
+
+[R252](../experiments/R252/report.md) All paths through four states agree, yet distant equality probabilities differ by approximately 5/64.
