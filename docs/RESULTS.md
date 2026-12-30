@@ -246,3 +246,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R152](../experiments/R152/report.md) Persistent permutations: center recovery .861 at 64, MSE gain .001007 vs invariant uncertain at .001 margin.
 
 [R153](../experiments/R153/report.md) Same-world center accuracy .849 local vs .332 global. Adaptive alignment hurts global risk despite exchangeability.
+
+[R154](../experiments/R154/report.md) Matched decisions: same-block reuse raises global MSE .00621 and lowers local MSE .00407.

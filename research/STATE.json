@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R153",
+  "last_completed_experiment": "R154",
   "current_hypotheses": [
-    "R154: isolate selection distortion with independent matched diagnostics"
+    "R155: marginalize permutations without extra observations"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -154,7 +154,8 @@
     "Reusing deployment views beat equal blending by .0000991 on average but hurt aligned sensing.",
     "Short fitted blend vs raw reuse uncertain. Gains reversed at about 65% scrambled inputs.",
     "Persistent permutations: center recovery .861 at 64, MSE gain .001007 vs invariant uncertain at .001 margin.",
-    "Same-world center accuracy .849 local vs .332 global. Adaptive alignment hurts global risk despite exchangeability."
+    "Same-world center accuracy .849 local vs .332 global. Adaptive alignment hurts global risk despite exchangeability.",
+    "Matched decisions: same-block reuse raises global MSE .00621 and lowers local MSE .00407."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -188,7 +189,7 @@
     "R139: retaining overlap did not reduce MSE by .0002 for R137 masks."
   ],
   "unresolved_questions": [
-    "R154: isolate selection distortion with independent matched diagnostics"
+    "R155: marginalize permutations without extra observations"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -209,7 +210,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R154: isolate selection distortion with independent matched diagnostics"
+    "R155: marginalize permutations without extra observations"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -360,7 +361,8 @@
     "experiments/R150/report.md",
     "experiments/R151/report.md",
     "experiments/R152/report.md",
-    "experiments/R153/report.md"
+    "experiments/R153/report.md",
+    "experiments/R154/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -511,7 +513,8 @@
     "cd experiments/R150 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R151 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R152 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R153 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R153 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R154 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
