@@ -818,3 +818,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R438](../experiments/R438/report.md) Pooled displacement ambiguity floor .086705 for fixed start, row MAE .014501 at 256 per state.
 
 [R439](../experiments/R439/report.md) Opposite-state grouping won every search and beat separate rows even under adjacent symmetry at 16 probes.
+
+[R440](../experiments/R440/report.md) Frozen grouping won at 16 and lost at 1024 on adjacent laws, population MAE .016544 concentrated at phase one.
