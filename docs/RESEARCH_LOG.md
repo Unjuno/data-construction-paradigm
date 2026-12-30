@@ -286,3 +286,5 @@ R77 motivates using the observations within the label-generation process while m
 [R176](../experiments/R176/report.md) Two-moment ranking AUC 1 on persistence vs 25% law corruption, 32 paired wins; no threshold tested.
 
 [R177](../experiments/R177/report.md) Frozen two-moment fallback gains .007392 at .25 corruption, no observed persistence cost, misses .40.
+
+[R178](../experiments/R178/report.md) Size 8 correction removes 30/32 false stops, gains .001298 but costs .000157 at .40 flips.
