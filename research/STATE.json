@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R450",
+  "last_completed_experiment": "R451",
   "current_hypotheses": [
-    "R451: Learn from two- and three-step endpoints without supplied candidate laws."
+    "R452: Estimate magnitude from even probes and orientation from odd probes."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -451,7 +451,8 @@
     "Graded assignment lost .000085 to exact matched-frequency reassignment while extreme gained descriptively.",
     "Across 16 fits graded MAE improved .000408 but case targeting weakened .000323. Fixed half remained best on average.",
     "Directional features improved targeting by .000151 but did not establish superiority to fixed half.",
-    "Even active probes had global MAE floor .065675 despite zero active eight-step separation, mixed probes saved .062421."
+    "Even active probes had global MAE floor .065675 despite zero active eight-step separation, mixed probes saved .062421.",
+    "Two- and three-step ratio at 512 paths beat the even-only floor by .024854 but lost to naive at 32 and 128."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -544,7 +545,7 @@
     "R447: graded choice did worse than matched-frequency reassignment on new targets."
   ],
   "unresolved_questions": [
-    "R451: Learn from two- and three-step endpoints without supplied candidate laws."
+    "R452: Estimate magnitude from even probes and orientation from odd probes."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -573,7 +574,7 @@
     "R438\u2013442: fixed four-state return, controlled row access and three balanced partitions. Strong contrasts and exact within-group symmetry favor regrouping."
   ],
   "next_experiments": [
-    "R451: Learn from two- and three-step endpoints without supplied candidate laws."
+    "R452: Estimate magnitude from even probes and orientation from odd probes."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -1021,7 +1022,8 @@
     "experiments/R447/report.md",
     "experiments/R448/report.md",
     "experiments/R449/report.md",
-    "experiments/R450/report.md"
+    "experiments/R450/report.md",
+    "experiments/R451/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1469,7 +1471,8 @@
     "cd experiments/R447 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R448 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R449 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R450 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R450 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R451 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

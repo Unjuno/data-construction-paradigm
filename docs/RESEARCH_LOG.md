@@ -835,3 +835,5 @@ The sensor decision moved from choosing among supplied endpoints to estimating u
 [R449](../experiments/R449/report.md) Directional features improved targeting by .000151 but did not establish superiority to fixed half.
 
 [R450](../experiments/R450/report.md) Even active probes had global MAE floor .065675 despite zero active eight-step separation, mixed probes saved .062421.
+
+[R451](../experiments/R451/report.md) Two- and three-step ratio at 512 paths beat the even-only floor by .024854 but lost to naive at 32 and 128.
