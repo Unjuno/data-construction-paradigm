@@ -722,3 +722,5 @@ R77 motivates using the observations within the label-generation process while m
 [R394](../experiments/R394/report.md) R394: Exact onset 1/25 for both codes, rejecting the below-1/32 hypothesis.
 
 [R395](../experiments/R395/report.md) R395: Variance shrinkage gained .006044 vs raw but lost .001287 vs fixed 75% averaging.
+
+[R396](../experiments/R396/report.md) R396: Adaptive MSE .001021 vs fixed .004929 despite worse mean action regret.

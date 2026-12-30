@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R395",
+  "last_completed_experiment": "R396",
   "current_hypotheses": [
-    "R396: Audit reward vector error versus decision regret."
+    "R397: Train averaging-strength choice on independent source scan rewards."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -396,7 +396,8 @@
     "R392: Raw tie resolution lowered 1/16 risk from .035926 to .015340, orbit-only .015346.",
     "R393: Population phase optimization still loses 225/524288 at 1/16 mixture when fully averaged shape is required.",
     "R394: Exact onset 1/25 for both codes, rejecting the below-1/32 hypothesis.",
-    "R395: Variance shrinkage gained .006044 vs raw but lost .001287 vs fixed 75% averaging."
+    "R395: Variance shrinkage gained .006044 vs raw but lost .001287 vs fixed 75% averaging.",
+    "R396: Adaptive MSE .001021 vs fixed .004929 despite worse mean action regret."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -481,7 +482,7 @@
     "R395: Variance-adaptive shrinkage beats fixed averaging by .001."
   ],
   "unresolved_questions": [
-    "R396: Audit reward vector error versus decision regret."
+    "R397: Train averaging-strength choice on independent source scan rewards."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -505,7 +506,7 @@
     "R367\u2013371: Exact conditional two-panel ring, known wide state, known law. Symbol counts refer to transmission after observation."
   ],
   "next_experiments": [
-    "R396: Audit reward vector error versus decision regret."
+    "R397: Train averaging-strength choice on independent source scan rewards."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -898,7 +899,8 @@
     "experiments/R392/report.md",
     "experiments/R393/report.md",
     "experiments/R394/report.md",
-    "experiments/R395/report.md"
+    "experiments/R395/report.md",
+    "experiments/R396/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1291,7 +1293,8 @@
     "cd experiments/R392 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R393 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R394 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R395 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R395 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R396 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
