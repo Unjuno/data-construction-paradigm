@@ -548,3 +548,5 @@ R77 motivates using the observations within the label-generation process while m
 [R307](../experiments/R307/report.md) Spectral ordering matched known-order placement within .005 while dropping .175 percent of informative rows.
 
 [R308](../experiments/R308/report.md) Centering gain at 1 percent spurious detections was uncertain and reversed at 5 percent.
+
+[R309](../experiments/R309/report.md) Threshold gain .00467 below criterion; pair-greedy on noisy panels unexpectedly reached .05175.

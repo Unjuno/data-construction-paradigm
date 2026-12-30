@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R308",
+  "last_completed_experiment": "R309",
   "current_hypotheses": [
-    "R309: remove clean panel privilege under independent spurious changes"
+    "R310: test intentional training noise on matched panels"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -309,7 +309,8 @@
     "Two population minimizers had identical intermediate MAE .052436 across all 735471 candidate schedules.",
     "Exact local optimization gained .01347 intermediate MAE and selected population optima on 128/128 seeds.",
     "Spectral ordering matched known-order placement within .005 while dropping .175 percent of informative rows.",
-    "Centering gain at 1 percent spurious detections was uncertain and reversed at 5 percent."
+    "Centering gain at 1 percent spurious detections was uncertain and reversed at 5 percent.",
+    "Threshold gain .00467 below criterion; pair-greedy on noisy panels unexpectedly reached .05175."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -370,10 +371,11 @@
     "R283: shared mask regret exceeds .0005 at .75",
     "R286: mean fraction gain exceeds .08",
     "R292: continuous 4+7 slope MAE below .05",
-    "R301: greedy placement within .01 of first eight"
+    "R301: greedy placement within .01 of first eight",
+    "R309: threshold improves window arm by over .01"
   ],
   "unresolved_questions": [
-    "R309: remove clean panel privilege under independent spurious changes"
+    "R310: test intentional training noise on matched panels"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -394,7 +396,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R309: remove clean panel privilege under independent spurious changes"
+    "R310: test intentional training noise on matched panels"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -700,7 +702,8 @@
     "experiments/R305/report.md",
     "experiments/R306/report.md",
     "experiments/R307/report.md",
-    "experiments/R308/report.md"
+    "experiments/R308/report.md",
+    "experiments/R309/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1006,7 +1009,8 @@
     "cd experiments/R305 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R306 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R307 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R308 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R308 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R309 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
