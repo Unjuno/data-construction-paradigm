@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R158",
+  "last_completed_experiment": "R159",
   "current_hypotheses": [
-    "R159: separate observation shift from target shift"
+    "R160: bound law ambiguity from raw views"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -159,7 +159,8 @@
     "Weighted inverse ensemble beats hard on average, gain vs invariant uncertain at .001 margin.",
     "Mixture improves pooled risk .000384 but misses .0005 margin and harms local worlds.",
     "Fresh models confirm local harm .000830 and global gain .001554 from mixture.",
-    "Global mixture gain at .3 confirmed, equal better still. Local .9 mixture MSE .155213."
+    "Global mixture gain at .3 confirmed, equal better still. Local .9 mixture MSE .155213.",
+    "Target dominance rejected. Observation-only MSE .078824 vs target-only .067163, combined .155335."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -191,10 +192,11 @@
     "R129: affine extrapolation failed at unseen persistence .3.",
     "R137: returning the excluded bit did not improve by .0005.",
     "R139: retaining overlap did not reduce MSE by .0002 for R137 masks.",
-    "R156: gain above .0005 over single likelihood"
+    "R156: gain above .0005 over single likelihood",
+    "R159: target shift dominates observation shift by .02"
   ],
   "unresolved_questions": [
-    "R159: separate observation shift from target shift"
+    "R160: bound law ambiguity from raw views"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -215,7 +217,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R159: separate observation shift from target shift"
+    "R160: bound law ambiguity from raw views"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -371,7 +373,8 @@
     "experiments/R155/report.md",
     "experiments/R156/report.md",
     "experiments/R157/report.md",
-    "experiments/R158/report.md"
+    "experiments/R158/report.md",
+    "experiments/R159/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -527,7 +530,8 @@
     "cd experiments/R155 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R156 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R157 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R158 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R158 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R159 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

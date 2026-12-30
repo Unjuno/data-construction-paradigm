@@ -256,3 +256,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R157](../experiments/R157/report.md) Fresh models confirm local harm .000830 and global gain .001554 from mixture.
 
 [R158](../experiments/R158/report.md) Global mixture gain at .3 confirmed, equal better still. Local .9 mixture MSE .155213.
+
+[R159](../experiments/R159/report.md) Target dominance rejected. Observation-only MSE .078824 vs target-only .067163, combined .155335.
