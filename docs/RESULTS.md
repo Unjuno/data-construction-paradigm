@@ -822,3 +822,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R440](../experiments/R440/report.md) Frozen grouping won at 16 and lost at 1024 on adjacent laws, population MAE .016544 concentrated at phase one.
 
 [R441](../experiments/R441/report.md) Unlabeled regrouping beat frozen and separate rows at 256, factorized pooling helped when rates were shared.
+
+[R442](../experiments/R442/report.md) Crossed mechanisms favored separate group discovery by .005017 over rows and .116670 over joint pooling at 256.

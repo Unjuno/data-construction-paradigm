@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R441",
+  "last_completed_experiment": "R442",
   "current_hypotheses": [
-    "R442: Learn separate partitions for activation rates and jump identities."
+    "R443: Test departures from exact group symmetry and adaptive pooling."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -442,7 +442,8 @@
     "Pooled displacement ambiguity floor .086705 for fixed start, row MAE .014501 at 256 per state.",
     "Opposite-state grouping won every search and beat separate rows even under adjacent symmetry at 16 probes.",
     "Frozen grouping won at 16 and lost at 1024 on adjacent laws, population MAE .016544 concentrated at phase one.",
-    "Unlabeled regrouping beat frozen and separate rows at 256, factorized pooling helped when rates were shared."
+    "Unlabeled regrouping beat frozen and separate rows at 256, factorized pooling helped when rates were shared.",
+    "Crossed mechanisms favored separate group discovery by .005017 over rows and .116670 over joint pooling at 256."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -533,7 +534,7 @@
     "R439: adjacent symmetry did not make transferred grouping worse than separate rows at 16 probes."
   ],
   "unresolved_questions": [
-    "R442: Learn separate partitions for activation rates and jump identities."
+    "R443: Test departures from exact group symmetry and adaptive pooling."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -558,10 +559,11 @@
     "R390\u2013402: Simulated query distributions, known cyclic candidate family and fixed source constraints. Selector improvements depend on mixture prevalence and compute.",
     "R409\u2013428: supplied clocks and typically supplied endpoint candidates. One-bit schedules assume synchronized access and uncharged configuration.",
     "R429\u2013437: controlled active probes, four-state symmetric transition family, stationary target rates and analytic matrix composition. 2^32 denotes a specified horizon, not a complexity lower bound.",
-    "R433\u2013437: searches see full calibration events and accelerated short trajectories. Nominal event matching excludes reset, candidate scoring and discarded vectorized draws."
+    "R433\u2013437: searches see full calibration events and accelerated short trajectories. Nominal event matching excludes reset, candidate scoring and discarded vectorized draws.",
+    "R438\u2013442: fixed four-state return, controlled row access and three balanced partitions. Strong contrasts and exact within-group symmetry favor regrouping."
   ],
   "next_experiments": [
-    "R442: Learn separate partitions for activation rates and jump identities."
+    "R443: Test departures from exact group symmetry and adaptive pooling."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -1000,7 +1002,8 @@
     "experiments/R438/report.md",
     "experiments/R439/report.md",
     "experiments/R440/report.md",
-    "experiments/R441/report.md"
+    "experiments/R441/report.md",
+    "experiments/R442/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1439,7 +1442,8 @@
     "cd experiments/R438 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R439 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R440 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R441 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R441 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R442 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
