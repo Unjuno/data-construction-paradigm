@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R190",
+  "last_completed_experiment": "R191",
   "current_hypotheses": [
-    "R191: preserve observation identity vs random partition"
+    "R192: isolate role dependence by swap averaging"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -191,7 +191,8 @@
     "Fresh 192 seeds confirm .04574 gain vs equal and .01497 vs ignoring at spacing three.",
     "Identifying the clock does not improve prediction over fixed five, MSE excess .000759.",
     "Four unknown views beat learned two-plus-two routing by .002417. Added reads help even without refitting.",
-    "Pooling references beats routing by .001088, disjoint better than shared, fixed four best pooled."
+    "Pooling references beats routing by .001088, disjoint better than shared, fixed four best pooled.",
+    "True roles worse than random partition by .001179 and pooled by .002614."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -227,10 +228,11 @@
     "R159: target shift dominates observation shift by .02",
     "R167: own equality beats midpoint by .0005",
     "R182: subtraction of spacing-one equality rescues spacing three",
-    "R188: clock identification improves prediction over fixed five"
+    "R188: clock identification improves prediction over fixed five",
+    "R191: explicit identity improves over random partition by .0005"
   ],
   "unresolved_questions": [
-    "R191: preserve observation identity vs random partition"
+    "R192: isolate role dependence by swap averaging"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -251,7 +253,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R191: preserve observation identity vs random partition"
+    "R192: isolate role dependence by swap averaging"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -439,7 +441,8 @@
     "experiments/R187/report.md",
     "experiments/R188/report.md",
     "experiments/R189/report.md",
-    "experiments/R190/report.md"
+    "experiments/R190/report.md",
+    "experiments/R191/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -627,7 +630,8 @@
     "cd experiments/R187 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R188 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R189 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R190 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R190 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R191 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
