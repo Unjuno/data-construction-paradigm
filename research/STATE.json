@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R331",
+  "last_completed_experiment": "R332",
   "current_hypotheses": [
-    "R332: Break adjacent-pair structure during deployment."
+    "R333: Transfer through a held-out pooled calibration sensor."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -332,7 +332,8 @@
     "Source-only learned ranking gained .002669 vs span across disjoint target supports and shifts.",
     "R329: Three-panel routing closed only 4.75% of the learned advantage in replay.",
     "R330: Independent conditional ranking reduced MAE by .011761 vs marginal and .002645 vs threshold two.",
-    "R331: Within-geometry exchange retained 36.27% of the global penalty."
+    "R331: Within-geometry exchange retained 36.27% of the global penalty.",
+    "R332: At spacing three learned ranking beat threshold two by .004548 but oracle regret rose to .009481."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -402,7 +403,7 @@
     "R331: Within-geometry exchange retains half the penalty."
   ],
   "unresolved_questions": [
-    "R332: Break adjacent-pair structure during deployment."
+    "R333: Transfer through a held-out pooled calibration sensor."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -423,7 +424,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R332: Break adjacent-pair structure during deployment."
+    "R333: Transfer through a held-out pooled calibration sensor."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -752,7 +753,8 @@
     "experiments/R328/report.md",
     "experiments/R329/report.md",
     "experiments/R330/report.md",
-    "experiments/R331/report.md"
+    "experiments/R331/report.md",
+    "experiments/R332/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1081,7 +1083,8 @@
     "cd experiments/R328 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R329 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R330 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R331 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R331 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R332 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

@@ -602,3 +602,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R330](../experiments/R330/report.md) R330: Independent conditional ranking reduced MAE by .011761 vs marginal and .002645 vs threshold two.
 
 [R331](../experiments/R331/report.md) R331: Within-geometry exchange retained 36.27% of the global penalty.
+
+[R332](../experiments/R332/report.md) R332: At spacing three learned ranking beat threshold two by .004548 but oracle regret rose to .009481.
