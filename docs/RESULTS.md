@@ -624,3 +624,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R341](../experiments/R341/report.md) R341: Independent MAE advantage .000648 for empty versus peak cut on equivalent rotation orbits.
 
 [R342](../experiments/R342/report.md) R342: Fine cut gap .12880 vs pooled .18138. Interaction uncertain at .05 criterion.
+
+[R343](../experiments/R343/report.md) R343: Duplicated pooled accuracy .83073 beat fine .80642 and equivalent single-site .81200.

@@ -1,0 +1,5 @@
+## R343 — PASS
+Cloud CPU NumPy SciPy scikit-learn, three workers. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+On 16 independent fits fine accuracy .806424, duplicated OR .830729, single-site OR .812004. Gains .024306 [.015224,.033387] and .018725 [.011725,.025726] with Bonferroni intervals. Left and right probabilities matched exactly. No ties (first class −1 on ties). All expansions pooled back exactly. At gap 12 duplicate minus fine was −.00260 and at 16 zero, descriptive counterexamples to uniform improvement.
+
+Each fit used 1966080 source readings, with reflected labels derived from simulation. Deployment 1920 readings per base cell shared by all reconstructions, 960 vs 480 transmitted bits. Summed worker seconds 27.82 source creation and fitting, 8.68 expansion checks, transformation and inference excluding target simulation. No query costs here. Reduced resolution helps this frozen classifier on average. Duplicate vs single-site reveals a separate effect of equivalent encodings. Neither adds information. No conclusion yet on whether improved orientation helps the endpoint under the same ranker.
