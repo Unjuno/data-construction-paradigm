@@ -1,0 +1,6 @@
+## Source-only choice of expansion strength
+H. Selecting mass on small worlds recovers more than half the duplication loss and stays within .001 MAE of fixed unit mass.
+T. Replay R355 frozen fits, eight seeds. Generate 128 fresh L8 validation cells per fit, stream [356,seed,0], R352 odd geometry and random orientation. Apply known fixed width-six sensor to source calibrations after training. Test masses .5,1,1.5,2,3,6. Choose maximal two-hit frequency over 64 shared independent wide scans per validation cell, ties first in ascending order. Evaluate only selected mass on R355 target observations and compare stored fine, duplicate and unit. Verify identical schedules when mass matches a stored arm.
+D. Paired fit Bonferroni 97.5% t intervals for (duplicate + fine)/2 minus selected and unit minus selected. Both lower bounds above zero and −.001 respectively PASS, either upper below threshold FAIL, else UNCERTAIN.
+C. Extra supervised validation costs and explicit sensor simulation are required. Limited family already includes unit. Fitness can overfit simulator geometry.
+U. Source adaptation to known specifications, no target selection. Reused deployment data. Not unrestricted discovery.
