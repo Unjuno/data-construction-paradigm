@@ -242,3 +242,5 @@ R77 motivates using the observations within the label-generation process while m
 [R154](../experiments/R154/report.md) Matched decisions: same-block reuse raises global MSE .00621 and lowers local MSE .00407.
 
 [R155](../experiments/R155/report.md) Weighted inverse ensemble beats hard on average, gain vs invariant uncertain at .001 margin.
+
+[R156](../experiments/R156/report.md) Mixture improves pooled risk .000384 but misses .0005 margin and harms local worlds.
