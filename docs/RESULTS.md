@@ -596,3 +596,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R327](../experiments/R327/report.md) Joint noise model gained .00249 over filtering, reaching .06006 under .005 contamination.
 
 [R328](../experiments/R328/report.md) Source-only learned ranking gained .002669 vs span across disjoint target supports and shifts.
+
+[R329](../experiments/R329/report.md) R329: Three-panel routing closed only 4.75% of the learned advantage in replay.
