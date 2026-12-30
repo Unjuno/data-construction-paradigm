@@ -636,3 +636,5 @@ R77 motivates using the observations within the label-generation process while m
 [R351](../experiments/R351/report.md) R351: With query and site totals fixed, disrupting co-occurrence raised expected MAE .009528.
 
 [R352](../experiments/R352/report.md) R352: Unseen pair OR incurred .001086 MAE loss within .003 tolerance, retaining .010079 joint gain.
+
+[R353](../experiments/R353/report.md) R353: Width three already exceeded tolerance at +.007442 MAE. Width six +.026215.
