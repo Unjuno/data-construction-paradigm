@@ -394,3 +394,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R226](../experiments/R226/report.md) Source-only staged gain .001617 uncertain, mean accuracy .50517.
 
 [R227](../experiments/R227/report.md) Staged exact source decision loses .006677 vs informed, .011453 at .85.
+
+[R228](../experiments/R228/report.md) Source likelihood mixture gains .005703 at .85 but costs .001286 at .60.

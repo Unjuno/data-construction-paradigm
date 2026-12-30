@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R227",
+  "last_completed_experiment": "R228",
   "current_hypotheses": [
-    "R228: mix source likelihoods without changing the sensor"
+    "R229: test finite source curriculum at matched labels"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -228,7 +228,8 @@
     "Eight views on 64 vs three on 128 uncertain at wall ratio .936. Exact count workloads unequal.",
     "Staging gains .003515 over direct eight at matched states but uses 2.68x wall time. Advantage vs direct three uncertain.",
     "Source-only staged gain .001617 uncertain, mean accuracy .50517.",
-    "Staged exact source decision loses .006677 vs informed, .011453 at .85."
+    "Staged exact source decision loses .006677 vs informed, .011453 at .85.",
+    "Source likelihood mixture gains .005703 at .85 but costs .001286 at .60."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -275,7 +276,7 @@
     "R221: witness reversal persists at both held-out strengths at 64 views"
   ],
   "unresolved_questions": [
-    "R228: mix source likelihoods without changing the sensor"
+    "R229: test finite source curriculum at matched labels"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -296,7 +297,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R228: mix source likelihoods without changing the sensor"
+    "R229: test finite source curriculum at matched labels"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -521,7 +522,8 @@
     "experiments/R224/report.md",
     "experiments/R225/report.md",
     "experiments/R226/report.md",
-    "experiments/R227/report.md"
+    "experiments/R227/report.md",
+    "experiments/R228/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -746,7 +748,8 @@
     "cd experiments/R224 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R225 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R226 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R227 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R227 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R228 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
