@@ -562,3 +562,5 @@ R77 motivates using the observations within the label-generation process while m
 [R314](../experiments/R314/report.md) Validation gain .00110 uncertain, selected MAE .06793 vs fixed .05969.
 
 [R315](../experiments/R315/report.md) Changing validation conventions reduced unseen intermediate MAE by .01198; changing set alone did not.
+
+[R316](../experiments/R316/report.md) Odd-all selection improved interior performance but increased external MAE by .006248.

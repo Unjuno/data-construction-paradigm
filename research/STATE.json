@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R315",
+  "last_completed_experiment": "R316",
   "current_hypotheses": [
-    "R316: test interpolation-tuned selection on extrapolation"
+    "R317: calibrate local translation from independent unlabeled panels"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -316,7 +316,8 @@
     "Separated geometry reduced extension gain to .002385, below .005 despite identical passive laws.",
     "Mixed placement reduced mean unseen risk to .05930 vs .08143/.06350 over 33 held-out layouts.",
     "Validation gain .00110 uncertain, selected MAE .06793 vs fixed .05969.",
-    "Changing validation conventions reduced unseen intermediate MAE by .01198; changing set alone did not."
+    "Changing validation conventions reduced unseen intermediate MAE by .01198; changing set alone did not.",
+    "Odd-all selection improved interior performance but increased external MAE by .006248."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -382,7 +383,7 @@
     "R312: separated geometry extension gain exceeds .005"
   ],
   "unresolved_questions": [
-    "R316: test interpolation-tuned selection on extrapolation"
+    "R317: calibrate local translation from independent unlabeled panels"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -403,7 +404,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R316: test interpolation-tuned selection on extrapolation"
+    "R317: calibrate local translation from independent unlabeled panels"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -716,7 +717,8 @@
     "experiments/R312/report.md",
     "experiments/R313/report.md",
     "experiments/R314/report.md",
-    "experiments/R315/report.md"
+    "experiments/R315/report.md",
+    "experiments/R316/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1029,7 +1031,8 @@
     "cd experiments/R312 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R313 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R314 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R315 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R315 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R316 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
