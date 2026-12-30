@@ -780,3 +780,5 @@ R77 motivates using the observations within the label-generation process while m
 [R423](../experiments/R423/report.md) Exact four-mode risks .00486423 aligned, .00443525 orthogonal, .00455763 independent.
 
 [R424](../experiments/R424/report.md) Alignment fell to .003052 but single-panel comparison uncertain and double beat adaptive by .001186.
+
+[R425](../experiments/R425/report.md) Calibration reuse crossed over at 11.638 queries against one prespecified extra panel under stable drift.

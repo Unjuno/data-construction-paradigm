@@ -788,3 +788,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R423](../experiments/R423/report.md) Exact four-mode risks .00486423 aligned, .00443525 orthogonal, .00455763 independent.
 
 [R424](../experiments/R424/report.md) Alignment fell to .003052 but single-panel comparison uncertain and double beat adaptive by .001186.
+
+[R425](../experiments/R425/report.md) Calibration reuse crossed over at 11.638 queries against one prespecified extra panel under stable drift.
