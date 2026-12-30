@@ -520,3 +520,5 @@ R77 motivates using the observations within the label-generation process while m
 [R293](../experiments/R293/report.md) With controlled clocks and known scaling O(L²) observations suffice for fixed endpoint error and confidence.
 
 [R294](../experiments/R294/report.md) Controlled independent state readings require and suffice at order L² for worst-case .1 expected error in the R293 family.
+
+[R295](../experiments/R295/report.md) Unknown quadratic log curvature raises the minimax observation order to Theta(L^4) for this family.

@@ -1,0 +1,9 @@
+## R295 — PASS
+Cloud CPU Python mpmath and SciPy. python run.py fresh.csv then python analyze.py fresh.csv. Generation 2.957 s.
+### Lower bound
+Take L≥32, j=k−4 and a=b=0, c=±1. Change probabilities are p0 exp(±u) with p0=3·2^(−k)/4 and u=ln(2)(j/L)². As exp(u)≤2, the difference is ≤4u p0, each probability is ≥p0/2 and each complement ≥1/2. The R294 argument bounds one-step KL by 64 p0 u². Since j^4/2^j peaks at integer j=6 by successive ratios, this is at most 3 ln²(2)·6^4/(64 L^4) <32/L^4. Adaptive transcript TV is at most 4 sqrt(n)/L².
+At H=2^L the larger refresh intensity v=2^{((L−4)/L)²}, exceeds 1.69. The smaller is 1/v. Using log(1−x)≥−x/(1−x) and ≤−x, the endpoint gap exceeds .75[exp(−1/(1.69−2^−32))−exp(−1.69)]>.26. For n≤L^4/1024 the two-world risk therefore exceeds .26(1−1/8)/2>.1.
+### Upper bound
+At 4,7,10 all change probabilities exceed m=2^−13 by parameter bounds. Use R293 smoothing with t=m ln(2) e/(2L²), n per clock ≥max(1/t,2 log(6/delta)/t²). All three log2 amplitude errors are ≤e/L² with probability ≥1−delta. Project each estimate into [−4,4] containing the true values. At z=(L−4)/3 the quadratic interpolation weights are (z−1)(z−2)/2, z(2−z), z(z−1)/2. Their absolute sum is 2z²−4z+1≤L². Clip the final log amplitude to [−4,4] and apply the R293 endpoint derivative bound. With e=delta=.04 expected error is ≤.08. This proves Theta(L^4) in transition observations under the specified model.
+### Checks and limits
+Exact polynomial reproduction passed. Both one-step divergences peaked at clock 10 on the grid. At L128 the binary clock-10 risk was .16174 for 64L² steps and about 1e−8 for 64L^4 via CDF, not a simulation or guarantee for the full family. The constant in the upper bound is large. Unknown curvature alters acquisition complexity even though the endpoint function remains analytic given the rates.
