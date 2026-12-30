@@ -540,3 +540,5 @@ R77 motivates using the observations within the label-generation process while m
 [R303](../experiments/R303/report.md) Independent pair gain .01110 over restarts, equal medians but fewer severe failures.
 
 [R304](../experiments/R304/report.md) Mixed conventions improved mean unseen shift MAE by .02844 but harmed +2 and −4.
+
+[R305](../experiments/R305/report.md) Two population minimizers had identical intermediate MAE .052436 across all 735471 candidate schedules.

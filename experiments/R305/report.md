@@ -1,0 +1,4 @@
+## R305 — FAIL
+Cloud CPU NumPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Among 735471 schedules two exact source optima had the same intermediate score numerator 4774417920 and mean risk .052436, range zero. Lexicographic plan −6,−5,−2,−1,2,3,6,7 reached .059857 source MAE. Two target-optimal schedules attained .042740. Source enumeration 1.702 s, target audit 1.539 s.
+Each window with k covered sites contributes integer loss (1+15k)16^(4−k). Good starts have probability .1 and others .2/(N−8). Summing after clearing denominators permits exact ties. The first set per batch matched scalar integration. Target optimization is a diagnostic. Equal transfer here need not hold across other shifts. The four-site interaction suggests a dynamic program for empirical placement.
