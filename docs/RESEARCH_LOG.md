@@ -240,3 +240,5 @@ R77 motivates using the observations within the label-generation process while m
 [R153](../experiments/R153/report.md) Same-world center accuracy .849 local vs .332 global. Adaptive alignment hurts global risk despite exchangeability.
 
 [R154](../experiments/R154/report.md) Matched decisions: same-block reuse raises global MSE .00621 and lowers local MSE .00407.
+
+[R155](../experiments/R155/report.md) Weighted inverse ensemble beats hard on average, gain vs invariant uncertain at .001 margin.
