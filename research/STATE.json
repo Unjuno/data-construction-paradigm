@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R232",
+  "last_completed_experiment": "R233",
   "current_hypotheses": [
-    "R233: search reversal-equivariant four-symbol maps"
+    "R234: test finite transfer with derived reversal"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -233,7 +233,8 @@
     "Finite mixture gain .000899 uncertain at .85 and negative .002656 at .35.",
     "Population ridge recovers .007669 at .85, leaving .001365 to exact mixture rule.",
     "Reversal gain .001880 straddles .002 margin. Better than wrong swap, uncertain vs independent doubling.",
-    "All 64 staged maps fail deterministic single-symbol reversal, average minimum error .24362. Equality bits succeed."
+    "All 64 staged maps fail deterministic single-symbol reversal, average minimum error .24362. Equality bits succeed.",
+    "Reversal-equivariant search gained .01060 mean informed accuracy over free search."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -280,7 +281,7 @@
     "R221: witness reversal persists at both held-out strengths at 64 views"
   ],
   "unresolved_questions": [
-    "R233: search reversal-equivariant four-symbol maps"
+    "R234: test finite transfer with derived reversal"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -301,7 +302,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R233: search reversal-equivariant four-symbol maps"
+    "R234: test finite transfer with derived reversal"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -531,7 +532,8 @@
     "experiments/R229/report.md",
     "experiments/R230/report.md",
     "experiments/R231/report.md",
-    "experiments/R232/report.md"
+    "experiments/R232/report.md",
+    "experiments/R233/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -761,7 +763,8 @@
     "cd experiments/R229 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R230 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R231 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R232 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R232 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R233 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

@@ -404,3 +404,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R231](../experiments/R231/report.md) Reversal gain .001880 straddles .002 margin. Better than wrong swap, uncertain vs independent doubling.
 
 [R232](../experiments/R232/report.md) All 64 staged maps fail deterministic single-symbol reversal, average minimum error .24362. Equality bits succeed.
+
+[R233](../experiments/R233/report.md) Reversal-equivariant search gained .01060 mean informed accuracy over free search.
