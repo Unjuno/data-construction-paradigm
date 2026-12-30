@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R405",
+  "last_completed_experiment": "R406",
   "current_hypotheses": [
-    "R406: Independently confirm threshold tradeoff on paired policies."
+    "R407: Measure within-law targeting beyond abstention."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -406,7 +406,8 @@
     "R402: Four-fold validation gained .001519 vs subgroup gate, losing in three of five laws and using 11.28 vs 1.54 s for selection.",
     "R403: Independent validation gain .001312 at equal weights reversed to \u2212.001084 excluding 6:2, estimated crossing p=.09048.",
     "R404: Distance-seven validation exceeded raw by .003262 despite selecting half-turn only 8.67% of the time.",
-    "R405: Margin eight retained 66.3% of distance-eight benefit on replay but all 35 remaining distance-seven switches harmed."
+    "R405: Margin eight retained 66.3% of distance-eight benefit on replay but all 35 remaining distance-seven switches harmed.",
+    "R406: Margin replicated, but all 25 distance-seven switches harmed. Distance-eight retained 63.2% gain."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -493,7 +494,7 @@
     "R404: R402 transfer to distance seven stays within .002 of raw."
   ],
   "unresolved_questions": [
-    "R406: Independently confirm threshold tradeoff on paired policies."
+    "R407: Measure within-law targeting beyond abstention."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -518,7 +519,7 @@
     "R390\u2013402: Simulated query distributions, known cyclic candidate family and fixed source constraints. Selector improvements depend on mixture prevalence and compute."
   ],
   "next_experiments": [
-    "R406: Independently confirm threshold tradeoff on paired policies."
+    "R407: Measure within-law targeting beyond abstention."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -921,7 +922,8 @@
     "experiments/R402/report.md",
     "experiments/R403/report.md",
     "experiments/R404/report.md",
-    "experiments/R405/report.md"
+    "experiments/R405/report.md",
+    "experiments/R406/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1324,7 +1326,8 @@
     "cd experiments/R402 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R403 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R404 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R405 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R405 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R406 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

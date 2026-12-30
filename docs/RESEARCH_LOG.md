@@ -742,3 +742,5 @@ R77 motivates using the observations within the label-generation process while m
 [R404](../experiments/R404/report.md) R404: Distance-seven validation exceeded raw by .003262 despite selecting half-turn only 8.67% of the time.
 
 [R405](../experiments/R405/report.md) R405: Margin eight retained 66.3% of distance-eight benefit on replay but all 35 remaining distance-seven switches harmed.
+
+[R406](../experiments/R406/report.md) R406: Margin replicated, but all 25 distance-seven switches harmed. Distance-eight retained 63.2% gain.
