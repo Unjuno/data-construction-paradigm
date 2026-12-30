@@ -312,3 +312,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R185](../experiments/R185/report.md) Extra read with equal averaging reduces marginal variance but raises contrast variance and costs 7.03 accuracy points.
 
 [R186](../experiments/R186/report.md) Learned extra weights near .18 at spacing three, gain .03516 vs equal uncertain at .02 margin.
+
+[R187](../experiments/R187/report.md) Fresh 192 seeds confirm .04574 gain vs equal and .01497 vs ignoring at spacing three.
