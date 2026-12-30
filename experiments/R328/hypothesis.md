@@ -1,0 +1,6 @@
+## Learned ranking without a supplied likelihood
+H. A learned ranking of five R321 schedules beats span routing by >.002 under .005 calibration corruption.
+T. 16 independent fits, seeds 328000–328015. Each fit generates 1024 L8 training cells with odd gaps 3,5,...,21 and odd shifts −5,...,13. Each cell has 16 noisy R319 panels and 64 independent clean wide training queries. Regress two-hit frequency for each candidate using ExtraTrees (48 trees, min leaf 12, fixed seed) on candidate indicator and label-free features of counts, panel spans, site frequencies on the proposed probes and training-panel hit multiplicities. No supplied simulator probabilities, gap, shift, width labels or target fitting. Freeze before L12 audit on R323 even gaps and shifts, four independent cells per combination per fit. Compare span, empirical hit ranking, dominant and best of five. Record setup, training and inference costs.
+D. Seed t 95% interval on span minus learned MAE wholly above .002 PASS, below FAIL else UNCERTAIN.
+C. Candidate headroom may be small. Source supervision and hand-crafted features confer prior information. Empirical ranking can reuse panels with selection bias.
+U. Source-only simulator labels. 1920 deployment calibration readings, 16 per query. Both support and shift values disjoint.
