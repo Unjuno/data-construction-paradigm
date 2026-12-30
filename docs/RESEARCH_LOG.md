@@ -586,3 +586,5 @@ R77 motivates using the observations within the label-generation process while m
 [R326](../experiments/R326/report.md) At .001 contamination strict fallback .50050 uncertain, filtering limited query error to .06002.
 
 [R327](../experiments/R327/report.md) Joint noise model gained .00249 over filtering, reaching .06006 under .005 contamination.
+
+[R328](../experiments/R328/report.md) Source-only learned ranking gained .002669 vs span across disjoint target supports and shifts.
