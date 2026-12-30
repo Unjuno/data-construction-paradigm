@@ -366,3 +366,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R212](../experiments/R212/report.md) 16 directions recover 29/32 reversals vs 22/32, downstream gain .01937 uncertain at .015.
 
 [R213](../experiments/R213/report.md) Source-only automatic codes classify shifted clocks at .59256 and .56958, both above .55.
+
+[R214](../experiments/R214/report.md) Strength shift .60 to .75 widens automatic transfer gap .07050 at L32 and 256 views.

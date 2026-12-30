@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R213",
+  "last_completed_experiment": "R214",
   "current_hypotheses": [
-    "R214: attribute the informed gap to strength, scale and count"
+    "R215: diversify training strengths at fixed exposure"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -214,7 +214,8 @@
     "Reversal recovered 41/64 at 4096 worlds, all errors identity, below .8 criterion.",
     "Nonlinear signatures recover reversal and identity 96/96 each vs 70/96, at much higher computational cost.",
     "16 directions recover 29/32 reversals vs 22/32, downstream gain .01937 uncertain at .015.",
-    "Source-only automatic codes classify shifted clocks at .59256 and .56958, both above .55."
+    "Source-only automatic codes classify shifted clocks at .59256 and .56958, both above .55.",
+    "Strength shift .60 to .75 widens automatic transfer gap .07050 at L32 and 256 views."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -258,7 +259,7 @@
     "R210: recovery probability above .8 from empirical pair matrices"
   ],
   "unresolved_questions": [
-    "R214: attribute the informed gap to strength, scale and count"
+    "R215: diversify training strengths at fixed exposure"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -279,7 +280,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R214: attribute the informed gap to strength, scale and count"
+    "R215: diversify training strengths at fixed exposure"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -490,7 +491,8 @@
     "experiments/R210/report.md",
     "experiments/R211/report.md",
     "experiments/R212/report.md",
-    "experiments/R213/report.md"
+    "experiments/R213/report.md",
+    "experiments/R214/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -701,7 +703,8 @@
     "cd experiments/R210 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R211 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R212 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R213 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R213 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R214 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
