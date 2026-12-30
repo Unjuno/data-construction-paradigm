@@ -1,0 +1,5 @@
+## R347 — UNCERTAIN
+Cloud CPU NumPy SciPy scikit-learn, three workers. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Direction MAE .067527, utility .067093, shuffled .069420, balanced .069257. Difference .000434 [.000256,.000611] excludes zero but crosses .0003. Direction agreement .88542 versus utility .74487, difference .14054 [.11977,.16131]. Bonferroni intervals. Joint margin uncertain. At gap 8 descriptive difference −.000036, counterexample to uniform sample gain.
+
+Each fit averaged 4510272 source ranker readings and 1966080 shared pooled-panel readings. Utility required another 1200000 query readings on average. Totals 77.70 worker seconds ranker, 40.00 source preparation, 28.90 fitting three policies and 15.47 deployment excluding scoring. Same inputs, trees, seed and deployment costs (1920 calibration and 16 clean query readings). Orientation labels were simulator signs. Extra source readings remain a cost confound. Test if far fewer utility labels suffice, holding underlying draws fixed. No inference about discovery of the reward or new sensor mechanisms.

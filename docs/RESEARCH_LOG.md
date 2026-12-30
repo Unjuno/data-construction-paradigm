@@ -624,3 +624,5 @@ R77 motivates using the observations within the label-generation process while m
 [R345](../experiments/R345/report.md) R345: Perfect direction with fixed side convention captured 41.34% of oracle headroom.
 
 [R346](../experiments/R346/report.md) R346: Utility learning gained .000702 in MAE despite lower direction agreement on reused cells.
+
+[R347](../experiments/R347/report.md) R347: Matched utility advantage .000434 [.000256,.000611] with .14054 less orientation agreement. Joint margin uncertain.

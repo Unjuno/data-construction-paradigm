@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R346",
+  "last_completed_experiment": "R347",
   "current_hypotheses": [
-    "R347: Match features, source observations and capacity across supervision objectives."
+    "R348: Quantify query supervision cost via nested source budgets."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -347,7 +347,8 @@
     "R343: Duplicated pooled accuracy .83073 beat fine .80642 and equivalent single-site .81200.",
     "R344: Direction gains did not establish endpoint gains. Of 633 corrections vs fine, 442 tied and 75 worsened risk.",
     "R345: Perfect direction with fixed side convention captured 41.34% of oracle headroom.",
-    "R346: Utility learning gained .000702 in MAE despite lower direction agreement on reused cells."
+    "R346: Utility learning gained .000702 in MAE despite lower direction agreement on reused cells.",
+    "R347: Matched utility advantage .000434 [.000256,.000611] with .14054 less orientation agreement. Joint margin uncertain."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -419,7 +420,7 @@
     "R345: Fixed perfect-direction mapping captures half of local oracle headroom."
   ],
   "unresolved_questions": [
-    "R347: Match features, source observations and capacity across supervision objectives."
+    "R348: Quantify query supervision cost via nested source budgets."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -441,7 +442,7 @@
     "R328\u2013333: Controlled access and clean queries, supplied decoder and five layout families. Source uses simulated hit labels. No general complexity result."
   ],
   "next_experiments": [
-    "R347: Match features, source observations and capacity across supervision objectives."
+    "R348: Quantify query supervision cost via nested source budgets."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -785,7 +786,8 @@
     "experiments/R343/report.md",
     "experiments/R344/report.md",
     "experiments/R345/report.md",
-    "experiments/R346/report.md"
+    "experiments/R346/report.md",
+    "experiments/R347/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1129,7 +1131,8 @@
     "cd experiments/R343 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R344 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R345 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R346 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R346 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R347 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
