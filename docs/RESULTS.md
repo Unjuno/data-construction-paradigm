@@ -318,3 +318,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R188](../experiments/R188/report.md) Identifying the clock does not improve prediction over fixed five, MSE excess .000759.
 
 [R189](../experiments/R189/report.md) Four unknown views beat learned two-plus-two routing by .002417. Added reads help even without refitting.
+
+[R190](../experiments/R190/report.md) Pooling references beats routing by .001088, disjoint better than shared, fixed four best pooled.
