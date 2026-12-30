@@ -1,0 +1,3 @@
+## R368 — PASS
+Cloud CPU Python NumPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. Same R367 calibration table and all 1820 layouts. Exact binomial tails reproduced every two-hit action and posterior optimum. Four-hit counts matched complete support coincidences.
+Full minus histogram success was 675/32768, 0, 10125/1048576 and 151875/33554432 for thresholds 1 through 4. Only threshold two had common maximizers. Calibration information is identical across these tasks. Changing the utility changes whether losing associations matters. These are success probabilities for the conditional toy process, not long-horizon error improvements. Test if a compact task-independent code can retain every value.

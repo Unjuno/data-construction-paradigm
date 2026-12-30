@@ -666,3 +666,5 @@ R77 motivates using the observations within the label-generation process while m
 [R366](../experiments/R366/report.md) R366: Windows produced more multi-hit panels but failed the .002 gain criterion against masks with matched exposure.
 
 [R367](../experiments/R367/report.md) R367: Exact Bayes error rose from 1/18 to 25/192 yet optimal two-hit success stayed 225/512.
+
+[R368](../experiments/R368/report.md) R368: Exact association advantage positive at thresholds one, three, four but zero at two.
