@@ -622,3 +622,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R340](../experiments/R340/report.md) R340: Empty cut improved over peak by .000627 but the .0005 margin remains uncertain.
 
 [R341](../experiments/R341/report.md) R341: Independent MAE advantage .000648 for empty versus peak cut on equivalent rotation orbits.
+
+[R342](../experiments/R342/report.md) R342: Fine cut gap .12880 vs pooled .18138. Interaction uncertain at .05 criterion.

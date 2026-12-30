@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R341",
+  "last_completed_experiment": "R342",
   "current_hypotheses": [
-    "R342: Does pooling amplify the cut effect?"
+    "R343: Independent pooling and expansion controls for orientation accuracy."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -342,7 +342,8 @@
     "R338: Centering reduced MAE by .000804 and coordinate flip rate by .21520 on independent deployments.",
     "R339: Zero shift mismatches but peak cut raised MAE .000764, uncertain against .0005 margin.",
     "R340: Empty cut improved over peak by .000627 but the .0005 margin remains uncertain.",
-    "R341: Independent MAE advantage .000648 for empty versus peak cut on equivalent rotation orbits."
+    "R341: Independent MAE advantage .000648 for empty versus peak cut on equivalent rotation orbits.",
+    "R342: Fine cut gap .12880 vs pooled .18138. Interaction uncertain at .05 criterion."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -413,7 +414,7 @@
     "R333: Duplicate reconstruction penalty exceeds .001."
   ],
   "unresolved_questions": [
-    "R342: Does pooling amplify the cut effect?"
+    "R343: Independent pooling and expansion controls for orientation accuracy."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -435,7 +436,7 @@
     "R328\u2013333: Controlled access and clean queries, supplied decoder and five layout families. Source uses simulated hit labels. No general complexity result."
   ],
   "next_experiments": [
-    "R342: Does pooling amplify the cut effect?"
+    "R343: Independent pooling and expansion controls for orientation accuracy."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -774,7 +775,8 @@
     "experiments/R338/report.md",
     "experiments/R339/report.md",
     "experiments/R340/report.md",
-    "experiments/R341/report.md"
+    "experiments/R341/report.md",
+    "experiments/R342/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1113,7 +1115,8 @@
     "cd experiments/R338 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R339 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R340 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R341 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R341 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R342 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
