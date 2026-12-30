@@ -798,3 +798,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R428](../experiments/R428/report.md) Independent realized online gain .00005926 at 10% refresh, full-refresh alignment difference within ±.01.
 
 [R429](../experiments/R429/report.md) Continuous mixtures without candidate endpoints retained online MAE gain .000190 over random schedules.
+
+[R430](../experiments/R430/report.md) Unknown-rate online MAE .039256 exceeded local full counts by .017215 and also exceeded change-only.
