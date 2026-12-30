@@ -584,3 +584,5 @@ R77 motivates using the observations within the label-generation process while m
 [R325](../experiments/R325/report.md) Likelihood reduced anchor error from 1.047 to .222 sites and MAE by .004964.
 
 [R326](../experiments/R326/report.md) At .001 contamination strict fallback .50050 uncertain, filtering limited query error to .06002.
+
+[R327](../experiments/R327/report.md) Joint noise model gained .00249 over filtering, reaching .06006 under .005 contamination.

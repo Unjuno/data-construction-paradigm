@@ -1,0 +1,4 @@
+## R327 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Filtered .062551 vs joint .060063 and known .059047. Primary gain .002489 (95% CI .002171 to .002807). Gap accuracy .8140→.9993, shift MAE .382→.225. Shared planning 3.92 s, additional filtering 4.32 s or joint inference 7.08 s, including seven direct checks in neither timing. Same 1920 calibration readings plus 16 per query.
+For each row divide by background probability. Active observed sites contribute (15+r)/(16r), active misses 1/16. Average products over width and hidden starts before summing log likelihood across panels. Direct integration checks passed. Inference knows channel family and false detection rate, not actual parameters. Test a learned alternative that directly ranks candidate schedules from smaller simulated worlds without specifying likelihoods to the learner.
