@@ -464,3 +464,5 @@ R77 motivates using the observations within the label-generation process while m
 [R265](../experiments/R265/report.md) At 2048 bits fixed exceeded adaptive graph recovery by .14844, dual reached .99902.
 
 [R266](../experiments/R266/report.md) Dual observation TV .02966 exceeded two single-channel groups at equal 12 readings.
+
+[R267](../experiments/R267/report.md) At 8192 labels per law dual change counts gained .02530 signed separation over repeated counts.

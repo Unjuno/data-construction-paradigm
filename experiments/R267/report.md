@@ -1,0 +1,4 @@
+## R267 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. Sampling, fitting and scoring .733 s excluding population setup.
+At 512/2048/8192 labels per law, dual count signed separation .01414/.02233/.02775, repeated counts .00051/.00106/.00245. Primary gain .02530 (paired 95% CI .02461 to .02599), or 1.265 accuracy points. Raw final .00230/.00019 and shuffled dual .00113. Both count representations retained their full population TVs .0296631/.00920105.
+Each supervised example uses 12 readings. Joint state changes concentrate the evidence into five bins compared with 25 for repeated counts. Bin count and available evidence both differ. Raw controls match dimension and the shuffled comparison checks label association. Exact evaluation is on the generating distribution. The graph and state correspondence are human supplied. Next remove this information at deployment.
