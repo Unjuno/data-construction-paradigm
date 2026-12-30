@@ -272,3 +272,5 @@ R77 motivates using the observations within the label-generation process while m
 [R169](../experiments/R169/report.md) Matched context beats mean weight .002695 in homogeneous groups but loses .000609 in balanced groups.
 
 [R170](../experiments/R170/report.md) Exact balance shifts permutation gain downward by .000108 vs iid. Both trail pooled constant.
+
+[R171](../experiments/R171/report.md) Unlabelled variance shrinkage gains .000357 over peer and .001396 over pooled across two deployments.
