@@ -682,3 +682,5 @@ R77 motivates using the observations within the label-generation process while m
 [R374](../experiments/R374/report.md) R374: Nine of 588 withheld-task folds had unequal transfer among minimum source codes, six with a lossless choice.
 
 [R375](../experiments/R375/report.md) R375: Brier minimization missed the best withheld value in five folds, four strictly.
+
+[R376](../experiments/R376/report.md) R376: One extra symbol reduced lossy folds from 113 to 43 under Brier reoptimization with no increases.
