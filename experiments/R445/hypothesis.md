@@ -1,0 +1,6 @@
+## Learned sharing strengths
+H. Learning component-wise pooling from short returns beats the best source-fixed weights and unpooled rows on unseen deviation strengths.
+T. R443 simulator. Source 4096 independent worlds cycling (.12,0),(0,.12),(.12,.12),(0,0) by batch. Target 4096 fresh worlds cycling (.03,.09),(.09,.03),(.06,.06),(.09,.09). Streams 44501 and 44502. Nine weight pairs {0,.5,1} squared, blending empirical and grouped rate and conditional jump separately. Regress each arm's absolute eight-step error minus row error using 64 extra trees, leaf 64, random state 445, one multi-output model. Features are absolute row-to-grouped differences for each factor per state. Select minimum predicted excess, first tie. Fixed arm minimizes mean source short loss. Freeze before target evaluation at level 32. Include mean half and full grouping, hindsight minimum diagnostic.
+D. Paired 97.5% t intervals across independent targets for fixed minus adaptive and rows minus adaptive above zero PASS, either upper below FAIL else UNCERTAIN. Equal target strata.
+C. Exact short labels and accelerated clock are advantages. A single fixed shrinkage weight may generalize better. Tree can infer nuisance magnitude only indirectly.
+U. One training run, fixed state order and partition space. No future labels or target amplitudes as features.
