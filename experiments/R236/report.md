@@ -1,0 +1,4 @@
+## R236 — FAIL
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+First → selected law accuracy .74989 → .82297 free and .82071 → .88750 exchange. Interaction −.00630 (95% CI −.03228 to .019685), narrowly excluding the registered .02. No equivalence claim. Order interaction +.00864, drift +.00632 exploratory. Generation and checks with search 5.71 s including 5.53 s selection, integration 7.38 s.
+Fresh menus reproduced a law gap even before ranking. Both searches improved law retention on average. Raw order, drift and law labels only enter target audits after source lock. This tests an informed observer with fixed laws. A first draw can be noisy. A possible transferable cue is the frequency of exchanged symbols, impossible on constant triples. Test learning across unseen sensors next.
