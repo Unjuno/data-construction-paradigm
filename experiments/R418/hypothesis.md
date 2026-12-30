@@ -1,0 +1,6 @@
+## Discover a single transmitted bit
+H. A bit selected from source transitions transfers to unseen mixture strengths and beats change-only by >.002 MAE at the R417 weak contrast with equal transmitted bits.
+T. 512 independent runs seeds 418100–418611. Source paired laws p=.2,.8 each 256 independent active draws per state. Enumerate all 255 nonempty masks over the eight reachable changed edges with stays fixed zero. Select largest absolute difference between source mean bit rates, first tie. Orient by source sign and threshold at source midpoint. Freeze. Target p=.45,.55, 16 draws per state with paired coins. Compare binary midpoint, selected bit, random nonempty mask with same calibration, full destination majority. Candidate endpoints supplied only at decoding. Report selection frequencies.
+D. Paired 95% t interval for binary minus selected above .002 PASS, upper below FAIL otherwise UNCERTAIN. Other comparisons descriptive.
+C. Selection might merely count a single jump type. Source midpoint error may offset transfer. Random mask probes specificity.
+U. Known clock, balanced pair, supervised source law labels. Equal transmission at deployment does not equal sensing or search costs.
