@@ -302,3 +302,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R180](../experiments/R180/report.md) Routing gains .003868 vs fixed five but misidentifies spacing three as five in 32/32.
 
 [R181](../experiments/R181/report.md) Changing strength distribution alone flips spacing three to five. Scale shift alone preserves classification.
+
+[R182](../experiments/R182/report.md) One reference fails to resolve spacing three in 32 trials.

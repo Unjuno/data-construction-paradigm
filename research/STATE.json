@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R181",
+  "last_completed_experiment": "R182",
   "current_hypotheses": [
-    "R182: add a reference interval inside the same transition budget"
+    "R183: test reference bracketing with disjoint spacings"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -182,7 +182,8 @@
     "Size 8 correction removes 30/32 false stops, gains .001298 but costs .000157 at .40 flips.",
     "Spacing 5 to 1 penalty .012845 on persistence groups, both heads and calibration contribute.",
     "Routing gains .003868 vs fixed five but misidentifies spacing three as five in 32/32.",
-    "Changing strength distribution alone flips spacing three to five. Scale shift alone preserves classification."
+    "Changing strength distribution alone flips spacing three to five. Scale shift alone preserves classification.",
+    "One reference fails to resolve spacing three in 32 trials."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -216,10 +217,11 @@
     "R139: retaining overlap did not reduce MSE by .0002 for R137 masks.",
     "R156: gain above .0005 over single likelihood",
     "R159: target shift dominates observation shift by .02",
-    "R167: own equality beats midpoint by .0005"
+    "R167: own equality beats midpoint by .0005",
+    "R182: subtraction of spacing-one equality rescues spacing three"
   ],
   "unresolved_questions": [
-    "R182: add a reference interval inside the same transition budget"
+    "R183: test reference bracketing with disjoint spacings"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -240,7 +242,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R182: add a reference interval inside the same transition budget"
+    "R183: test reference bracketing with disjoint spacings"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -419,7 +421,8 @@
     "experiments/R178/report.md",
     "experiments/R179/report.md",
     "experiments/R180/report.md",
-    "experiments/R181/report.md"
+    "experiments/R181/report.md",
+    "experiments/R182/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -598,7 +601,8 @@
     "cd experiments/R178 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R179 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R180 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R181 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R181 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R182 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
