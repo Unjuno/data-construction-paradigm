@@ -668,3 +668,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R363](../experiments/R363/report.md) R363: Fresh activity weighting gained .006339, matched sparse training another .009894; benefits also appeared under a mask change.
 
 [R364](../experiments/R364/report.md) R364: Varying training schedules met .002 noninferiority to exact masks and gained .010248 vs fine on replay.
+
+[R365](../experiments/R365/report.md) R365: Held-out windows favored varied over fixed by .003986. Improvement vs fine uncertain at .003.

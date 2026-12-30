@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R364",
+  "last_completed_experiment": "R365",
   "current_hypotheses": [
-    "R365: Test an unseen contiguous observation family."
+    "R366: Match site totals while disrupting window locality."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -365,7 +365,8 @@
     "R361: Cycling beat fixed sparse by .014840 but missed pooled accuracy by .026072 at one sixth of nominal reads.",
     "R362: Source activity weighting beat uniform by .006178 and cycling by .005971. Fixed top ten had most hits but worst risk.",
     "R363: Fresh activity weighting gained .006339, matched sparse training another .009894; benefits also appeared under a mask change.",
-    "R364: Varying training schedules met .002 noninferiority to exact masks and gained .010248 vs fine on replay."
+    "R364: Varying training schedules met .002 noninferiority to exact masks and gained .010248 vs fine on replay.",
+    "R365: Held-out windows favored varied over fixed by .003986. Improvement vs fine uncertain at .003."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -441,7 +442,7 @@
     "R361: Cycling stays within .005 of full-read pooled MAE."
   ],
   "unresolved_questions": [
-    "R365: Test an unseen contiguous observation family."
+    "R366: Match site totals while disrupting window locality."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -464,7 +465,7 @@
     "R349\u2013351: Fixed two-hit objective and wide source scan labels. Direct learned layouts use greedy subset search and matched source pooling."
   ],
   "next_experiments": [
-    "R365: Test an unseen contiguous observation family."
+    "R366: Match site totals while disrupting window locality."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -826,7 +827,8 @@
     "experiments/R361/report.md",
     "experiments/R362/report.md",
     "experiments/R363/report.md",
-    "experiments/R364/report.md"
+    "experiments/R364/report.md",
+    "experiments/R365/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1188,7 +1190,8 @@
     "cd experiments/R361 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R362 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R363 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R364 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R364 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R365 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
