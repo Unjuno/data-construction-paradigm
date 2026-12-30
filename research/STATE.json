@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R380",
+  "last_completed_experiment": "R381",
   "current_hypotheses": [
-    "R381: Test absolute six-symbol degradation and a refinement safeguard independently."
+    "R382: Test finite readout after freezing the source code."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -381,7 +381,8 @@
     "R377: Five of 984 increments worsened transfer, three with unique Brier optima at both budgets.",
     "R378: Independent exhaustive audit reproduced strict Brier improvement with class error unchanged at 1/6, and identified conflicting block 6.",
     "R379: Six minus five regret +.00015348 at 8192 examples, exploratory \u2212.00028647 at 128.",
-    "R380: Independent tie averaging confirmed six-minus-five sign change from \u2212.00022215 to +.00017434."
+    "R380: Independent tie averaging confirmed six-minus-five sign change from \u2212.00022215 to +.00017434.",
+    "R381: Free-six regret rose .00008764 with more labels. Nested selection improved late regret .00021011 at a Brier cost."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -462,7 +463,7 @@
     "R377: Brier reoptimization preserves or improves all withheld values as capacity increases."
   ],
   "unresolved_questions": [
-    "R381: Test absolute six-symbol degradation and a refinement safeguard independently."
+    "R382: Test finite readout after freezing the source code."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -486,7 +487,7 @@
     "R367\u2013371: Exact conditional two-panel ring, known wide state, known law. Symbol counts refer to transmission after observation."
   ],
   "next_experiments": [
-    "R381: Test absolute six-symbol degradation and a refinement safeguard independently."
+    "R382: Test finite readout after freezing the source code."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -864,7 +865,8 @@
     "experiments/R377/report.md",
     "experiments/R378/report.md",
     "experiments/R379/report.md",
-    "experiments/R380/report.md"
+    "experiments/R380/report.md",
+    "experiments/R381/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1242,7 +1244,8 @@
     "cd experiments/R377 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R378 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R379 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R380 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R380 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R381 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

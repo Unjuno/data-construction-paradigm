@@ -692,3 +692,5 @@ R77 motivates using the observations within the label-generation process while m
 [R379](../experiments/R379/report.md) R379: Six minus five regret +.00015348 at 8192 examples, exploratory −.00028647 at 128.
 
 [R380](../experiments/R380/report.md) R380: Independent tie averaging confirmed six-minus-five sign change from −.00022215 to +.00017434.
+
+[R381](../experiments/R381/report.md) R381: Free-six regret rose .00008764 with more labels. Nested selection improved late regret .00021011 at a Brier cost.
