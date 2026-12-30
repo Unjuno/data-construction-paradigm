@@ -530,3 +530,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R294](../experiments/R294/report.md) Controlled independent state readings require and suffice at order L² for worst-case .1 expected error in the R293 family.
 
 [R295](../experiments/R295/report.md) Unknown quadratic log curvature raises the minimax observation order to Theta(L^4) for this family.
+
+[R296](../experiments/R296/report.md) Late divergence gave a two-world Theta(2^(L/2) L²) observation requirement for state or flag measurements.

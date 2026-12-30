@@ -1,0 +1,8 @@
+## R296 — PASS
+Cloud CPU mpmath and SciPy. python run.py fresh.csv then python analyze.py fresh.csv. Generation 3.481 s.
+### Two-world observation complexity
+For even L≥32 let M=2^(L/2) L². At k≤L/2 the laws coincide. Otherwise j=k−L/2 and the change or flag probabilities are p0 exp(±u), with p0=c 2^(−k), c=3/4 or 1, and u=2j ln(2)/L. R295 bounds conditional KL by 64 p0 u². Since j²/2^j ≤9/8, this is below 144/M. Even observing both the flag and state gives no more divergence than the flag, since conditional state sampling is identical. Transcript TV for n adaptive independent steps is ≤sqrt(72n/M).
+At H=2^L the target gap is at least .75(.5−exp(−2))>.27 by Bernoulli's inequality. Thus for n≤M/2048, expected absolute risk for at least one world exceeds .27(1−sqrt(72/2048))/2>.1. This proves an exponential lower bound even for a pair of 2-Lipschitz log amplitudes.
+At k=L/2+3 use the midpoint likelihood-parameter threshold on empirical change frequency. The probability gap is at least 12 ln(2) p0/L and variance of the frequency at most 2p0/n. Chebyshev bounds either error by 8L²/(144 ln²(2) n p0). With c=3/4 and n=100M this is below .013, sufficient since the target lies in [0,1]. Thus the order is Theta(M) for this pair. This upper bound does not cover all Lipschitz functions.
+### Checks and interpretation
+Peak KL in both directions occurred at L/2+3 for both instruments at all six sizes. At L32 state risk .153721 with L^4 steps vs .035761 with M, flags .151905 vs .024912 via CDF. No long simulations ran. Each step reveals only state or flag, without access to the sampler's driving variable. Next change this access explicitly. Evaluating either known formula remains easy.
