@@ -756,3 +756,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R407](../experiments/R407/report.md) R407: Within-law rate-matched margin advantage −.000034 with interval spanning zero.
 
 [R408](../experiments/R408/report.md) R408: Own minus exchanged gain .000029 with interval spanning zero despite 20.08% disagreement.
+
+[R409](../experiments/R409/report.md) R409: With a two-site narrow support, discrimination gained .006897 endpoint MAE at L=32 but used extra labeled scans.
