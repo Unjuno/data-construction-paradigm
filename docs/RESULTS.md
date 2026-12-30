@@ -498,3 +498,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R278](../experiments/R278/report.md) Path-level decisions beat fixed schedules on 23/45 cells, maximum TV gain .001070 at budget 11.
 
 [R279](../experiments/R279/report.md) A single choice attained R278 peak TV and transferred positively to four neighboring rates.
+
+[R280](../experiments/R280/report.md) Learned routing gained .000955 signed separation with 65536 full groups per law.
