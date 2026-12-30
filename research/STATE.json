@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R420",
+  "last_completed_experiment": "R421",
   "current_hypotheses": [
-    "R421: Learn balanced schedules and stress unseen drift."
+    "R422: Use complementary state schedules under shared and opposed drift."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -421,7 +421,8 @@
     "Matched destination sensing gained .004338 at 16, pooled empirical gained .000961 at 64.",
     "All 512 one-bit searches found jump-type indicators, reducing MAE by .003520 on new strengths.",
     "Two-block bit switching reduced shifted-rate MAE by .002444 versus frozen sensing.",
-    "Half and parity probe drift reverse the ranking of equal-cost schedules by about .0032 MAE."
+    "Half and parity probe drift reverse the ranking of equal-cost schedules by about .0032 MAE.",
+    "Schedule search gained .000428 on known periods and had uncertain transfer to held-out periods."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -510,7 +511,7 @@
     "R414: dependence gain above .00001 excluded."
   ],
   "unresolved_questions": [
-    "R421: Learn balanced schedules and stress unseen drift."
+    "R422: Use complementary state schedules under shared and opposed drift."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -535,7 +536,7 @@
     "R390\u2013402: Simulated query distributions, known cyclic candidate family and fixed source constraints. Selector improvements depend on mixture prevalence and compute."
   ],
   "next_experiments": [
-    "R421: Learn balanced schedules and stress unseen drift."
+    "R422: Use complementary state schedules under shared and opposed drift."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -953,7 +954,8 @@
     "experiments/R417/report.md",
     "experiments/R418/report.md",
     "experiments/R419/report.md",
-    "experiments/R420/report.md"
+    "experiments/R420/report.md",
+    "experiments/R421/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1371,7 +1373,8 @@
     "cd experiments/R417 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R418 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R419 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R420 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R420 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R421 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

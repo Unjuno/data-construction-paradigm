@@ -780,3 +780,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R419](../experiments/R419/report.md) Two-block bit switching reduced shifted-rate MAE by .002444 versus frozen sensing.
 
 [R420](../experiments/R420/report.md) Half and parity probe drift reverse the ranking of equal-cost schedules by about .0032 MAE.
+
+[R421](../experiments/R421/report.md) Schedule search gained .000428 on known periods and had uncertain transfer to held-out periods.
