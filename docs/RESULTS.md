@@ -568,3 +568,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R313](../experiments/R313/report.md) Mixed placement reduced mean unseen risk to .05930 vs .08143/.06350 over 33 held-out layouts.
 
 [R314](../experiments/R314/report.md) Validation gain .00110 uncertain, selected MAE .06793 vs fixed .05969.
+
+[R315](../experiments/R315/report.md) Changing validation conventions reduced unseen intermediate MAE by .01198; changing set alone did not.
