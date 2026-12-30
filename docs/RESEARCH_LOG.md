@@ -504,3 +504,5 @@ R77 motivates using the observations within the label-generation process while m
 [R285](../experiments/R285/report.md) Physical and measurement shifts matched both R284 summaries yet caused six decision conflicts at scale .25.
 
 [R286](../experiments/R286/report.md) Endpoint calibration gained .06425 relative separation at 512, below .08 and only .000101 absolute.
+
+[R287](../experiments/R287/report.md) Passive L² transitions imply absolute risk above .23 at exponential horizon for all L>=24.
