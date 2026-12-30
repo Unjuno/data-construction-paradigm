@@ -602,3 +602,5 @@ R77 motivates using the observations within the label-generation process while m
 [R334](../experiments/R334/report.md) R334: Reconstruction preference reversed under reflection, with oriented gains .003545 and .003350.
 
 [R335](../experiments/R335/report.md) R335: Blind reconstruction gained .001577 on replay but gap four gain was slightly negative.
+
+[R336](../experiments/R336/report.md) R336: Independent blind gain .001712, long minus short .002159. Gap four harm did not replicate.

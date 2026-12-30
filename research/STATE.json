@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R335",
+  "last_completed_experiment": "R336",
   "current_hypotheses": [
-    "R336: Confirm pooled orientation transfer and gap dependence independently."
+    "R337: Can a fine-only learned orientation classifier route pooled sensors?"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -336,7 +336,8 @@
     "R332: At spacing three learned ranking beat threshold two by .004548 but oracle regret rose to .009481.",
     "R333: Duplicate minus random .000139, left minus right .003287 on unseen OR pooling.",
     "R334: Reconstruction preference reversed under reflection, with oriented gains .003545 and .003350.",
-    "R335: Blind reconstruction gained .001577 on replay but gap four gain was slightly negative."
+    "R335: Blind reconstruction gained .001577 on replay but gap four gain was slightly negative.",
+    "R336: Independent blind gain .001712, long minus short .002159. Gap four harm did not replicate."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -407,7 +408,7 @@
     "R333: Duplicate reconstruction penalty exceeds .001."
   ],
   "unresolved_questions": [
-    "R336: Confirm pooled orientation transfer and gap dependence independently."
+    "R337: Can a fine-only learned orientation classifier route pooled sensors?"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -429,7 +430,7 @@
     "R328\u2013333: Controlled access and clean queries, supplied decoder and five layout families. Source uses simulated hit labels. No general complexity result."
   ],
   "next_experiments": [
-    "R336: Confirm pooled orientation transfer and gap dependence independently."
+    "R337: Can a fine-only learned orientation classifier route pooled sensors?"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -762,7 +763,8 @@
     "experiments/R332/report.md",
     "experiments/R333/report.md",
     "experiments/R334/report.md",
-    "experiments/R335/report.md"
+    "experiments/R335/report.md",
+    "experiments/R336/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1095,7 +1097,8 @@
     "cd experiments/R332 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R333 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R334 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R335 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R335 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R336 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
