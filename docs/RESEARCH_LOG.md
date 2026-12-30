@@ -348,3 +348,5 @@ R77 motivates using the observations within the label-generation process while m
 [R207](../experiments/R207/report.md) 16 vs 2 gain .03274 uncertain at .02, exploratory 64 vs 2 .04437.
 
 [R208](../experiments/R208/report.md) 64 vs 2 direction reproduced .03092, interval [.01899,.04285] straddles .02.
+
+[R209](../experiments/R209/report.md) Reversal projection gains .04060 vs naive and .02684 vs wrong swap.
