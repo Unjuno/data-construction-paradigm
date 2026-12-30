@@ -608,3 +608,5 @@ R77 motivates using the observations within the label-generation process while m
 [R337](../experiments/R337/report.md) R337: Raw classifier gain .000779 uncertain vs .001. Centering exploratory gain .001677.
 
 [R338](../experiments/R338/report.md) R338: Centering reduced MAE by .000804 and coordinate flip rate by .21520 on independent deployments.
+
+[R339](../experiments/R339/report.md) R339: Zero shift mismatches but peak cut raised MAE .000764, uncertain against .0005 margin.
