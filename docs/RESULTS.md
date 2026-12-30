@@ -692,3 +692,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R375](../experiments/R375/report.md) R375: Brier minimization missed the best withheld value in five folds, four strictly.
 
 [R376](../experiments/R376/report.md) R376: One extra symbol reduced lossy folds from 113 to 43 under Brier reoptimization with no increases.
+
+[R377](../experiments/R377/report.md) R377: Five of 984 increments worsened transfer, three with unique Brier optima at both budgets.
