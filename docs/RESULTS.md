@@ -260,3 +260,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R159](../experiments/R159/report.md) Target dominance rejected. Observation-only MSE .078824 vs target-only .067163, combined .155335.
 
 [R160](../experiments/R160/report.md) At .9 informed raw-view floor .041086 at 16, .015672 at 64.
+
+[R161](../experiments/R161/report.md) At 96 transitions, four spaced views reduce posterior risk by .013782 vs sixteen adjacent views.
