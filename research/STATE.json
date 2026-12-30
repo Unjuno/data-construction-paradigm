@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R209",
+  "last_completed_experiment": "R210",
   "current_hypotheses": [
-    "R210: infer the source class exchange symmetry"
+    "R211: compare world histogram distributions before pair aggregation"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -210,7 +210,8 @@
     "Empirical two-view search fails .03 margin at 131072 pairs per class, apparent TV .01144 vs true .00061.",
     "16 vs 2 gain .03274 uncertain at .02, exploratory 64 vs 2 .04437.",
     "64 vs 2 direction reproduced .03092, interval [.01899,.04285] straddles .02.",
-    "Reversal projection gains .04060 vs naive and .02684 vs wrong swap."
+    "Reversal projection gains .04060 vs naive and .02684 vs wrong swap.",
+    "Reversal recovered 41/64 at 4096 worlds, all errors identity, below .8 criterion."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -250,10 +251,11 @@
     "R191: explicit identity improves over random partition by .0005",
     "R195: unique sign crossing at all five strengths",
     "R198: target-only change explains spacing-four reversal",
-    "R206: empirical greedy gain >.03 with 131072 pairs per class"
+    "R206: empirical greedy gain >.03 with 131072 pairs per class",
+    "R210: recovery probability above .8 from empirical pair matrices"
   ],
   "unresolved_questions": [
-    "R210: infer the source class exchange symmetry"
+    "R211: compare world histogram distributions before pair aggregation"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -274,7 +276,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R210: infer the source class exchange symmetry"
+    "R211: compare world histogram distributions before pair aggregation"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -481,7 +483,8 @@
     "experiments/R206/report.md",
     "experiments/R207/report.md",
     "experiments/R208/report.md",
-    "experiments/R209/report.md"
+    "experiments/R209/report.md",
+    "experiments/R210/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -688,7 +691,8 @@
     "cd experiments/R206 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R207 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R208 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R209 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R209 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R210 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

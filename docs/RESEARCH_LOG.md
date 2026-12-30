@@ -350,3 +350,5 @@ R77 motivates using the observations within the label-generation process while m
 [R208](../experiments/R208/report.md) 64 vs 2 direction reproduced .03092, interval [.01899,.04285] straddles .02.
 
 [R209](../experiments/R209/report.md) Reversal projection gains .04060 vs naive and .02684 vs wrong swap.
+
+[R210](../experiments/R210/report.md) Reversal recovered 41/64 at 4096 worlds, all errors identity, below .8 criterion.
