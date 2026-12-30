@@ -676,3 +676,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R367](../experiments/R367/report.md) R367: Exact Bayes error rose from 1/18 to 25/192 yet optimal two-hit success stayed 225/512.
 
 [R368](../experiments/R368/report.md) R368: Exact association advantage positive at thresholds one, three, four but zero at two.
+
+[R369](../experiments/R369/report.md) R369: One bit preserved all four utilities under equal priors, but reversing MAP tie handling lost value.
