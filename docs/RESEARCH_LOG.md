@@ -815,3 +815,5 @@ The sensor decision moved from choosing among supplied endpoints to estimating u
 [R439](../experiments/R439/report.md) Opposite-state grouping won every search and beat separate rows even under adjacent symmetry at 16 probes.
 
 [R440](../experiments/R440/report.md) Frozen grouping won at 16 and lost at 1024 on adjacent laws, population MAE .016544 concentrated at phase one.
+
+[R441](../experiments/R441/report.md) Unlabeled regrouping beat frozen and separate rows at 256, factorized pooling helped when rates were shared.

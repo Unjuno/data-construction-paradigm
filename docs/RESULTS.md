@@ -820,3 +820,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R439](../experiments/R439/report.md) Opposite-state grouping won every search and beat separate rows even under adjacent symmetry at 16 probes.
 
 [R440](../experiments/R440/report.md) Frozen grouping won at 16 and lost at 1024 on adjacent laws, population MAE .016544 concentrated at phase one.
+
+[R441](../experiments/R441/report.md) Unlabeled regrouping beat frozen and separate rows at 256, factorized pooling helped when rates were shared.
