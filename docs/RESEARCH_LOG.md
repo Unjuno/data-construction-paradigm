@@ -829,3 +829,5 @@ The sensor decision moved from choosing among supplied endpoints to estimating u
 [R446](../experiments/R446/report.md) Graded source coverage improved mean over extremes by .000266 but both registered thresholds remain unresolved.
 
 [R447](../experiments/R447/report.md) Graded assignment lost .000085 to exact matched-frequency reassignment while extreme gained descriptively.
+
+[R448](../experiments/R448/report.md) Across 16 fits graded MAE improved .000408 but case targeting weakened .000323. Fixed half remained best on average.
