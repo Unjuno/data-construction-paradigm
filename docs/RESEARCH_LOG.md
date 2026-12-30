@@ -466,3 +466,5 @@ R77 motivates using the observations within the label-generation process while m
 [R266](../experiments/R266/report.md) Dual observation TV .02966 exceeded two single-channel groups at equal 12 readings.
 
 [R267](../experiments/R267/report.md) At 8192 labels per law dual change counts gained .02530 signed separation over repeated counts.
+
+[R268](../experiments/R268/report.md) Unlabeled alignment restored frozen separation .028186 at 128 and 512 groups.
