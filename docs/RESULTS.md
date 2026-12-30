@@ -572,3 +572,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R315](../experiments/R315/report.md) Changing validation conventions reduced unseen intermediate MAE by .01198; changing set alone did not.
 
 [R316](../experiments/R316/report.md) Odd-all selection improved interior performance but increased external MAE by .006248.
+
+[R317](../experiments/R317/report.md) 16 unlabeled panels reduced external MAE .15349 to .04788, at 1152 extra startup readings.
