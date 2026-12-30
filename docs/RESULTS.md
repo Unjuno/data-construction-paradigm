@@ -420,3 +420,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R239](../experiments/R239/report.md) Known strength interpolation reached .71368 mean unseen accuracy, reversed metadata .54506.
 
 [R240](../experiments/R240/report.md) Unlabeled 16-world calibration gained .05422 using 512 extra views per regime.
+
+[R241](../experiments/R241/report.md) Fixed sensors increased regime error but gained .00495 query accuracy over diverse calibration.

@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R240",
+  "last_completed_experiment": "R241",
   "current_hypotheses": [
-    "R241: test calibration on a single installed sensor"
+    "R242: decouple query sensor while preserving regime errors"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -241,7 +241,8 @@
     "Unseen exchange accuracy .63506 known pair vs .53358 hidden.",
     "Mixed training gained .01577 overall but lost .03360 at low strength.",
     "Known strength interpolation reached .71368 mean unseen accuracy, reversed metadata .54506.",
-    "Unlabeled 16-world calibration gained .05422 using 512 extra views per regime."
+    "Unlabeled 16-world calibration gained .05422 using 512 extra views per regime.",
+    "Fixed sensors increased regime error but gained .00495 query accuracy over diverse calibration."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -288,10 +289,11 @@
     "R221: witness reversal persists at both held-out strengths at 64 views",
     "R235: exchange winners lose law information by >.01 accuracy",
     "R236: order selection amplifies law gap by >.02",
-    "R237: mean known-pair transfer above .65"
+    "R237: mean known-pair transfer above .65",
+    "R241: fixing sensor loses >.01 query accuracy"
   ],
   "unresolved_questions": [
-    "R241: test calibration on a single installed sensor"
+    "R242: decouple query sensor while preserving regime errors"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -312,7 +314,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R241: test calibration on a single installed sensor"
+    "R242: decouple query sensor while preserving regime errors"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -550,7 +552,8 @@
     "experiments/R237/report.md",
     "experiments/R238/report.md",
     "experiments/R239/report.md",
-    "experiments/R240/report.md"
+    "experiments/R240/report.md",
+    "experiments/R241/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -788,7 +791,8 @@
     "cd experiments/R237 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R238 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R239 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R240 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R240 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R241 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
