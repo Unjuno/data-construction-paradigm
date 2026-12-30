@@ -698,3 +698,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R378](../experiments/R378/report.md) R378: Independent exhaustive audit reproduced strict Brier improvement with class error unchanged at 1/6, and identified conflicting block 6.
 
 [R379](../experiments/R379/report.md) R379: Six minus five regret +.00015348 at 8192 examples, exploratory −.00028647 at 128.
+
+[R380](../experiments/R380/report.md) R380: Independent tie averaging confirmed six-minus-five sign change from −.00022215 to +.00017434.
