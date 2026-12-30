@@ -1,0 +1,4 @@
+## R314 — UNCERTAIN
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Mean uniform candidate MAE .069027, selected .067928, fixed pair .059688, target-informed best .055789. Gain .001100 (95% CI −.000533 to .002733) spans .002. Twenty different pairs selected over 64 seeds. Generation and bank setup 1.591 s, search and all validation counts 6.200 s excluding target audits.
+Each pair uses 2048 wide rows. Sharing panels across 28 candidates requires 8×(2048+512) wide panels and one narrow set of 2560 panels generated as a control, 1474560 binary readings at 64 per panel. A preselected single pair would avoid most of this cost. The validation permutation was aligned by candidate identity. Ranking used only six excluded-source validation scores. Heterogeneous validation sets and mismatched conventions can both distort rankings. Separate these factors next.
