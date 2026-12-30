@@ -558,3 +558,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R308](../experiments/R308/report.md) Centering gain at 1 percent spurious detections was uncertain and reversed at 5 percent.
 
 [R309](../experiments/R309/report.md) Threshold gain .00467 below criterion; pair-greedy on noisy panels unexpectedly reached .05175.
+
+[R310](../experiments/R310/report.md) Adding 5 percent training detections improved intermediate MAE by .01882 in paired confirmation.

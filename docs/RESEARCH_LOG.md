@@ -550,3 +550,5 @@ R77 motivates using the observations within the label-generation process while m
 [R308](../experiments/R308/report.md) Centering gain at 1 percent spurious detections was uncertain and reversed at 5 percent.
 
 [R309](../experiments/R309/report.md) Threshold gain .00467 below criterion; pair-greedy on noisy panels unexpectedly reached .05175.
+
+[R310](../experiments/R310/report.md) Adding 5 percent training detections improved intermediate MAE by .01882 in paired confirmation.

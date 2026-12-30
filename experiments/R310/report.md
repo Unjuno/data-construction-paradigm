@@ -1,0 +1,4 @@
+## R310 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Clean→5% intermediate MAE .07033→.05151, paired gain .01882 (95% CI .01733 to .02031). Matched-convention L12 MAE .09182→.07118, outer .14617→.13439. Mean covered starts 9.96→13.25 of 16. Intermediate MAE at 1/2.5/10/20% .06072/.05400/.05211/.05853. Six-arm fitting 1.87 s total excluding shared generation and scoring.
+All offsets locked before target evaluation. The same raw panels and tie streams were used across arms. Artificial positives cost no new simulator calls. More noise did not improve every objective. Greedy placement scores a new site only on rows with one existing hit. Noise can expose rows with zero true hits. Next integrate corruption analytically to test this mechanism without random draws.
