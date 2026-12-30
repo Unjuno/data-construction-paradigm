@@ -662,3 +662,5 @@ R77 motivates using the observations within the label-generation process while m
 [R364](../experiments/R364/report.md) R364: Varying training schedules met .002 noninferiority to exact masks and gained .010248 vs fine on replay.
 
 [R365](../experiments/R365/report.md) R365: Held-out windows favored varied over fixed by .003986. Improvement vs fine uncertain at .003.
+
+[R366](../experiments/R366/report.md) R366: Windows produced more multi-hit panels but failed the .002 gain criterion against masks with matched exposure.
