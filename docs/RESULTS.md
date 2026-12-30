@@ -678,3 +678,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R368](../experiments/R368/report.md) R368: Exact association advantage positive at thresholds one, three, four but zero at two.
 
 [R369](../experiments/R369/report.md) R369: One bit preserved all four utilities under equal priors, but reversing MAP tie handling lost value.
+
+[R370](../experiments/R370/report.md) R370: Each prior tested admits two symbols, but a frozen code covering priors 1/4 and 3/4 needs three.

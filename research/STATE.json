@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R369",
+  "last_completed_experiment": "R370",
   "current_hypotheses": [
-    "R370: Test prior shift with a shared frozen code and prior-aware decoder."
+    "R371: Derive exact intervals where a binary encoding loses utility."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -370,7 +370,8 @@
     "R366: Windows produced more multi-hit panels but failed the .002 gain criterion against masks with matched exposure.",
     "R367: Exact Bayes error rose from 1/18 to 25/192 yet optimal two-hit success stayed 225/512.",
     "R368: Exact association advantage positive at thresholds one, three, four but zero at two.",
-    "R369: One bit preserved all four utilities under equal priors, but reversing MAP tie handling lost value."
+    "R369: One bit preserved all four utilities under equal priors, but reversing MAP tie handling lost value.",
+    "R370: Each prior tested admits two symbols, but a frozen code covering priors 1/4 and 3/4 needs three."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -448,7 +449,7 @@
     "R367: Histogram information loss strictly reduces two-hit utility in this ring."
   ],
   "unresolved_questions": [
-    "R370: Test prior shift with a shared frozen code and prior-aware decoder."
+    "R371: Derive exact intervals where a binary encoding loses utility."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -471,7 +472,7 @@
     "R349\u2013351: Fixed two-hit objective and wide source scan labels. Direct learned layouts use greedy subset search and matched source pooling."
   ],
   "next_experiments": [
-    "R370: Test prior shift with a shared frozen code and prior-aware decoder."
+    "R371: Derive exact intervals where a binary encoding loses utility."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -838,7 +839,8 @@
     "experiments/R366/report.md",
     "experiments/R367/report.md",
     "experiments/R368/report.md",
-    "experiments/R369/report.md"
+    "experiments/R369/report.md",
+    "experiments/R370/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1205,7 +1207,8 @@
     "cd experiments/R366 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R367 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R368 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R369 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R369 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R370 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
