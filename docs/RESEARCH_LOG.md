@@ -330,3 +330,5 @@ R77 motivates using the observations within the label-generation process while m
 [R198](../experiments/R198/report.md) Target-only change opposes sign reversal. Supplied scale terms dominate the small net change at spacing four.
 
 [R199](../experiments/R199/report.md) Inverse scale dominates orientation denominator for the role penalty in R198.
+
+[R200](../experiments/R200/report.md) Same gap marginals but synchronized gaps cost .001291 vs opposite gaps.
