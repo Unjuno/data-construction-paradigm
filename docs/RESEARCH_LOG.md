@@ -274,3 +274,5 @@ R77 motivates using the observations within the label-generation process while m
 [R170](../experiments/R170/report.md) Exact balance shifts permutation gain downward by .000108 vs iid. Both trail pooled constant.
 
 [R171](../experiments/R171/report.md) Unlabelled variance shrinkage gains .000357 over peer and .001396 over pooled across two deployments.
+
+[R172](../experiments/R172/report.md) Sorting by law induces .979 sharing and .027023 excess over pooled on the same worlds.

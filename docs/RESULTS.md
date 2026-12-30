@@ -282,3 +282,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R170](../experiments/R170/report.md) Exact balance shifts permutation gain downward by .000108 vs iid. Both trail pooled constant.
 
 [R171](../experiments/R171/report.md) Unlabelled variance shrinkage gains .000357 over peer and .001396 over pooled across two deployments.
+
+[R172](../experiments/R172/report.md) Sorting by law induces .979 sharing and .027023 excess over pooled on the same worlds.
