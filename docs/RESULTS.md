@@ -526,3 +526,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R292](../experiments/R292/report.md) Continuous hidden factors raised clipped 4+7 MAE to .10380, above .05.
 
 [R293](../experiments/R293/report.md) With controlled clocks and known scaling O(L²) observations suffice for fixed endpoint error and confidence.
+
+[R294](../experiments/R294/report.md) Controlled independent state readings require and suffice at order L² for worst-case .1 expected error in the R293 family.

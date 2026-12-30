@@ -1,0 +1,10 @@
+## R294 — PASS
+Cloud CPU Python mpmath 1.3.0 and SciPy. python run.py fresh.csv then python analyze.py fresh.csv. Generation 2.782 s. Logarithms below are natural.
+### Access and lower bound
+Use R293 a=0 and b=±1. At step k (clock index chosen in 4,...,L), put j=k−4, u=2j ln(2)/L, p0=3·2^(-k)/4. Change probabilities are p0 exp(±u). Given a change, the new symbol is uniform on the other three. Thus even the full state sequence, starting from the same distribution, has conditional divergence equal to the Bernoulli divergence at the chosen clock.
+For either direction write p,q for the two probabilities. Since exp(u)≤4, |p−q|≤8u p0, q≥p0/4 and 1−q≥1/2. Using log x ≤ x−1,
+KL(p||q) ≤ (p−q)²/[q(1−q)] ≤ 512 p0 u² ≤ 108 ln²(2)/L² < 54/L².
+Here j²/2^j has integer maximum 9/8 at 3 by consecutive ratios. At identical observed histories a randomized controller uses the same action distribution. By the chain rule the transcript divergence is at most 54n/L² for n transitions, padding early stops with null outputs. Postprocessing cannot increase TV. Pinsker gives TV ≤ sqrt(27n)/L.
+At H=2^L the scaled refresh intensities are c and 1/c with c=2^(2−8/L)≥sqrt(8) for L≥16. By Bernoulli's inequality and the exponential upper bound on survival, endpoint probability gap is at least (3/4)(1−1/sqrt(8)−exp(−sqrt(8)))>.43. Equal-prior absolute risk is at least gap times (1−TV)/2 by integrating the smaller likelihood. If n≤L²/128 this exceeds .116, so worst-case expected error ≤.1 requires Omega(L²) observations.
+### Audit and scope
+Both directions peaked at clock 7 at all seven sizes. At L=1024 maximum scaled KL .20416, gap .56927. Clock-7 two-world risk with 64L versus 64L² transitions was .26653 versus .00303. The bound is deliberately loose. R293 with error and failure probabilities .04 gives expected error ≤.08, yielding matching order in this family. No computational hardness follows. The proof requires independent transitions and no observed simulator random inputs. Next audit the importance of the scaling law itself by adding curvature.

@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R293",
+  "last_completed_experiment": "R294",
   "current_hypotheses": [
-    "R294: lower bound for adaptive clock selection"
+    "R295: test robustness of quadratic observation order to curvature"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -294,7 +294,8 @@
     "Clock 7 minimized risk across measured budgets with known amplitude, reaching .002808 at 65536.",
     "Unknown amplitude broke clock 7, split 4+7 lowered MAE .12397 to .01900 at equal budget.",
     "Continuous hidden factors raised clipped 4+7 MAE to .10380, above .05.",
-    "With controlled clocks and known scaling O(L\u00b2) observations suffice for fixed endpoint error and confidence."
+    "With controlled clocks and known scaling O(L\u00b2) observations suffice for fixed endpoint error and confidence.",
+    "Controlled independent state readings require and suffice at order L\u00b2 for worst-case .1 expected error in the R293 family."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -357,7 +358,7 @@
     "R292: continuous 4+7 slope MAE below .05"
   ],
   "unresolved_questions": [
-    "R294: lower bound for adaptive clock selection"
+    "R295: test robustness of quadratic observation order to curvature"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -378,7 +379,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R294: lower bound for adaptive clock selection"
+    "R295: test robustness of quadratic observation order to curvature"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -669,7 +670,8 @@
     "experiments/R290/report.md",
     "experiments/R291/report.md",
     "experiments/R292/report.md",
-    "experiments/R293/report.md"
+    "experiments/R293/report.md",
+    "experiments/R294/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -960,7 +962,8 @@
     "cd experiments/R290 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R291 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R292 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R293 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R293 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R294 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
