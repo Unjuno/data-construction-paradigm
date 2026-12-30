@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R382",
+  "last_completed_experiment": "R383",
   "current_hypotheses": [
-    "R383: Fit actions from detected subsets without gap labels."
+    "R384: Test cyclic averaging for data-efficient readout."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -383,7 +383,8 @@
     "R379: Six minus five regret +.00015348 at 8192 examples, exploratory \u2212.00028647 at 128.",
     "R380: Independent tie averaging confirmed six-minus-five sign change from \u2212.00022215 to +.00017434.",
     "R381: Free-six regret rose .00008764 with more labels. Nested selection improved late regret .00021011 at a Brier cost.",
-    "R382: With 512 independent readout labels nested beat free by .00018701 but trailed five."
+    "R382: With 512 independent readout labels nested beat free by .00018701 but trailed five.",
+    "R383: Scan-only action fitting retained .00016550 nested gain at 8192 examples, uncertain at 512."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -464,7 +465,7 @@
     "R377: Brier reoptimization preserves or improves all withheld values as capacity increases."
   ],
   "unresolved_questions": [
-    "R383: Fit actions from detected subsets without gap labels."
+    "R384: Test cyclic averaging for data-efficient readout."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -488,7 +489,7 @@
     "R367\u2013371: Exact conditional two-panel ring, known wide state, known law. Symbol counts refer to transmission after observation."
   ],
   "next_experiments": [
-    "R383: Fit actions from detected subsets without gap labels."
+    "R384: Test cyclic averaging for data-efficient readout."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -868,7 +869,8 @@
     "experiments/R379/report.md",
     "experiments/R380/report.md",
     "experiments/R381/report.md",
-    "experiments/R382/report.md"
+    "experiments/R382/report.md",
+    "experiments/R383/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1248,7 +1250,8 @@
     "cd experiments/R379 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R380 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R381 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R382 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R382 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R383 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

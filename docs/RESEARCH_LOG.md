@@ -696,3 +696,5 @@ R77 motivates using the observations within the label-generation process while m
 [R381](../experiments/R381/report.md) R381: Free-six regret rose .00008764 with more labels. Nested selection improved late regret .00021011 at a Brier cost.
 
 [R382](../experiments/R382/report.md) R382: With 512 independent readout labels nested beat free by .00018701 but trailed five.
+
+[R383](../experiments/R383/report.md) R383: Scan-only action fitting retained .00016550 nested gain at 8192 examples, uncertain at 512.
