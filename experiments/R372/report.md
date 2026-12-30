@@ -1,0 +1,5 @@
+## R372 — PASS
+Cloud CPU Python NumPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Of 147 pair/prior cells, 87 require more than two symbols. Even among 91 with three likelihood groups, 47 require three symbols. Gaps 2 and 5 at prior 1/8 have equal-prior likelihood coordinates 0, 9/13, 1. Both interval cuts lose utility. The minimum aggregate binary shortfall is 213523200/77309411328 summed over four tasks, on threshold two for the selected cut. Gaps 2 and 4 at 3/8 have the largest aggregate binary shortfall and require four symbols. Three cells require five symbols.
+
+Every singleton partition reproduced the full optimum. All original-pair minima and best binary losses matched R370. The argument for interval sufficiency applies to lossless codes. For regret summed over tasks, fixing a decoder tuple per symbol yields linear utility per group, so the maximum over tuples likewise partitions the line into intervals. Verify by unrestricted enumeration next. The counts are exact for this grid, not frequencies in a natural population. No measurements or learning involved.

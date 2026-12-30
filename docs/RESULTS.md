@@ -682,3 +682,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R370](../experiments/R370/report.md) R370: Each prior tested admits two symbols, but a frozen code covering priors 1/4 and 3/4 needs three.
 
 [R371](../experiments/R371/report.md) R371: All relevant task boundaries coincide at p=2/3. No individual prior requires three symbols.
+
+[R372](../experiments/R372/report.md) R372: 87/147 geometry-prior cells need more than two symbols, including 47/91 with exactly three likelihood groups.
