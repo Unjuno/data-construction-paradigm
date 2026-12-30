@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R409",
+  "last_completed_experiment": "R410",
   "current_hypotheses": [
-    "R410: Reallocate a fixed scan budget between wide and narrow training worlds."
+    "R411: Share narrow detection rates across symbols."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -410,7 +410,8 @@
     "R406: Margin replicated, but all 25 distance-seven switches harmed. Distance-eight retained 63.2% gain.",
     "R407: Within-law rate-matched margin advantage \u2212.000034 with interval spanning zero.",
     "R408: Own minus exchanged gain .000029 with interval spanning zero despite 20.08% disagreement.",
-    "R409: With a two-site narrow support, discrimination gained .006897 endpoint MAE at L=32 but used extra labeled scans."
+    "R409: With a two-site narrow support, discrimination gained .006897 endpoint MAE at L=32 but used extra labeled scans.",
+    "R410: Balanced readout at fixed total reduced L32 MAE by .005478 vs wide-only despite higher misses."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -497,7 +498,7 @@
     "R404: R402 transfer to distance seven stays within .002 of raw."
   ],
   "unresolved_questions": [
-    "R410: Reallocate a fixed scan budget between wide and narrow training worlds."
+    "R411: Share narrow detection rates across symbols."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -522,7 +523,7 @@
     "R390\u2013402: Simulated query distributions, known cyclic candidate family and fixed source constraints. Selector improvements depend on mixture prevalence and compute."
   ],
   "next_experiments": [
-    "R410: Reallocate a fixed scan budget between wide and narrow training worlds."
+    "R411: Share narrow detection rates across symbols."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -929,7 +930,8 @@
     "experiments/R406/report.md",
     "experiments/R407/report.md",
     "experiments/R408/report.md",
-    "experiments/R409/report.md"
+    "experiments/R409/report.md",
+    "experiments/R410/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1336,7 +1338,8 @@
     "cd experiments/R406 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R407 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R408 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R409 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R409 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R410 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

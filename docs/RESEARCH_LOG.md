@@ -750,3 +750,5 @@ R77 motivates using the observations within the label-generation process while m
 [R408](../experiments/R408/report.md) R408: Own minus exchanged gain .000029 with interval spanning zero despite 20.08% disagreement.
 
 [R409](../experiments/R409/report.md) R409: With a two-site narrow support, discrimination gained .006897 endpoint MAE at L=32 but used extra labeled scans.
+
+[R410](../experiments/R410/report.md) R410: Balanced readout at fixed total reduced L32 MAE by .005478 vs wide-only despite higher misses.
