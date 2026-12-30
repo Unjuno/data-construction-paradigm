@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R459",
+  "last_completed_experiment": "R460",
   "current_hypotheses": [
-    "R460: Test whether odd and even count contributions cancel differently."
+    "R461: Compare clocks with equal expected activity but different count laws."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -460,7 +460,8 @@
     "Cycling binary questions beat fixed zero by .031358 endpoint TV but lost .032377 to equal-bit full reports.",
     "After calibration Hadamard retained a .000786 diffuse gain but shifted sparse MAE in endpoint TV more than doubled for both binary arms.",
     "Count-based shrinkage saved .102341 sparse endpoint TV at .000890 diffuse penalty versus fixed tuning, still lost to no shrinkage on sparse.",
-    "Equal concentration and identical active TV still gave a .019659 endpoint TV gap under displacement translation."
+    "Equal concentration and identical active TV still gave a .019659 endpoint TV gap under displacement translation.",
+    "Parity-resolved TV gap below 1.2e-16, marginal cancellation differed by .020088 under translation."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -553,7 +554,7 @@
     "R447: graded choice did worse than matched-frequency reassignment on new targets."
   ],
   "unresolved_questions": [
-    "R460: Test whether odd and even count contributions cancel differently."
+    "R461: Compare clocks with equal expected activity but different count laws."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -583,7 +584,7 @@
     "R450\u2013453: controlled active-clock endpoints, iid cyclic jumps and known global activation rate. Sparse Dirichlet tails do not establish diffuse-law transfer."
   ],
   "next_experiments": [
-    "R460: Test whether odd and even count contributions cancel differently."
+    "R461: Compare clocks with equal expected activity but different count laws."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -1040,7 +1041,8 @@
     "experiments/R456/report.md",
     "experiments/R457/report.md",
     "experiments/R458/report.md",
-    "experiments/R459/report.md"
+    "experiments/R459/report.md",
+    "experiments/R460/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1497,7 +1499,8 @@
     "cd experiments/R456 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R457 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R458 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R459 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R459 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R460 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

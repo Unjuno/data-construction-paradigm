@@ -858,3 +858,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R458](../experiments/R458/report.md) Count-based shrinkage saved .102341 sparse endpoint TV at .000890 diffuse penalty versus fixed tuning, still lost to no shrinkage on sparse.
 
 [R459](../experiments/R459/report.md) Equal concentration and identical active TV still gave a .019659 endpoint TV gap under displacement translation.
+
+[R460](../experiments/R460/report.md) Parity-resolved TV gap below 1.2e-16, marginal cancellation differed by .020088 under translation.
