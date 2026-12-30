@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R210",
+  "last_completed_experiment": "R211",
   "current_hypotheses": [
-    "R211: compare world histogram distributions before pair aggregation"
+    "R212: smaller signatures and downstream code transfer"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -211,7 +211,8 @@
     "16 vs 2 gain .03274 uncertain at .02, exploratory 64 vs 2 .04437.",
     "64 vs 2 direction reproduced .03092, interval [.01899,.04285] straddles .02.",
     "Reversal projection gains .04060 vs naive and .02684 vs wrong swap.",
-    "Reversal recovered 41/64 at 4096 worlds, all errors identity, below .8 criterion."
+    "Reversal recovered 41/64 at 4096 worlds, all errors identity, below .8 criterion.",
+    "Nonlinear signatures recover reversal and identity 96/96 each vs 70/96, at much higher computational cost."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -255,7 +256,7 @@
     "R210: recovery probability above .8 from empirical pair matrices"
   ],
   "unresolved_questions": [
-    "R211: compare world histogram distributions before pair aggregation"
+    "R212: smaller signatures and downstream code transfer"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -276,7 +277,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R211: compare world histogram distributions before pair aggregation"
+    "R212: smaller signatures and downstream code transfer"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -484,7 +485,8 @@
     "experiments/R207/report.md",
     "experiments/R208/report.md",
     "experiments/R209/report.md",
-    "experiments/R210/report.md"
+    "experiments/R210/report.md",
+    "experiments/R211/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -692,7 +694,8 @@
     "cd experiments/R207 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R208 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R209 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R210 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R210 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R211 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

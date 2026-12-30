@@ -360,3 +360,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R209](../experiments/R209/report.md) Reversal projection gains .04060 vs naive and .02684 vs wrong swap.
 
 [R210](../experiments/R210/report.md) Reversal recovered 41/64 at 4096 worlds, all errors identity, below .8 criterion.
+
+[R211](../experiments/R211/report.md) Nonlinear signatures recover reversal and identity 96/96 each vs 70/96, at much higher computational cost.
