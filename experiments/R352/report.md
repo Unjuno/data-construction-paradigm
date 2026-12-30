@@ -1,0 +1,5 @@
+## R352 — PASS
+Cloud CPU NumPy SciPy scikit-learn, three workers. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Fine, duplicated and alternating MAE .064031/.065117/.065007 joint vs .073288/.075196/.072584 marginal. Duplicated marginal minus joint .010079 [.009260,.010898]. Fine joint minus duplicated −.001086 [−.001760,−.000411]. Both Bonferroni criteria passed despite a measurable loss. Mean overlap with fine joint was 6.27 and 6.21 of eight. Gap 10 showed a small reversal in sample.
+
+All leaf checks and 672 direct layout checks passed. No pooled frames entered fitting. Known pair boundaries, 480 instead of 960 transmitted bits with unchanged 1920 physical readings plus 16 clean query readings. Per fit 3932160 source readings. Worker seconds 8.39 source, 10.71 fitting, 6.42/4.00/4.26 common selection, 33.18/32.91/26.42 joint search, excluding target simulation and checks. This is calibration-sensor transfer under the same clean query decoder and physics. Test coarser resolutions.

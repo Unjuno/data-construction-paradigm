@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R351",
+  "last_completed_experiment": "R352",
   "current_hypotheses": [
-    "R352: Transfer direct layout construction to a previously unseen pooled sensor."
+    "R353: Locate the loss boundary under stronger OR pooling."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -352,7 +352,8 @@
     "R348: Nested 16-query utility passed .0002 noninferiority vs 64 and beat direction on replay.",
     "R349: Direct joint subset construction gained .009358 vs marginal, with 54.04% novel layouts and a gap-six reversal.",
     "R350: Disrupting within-query correspondence at fixed column frequencies raised MAE .009262 on fresh draws.",
-    "R351: With query and site totals fixed, disrupting co-occurrence raised expected MAE .009528."
+    "R351: With query and site totals fixed, disrupting co-occurrence raised expected MAE .009528.",
+    "R352: Unseen pair OR incurred .001086 MAE loss within .003 tolerance, retaining .010079 joint gain."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -424,7 +425,7 @@
     "R345: Fixed perfect-direction mapping captures half of local oracle headroom."
   ],
   "unresolved_questions": [
-    "R352: Transfer direct layout construction to a previously unseen pooled sensor."
+    "R353: Locate the loss boundary under stronger OR pooling."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -447,7 +448,7 @@
     "R349\u2013351: Fixed two-hit objective and wide source scan labels. Direct learned layouts use greedy subset search and matched source pooling."
   ],
   "next_experiments": [
-    "R352: Transfer direct layout construction to a previously unseen pooled sensor."
+    "R353: Locate the loss boundary under stronger OR pooling."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -796,7 +797,8 @@
     "experiments/R348/report.md",
     "experiments/R349/report.md",
     "experiments/R350/report.md",
-    "experiments/R351/report.md"
+    "experiments/R351/report.md",
+    "experiments/R352/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1145,7 +1147,8 @@
     "cd experiments/R348 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R349 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R350 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R351 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R351 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R352 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

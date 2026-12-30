@@ -634,3 +634,5 @@ R77 motivates using the observations within the label-generation process while m
 [R350](../experiments/R350/report.md) R350: Disrupting within-query correspondence at fixed column frequencies raised MAE .009262 on fresh draws.
 
 [R351](../experiments/R351/report.md) R351: With query and site totals fixed, disrupting co-occurrence raised expected MAE .009528.
+
+[R352](../experiments/R352/report.md) R352: Unseen pair OR incurred .001086 MAE loss within .003 tolerance, retaining .010079 joint gain.
