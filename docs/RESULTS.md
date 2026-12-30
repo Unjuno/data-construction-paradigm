@@ -384,3 +384,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R221](../experiments/R221/report.md) At .85 the short-view reversal survives 8 but not 16 views. Both individual accuracies increase.
 
 [R222](../experiments/R222/report.md) Three-view ranking correlations .8405 and .7835, but .85 regret .006269.
+
+[R223](../experiments/R223/report.md) Across 64 menus eight vs three source views gains .002846 but costs more and loses on five menus.
