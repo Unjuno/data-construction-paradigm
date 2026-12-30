@@ -814,3 +814,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R436](../experiments/R436/report.md) At matched source event counts breadth minus repetition .001833 with interval spanning .001.
 
 [R437](../experiments/R437/report.md) Independent matched-event breadth minus repetition .002575 [.001916,.003235] over 256 searches.
+
+[R438](../experiments/R438/report.md) Pooled displacement ambiguity floor .086705 for fixed start, row MAE .014501 at 256 per state.

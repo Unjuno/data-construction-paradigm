@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R437",
+  "last_completed_experiment": "R438",
   "current_hypotheses": [
-    "R438: Test state pooling under a hidden change in jump symmetry."
+    "R439: Learn two-way state partitions on short trajectories and test new symmetries."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -438,7 +438,8 @@
     "Matching expected activations instead of holding the slow clock fixed reduced MAE by .003765 across 32 searches.",
     "Sixteen short trajectories per law beat pure change by .002314 while single-path search worsened mean MAE.",
     "At matched source event counts breadth minus repetition .001833 with interval spanning .001.",
-    "Independent matched-event breadth minus repetition .002575 [.001916,.003235] over 256 searches."
+    "Independent matched-event breadth minus repetition .002575 [.001916,.003235] over 256 searches.",
+    "Pooled displacement ambiguity floor .086705 for fixed start, row MAE .014501 at 256 per state."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -528,7 +529,7 @@
     "R431: direct 48/16 jump-two split failed against pure change."
   ],
   "unresolved_questions": [
-    "R438: Test state pooling under a hidden change in jump symmetry."
+    "R439: Learn two-way state partitions on short trajectories and test new symmetries."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -556,7 +557,7 @@
     "R433\u2013437: searches see full calibration events and accelerated short trajectories. Nominal event matching excludes reset, candidate scoring and discarded vectorized draws."
   ],
   "next_experiments": [
-    "R438: Test state pooling under a hidden change in jump symmetry."
+    "R439: Learn two-way state partitions on short trajectories and test new symmetries."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -991,7 +992,8 @@
     "experiments/R434/report.md",
     "experiments/R435/report.md",
     "experiments/R436/report.md",
-    "experiments/R437/report.md"
+    "experiments/R437/report.md",
+    "experiments/R438/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1426,7 +1428,8 @@
     "cd experiments/R434 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R435 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R436 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R437 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R437 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R438 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
