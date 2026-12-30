@@ -588,3 +588,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R323](../experiments/R323/report.md) Despite 97.53 percent gap recovery, six-candidate planning increased MAE .002574 over span routing.
 
 [R324](../experiments/R324/report.md) True anchor improved ranking by .00442 over true gap at fixed schedules.
+
+[R325](../experiments/R325/report.md) Likelihood reduced anchor error from 1.047 to .222 sites and MAE by .004964.
