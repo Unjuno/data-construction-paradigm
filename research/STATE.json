@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R291",
+  "last_completed_experiment": "R292",
   "current_hypotheses": [
-    "R292: evaluate continuous deployment factors without a candidate list"
+    "R293: derive observation scaling for nondegenerate exponential horizons"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -292,7 +292,8 @@
     "Short-clock interpolation reached .01471 MAE at L32 with extra access and fixed scaling.",
     "Clock ambiguity forced .26558 absolute risk at L32 even with unlimited L4 samples.",
     "Clock 7 minimized risk across measured budgets with known amplitude, reaching .002808 at 65536.",
-    "Unknown amplitude broke clock 7, split 4+7 lowered MAE .12397 to .01900 at equal budget."
+    "Unknown amplitude broke clock 7, split 4+7 lowered MAE .12397 to .01900 at equal budget.",
+    "Continuous hidden factors raised clipped 4+7 MAE to .10380, above .05."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -351,10 +352,11 @@
     "R276: causal whole-group scheduling matches buffered at .52",
     "R277: path scheduling beats buffered at .52",
     "R283: shared mask regret exceeds .0005 at .75",
-    "R286: mean fraction gain exceeds .08"
+    "R286: mean fraction gain exceeds .08",
+    "R292: continuous 4+7 slope MAE below .05"
   ],
   "unresolved_questions": [
-    "R292: evaluate continuous deployment factors without a candidate list"
+    "R293: derive observation scaling for nondegenerate exponential horizons"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -375,7 +377,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R292: evaluate continuous deployment factors without a candidate list"
+    "R293: derive observation scaling for nondegenerate exponential horizons"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -664,7 +666,8 @@
     "experiments/R288/report.md",
     "experiments/R289/report.md",
     "experiments/R290/report.md",
-    "experiments/R291/report.md"
+    "experiments/R291/report.md",
+    "experiments/R292/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -953,7 +956,8 @@
     "cd experiments/R288 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R289 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R290 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R291 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R291 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R292 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

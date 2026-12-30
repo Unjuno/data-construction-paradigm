@@ -1,0 +1,4 @@
+## R292 — FAIL
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Continuous hidden factors: 4+7 raw .11289, clipped .10380 (95% CI .10309 to .10451). 4+9 .12749/.11566. Single 7 assuming zero log amplitude .12520/.11328. Binomial count simulation .053 s and estimation .022 s. Input generation, audit and verification excluded.
+Noise-free inversion passed. Even a correct structural model amplified error in the slope over the long projection. The R291 candidate prior was much stronger. Source data are count summaries, with independent worlds per seed and a shared clock-4 draw across paired designs. Per-seed errors retained, individual counts reproducible by seed. Next study how acquisition budget must grow with input size to prevent this loss.

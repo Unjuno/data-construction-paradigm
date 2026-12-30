@@ -514,3 +514,5 @@ R77 motivates using the observations within the label-generation process while m
 [R290](../experiments/R290/report.md) Clock 7 minimized risk across measured budgets with known amplitude, reaching .002808 at 65536.
 
 [R291](../experiments/R291/report.md) Unknown amplitude broke clock 7, split 4+7 lowered MAE .12397 to .01900 at equal budget.
+
+[R292](../experiments/R292/report.md) Continuous hidden factors raised clipped 4+7 MAE to .10380, above .05.
