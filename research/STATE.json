@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R196",
+  "last_completed_experiment": "R197",
   "current_hypotheses": [
-    "R197: check horizon dependence of role effect"
+    "R198: decompose horizon effect at spacing four"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -197,7 +197,8 @@
     "Fourfold labels reduce role energy .001411. Spacing five ablation inconclusive at 4x.",
     "Population role effect reverses: original minus average +.002697 at 1 and -.000399 at 5.",
     "Role penalty declines across sampled spacings but never reverses at strengths .30 or .45.",
-    "Continuous memory response numerically increasing for five strengths, no crossing at .30 or .45."
+    "Continuous memory response numerically increasing for five strengths, no crossing at .30 or .45.",
+    "Crossing survives four horizons but moves from .149149 at L16 to .123680 at L48."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -238,7 +239,7 @@
     "R195: unique sign crossing at all five strengths"
   ],
   "unresolved_questions": [
-    "R197: check horizon dependence of role effect"
+    "R198: decompose horizon effect at spacing four"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -259,7 +260,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R197: check horizon dependence of role effect"
+    "R198: decompose horizon effect at spacing four"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -453,7 +454,8 @@
     "experiments/R193/report.md",
     "experiments/R194/report.md",
     "experiments/R195/report.md",
-    "experiments/R196/report.md"
+    "experiments/R196/report.md",
+    "experiments/R197/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -647,7 +649,8 @@
     "cd experiments/R193 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R194 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R195 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R196 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R196 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R197 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

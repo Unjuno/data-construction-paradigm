@@ -324,3 +324,5 @@ R77 motivates using the observations within the label-generation process while m
 [R195](../experiments/R195/report.md) Role penalty declines across sampled spacings but never reverses at strengths .30 or .45.
 
 [R196](../experiments/R196/report.md) Continuous memory response numerically increasing for five strengths, no crossing at .30 or .45.
+
+[R197](../experiments/R197/report.md) Crossing survives four horizons but moves from .149149 at L16 to .123680 at L48.

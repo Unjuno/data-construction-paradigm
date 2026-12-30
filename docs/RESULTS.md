@@ -332,3 +332,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R195](../experiments/R195/report.md) Role penalty declines across sampled spacings but never reverses at strengths .30 or .45.
 
 [R196](../experiments/R196/report.md) Continuous memory response numerically increasing for five strengths, no crossing at .30 or .45.
+
+[R197](../experiments/R197/report.md) Crossing survives four horizons but moves from .149149 at L16 to .123680 at L48.
