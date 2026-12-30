@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R187",
+  "last_completed_experiment": "R188",
   "current_hypotheses": [
-    "R188: test downstream transfer at fixed read budget"
+    "R189: reallocate reference reads to prediction"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -188,7 +188,8 @@
     "Four reads achieve .827 at 256, three paired reads descriptively higher at .857.",
     "Extra read with equal averaging reduces marginal variance but raises contrast variance and costs 7.03 accuracy points.",
     "Learned extra weights near .18 at spacing three, gain .03516 vs equal uncertain at .02 margin.",
-    "Fresh 192 seeds confirm .04574 gain vs equal and .01497 vs ignoring at spacing three."
+    "Fresh 192 seeds confirm .04574 gain vs equal and .01497 vs ignoring at spacing three.",
+    "Identifying the clock does not improve prediction over fixed five, MSE excess .000759."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -223,10 +224,11 @@
     "R156: gain above .0005 over single likelihood",
     "R159: target shift dominates observation shift by .02",
     "R167: own equality beats midpoint by .0005",
-    "R182: subtraction of spacing-one equality rescues spacing three"
+    "R182: subtraction of spacing-one equality rescues spacing three",
+    "R188: clock identification improves prediction over fixed five"
   ],
   "unresolved_questions": [
-    "R188: test downstream transfer at fixed read budget"
+    "R189: reallocate reference reads to prediction"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -247,7 +249,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R188: test downstream transfer at fixed read budget"
+    "R189: reallocate reference reads to prediction"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -432,7 +434,8 @@
     "experiments/R184/report.md",
     "experiments/R185/report.md",
     "experiments/R186/report.md",
-    "experiments/R187/report.md"
+    "experiments/R187/report.md",
+    "experiments/R188/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -617,7 +620,8 @@
     "cd experiments/R184 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R185 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R186 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R187 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R187 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R188 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

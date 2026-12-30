@@ -306,3 +306,5 @@ R77 motivates using the observations within the label-generation process while m
 [R186](../experiments/R186/report.md) Learned extra weights near .18 at spacing three, gain .03516 vs equal uncertain at .02 margin.
 
 [R187](../experiments/R187/report.md) Fresh 192 seeds confirm .04574 gain vs equal and .01497 vs ignoring at spacing three.
+
+[R188](../experiments/R188/report.md) Identifying the clock does not improve prediction over fixed five, MSE excess .000759.
