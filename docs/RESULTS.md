@@ -434,3 +434,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R246](../experiments/R246/report.md) Two subtotals gained only .000198 over pooled informed accuracy.
 
 [R247](../experiments/R247/report.md) Silent count gained .000833 informed accuracy, below .002.
+
+[R248](../experiments/R248/report.md) Selected event gained .000350 on unseen maps, below .002.
