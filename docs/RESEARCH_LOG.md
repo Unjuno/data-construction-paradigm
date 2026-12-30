@@ -843,3 +843,5 @@ The sensor decision moved from choosing among supplied endpoints to estimating u
 [R453](../experiments/R453/report.md) Root recovery transferred to 8 and 16 states, saving .032753 and .028087 MAE under sparse tails.
 
 [R454](../experiments/R454/report.md) On diffuse size-16 laws root lost .002792 MAE to uniform, with jump TV .440132 versus .355722.
+
+[R455](../experiments/R455/report.md) Zero-event bit gained .008845 on return but only .000048 on average over other destinations.
