@@ -618,3 +618,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R338](../experiments/R338/report.md) R338: Centering reduced MAE by .000804 and coordinate flip rate by .21520 on independent deployments.
 
 [R339](../experiments/R339/report.md) R339: Zero shift mismatches but peak cut raised MAE .000764, uncertain against .0005 margin.
+
+[R340](../experiments/R340/report.md) R340: Empty cut improved over peak by .000627 but the .0005 margin remains uncertain.
