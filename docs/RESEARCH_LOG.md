@@ -410,3 +410,5 @@ R77 motivates using the observations within the label-generation process while m
 [R238](../experiments/R238/report.md) Mixed training gained .01577 overall but lost .03360 at low strength.
 
 [R239](../experiments/R239/report.md) Known strength interpolation reached .71368 mean unseen accuracy, reversed metadata .54506.
+
+[R240](../experiments/R240/report.md) Unlabeled 16-world calibration gained .05422 using 512 extra views per regime.
