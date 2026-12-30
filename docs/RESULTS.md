@@ -804,3 +804,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R431](../experiments/R431/report.md) 48 change plus 16 jump-two bits worsened MAE by .010872 over pure change.
 
 [R432](../experiments/R432/report.md) Jump-one beat jump-two by .011048 at 48/16, with lower rate sensitivity.
+
+[R433](../experiments/R433/report.md) Eight-step search chose 32/32 jump-one, matching manual and gaining .003817 over pure change at 2^32.
