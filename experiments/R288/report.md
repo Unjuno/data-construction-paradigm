@@ -1,0 +1,5 @@
+## R288 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Frozen MAE .01547/.01471/.01547 at L=16/32/64. Primary 95% CI .01343 to .01599. At L=32 passive fed to the same interpolator .42659, source mean .15546, analytic plug-in .01381. The passive interpolator is mismatched and is not the optimal passive rule. Maximum teacher deviation .02053.
+Each fit used 18874368 direct transitions and 589824 accelerated training transitions. 32 fits used 603979776 direct steps in aggregate, 4.193 s for teachers and .0092 s for knots. Independent change counts are binomial because conditional change probability is constant for every current state. Simulating query counts for both channels took .0084 s, interpolations .00043 s. Count simulation bypasses physical acquisition time. The analytic audit uses no long trajectory labels in training.
+This is a short-clock approximation of a distribution under an assumed scaling law. The analytic baseline was numerically better. Additional access reveals rate information absent in passive observations, so R287 is unaffected. Test clock scaling violations next.
