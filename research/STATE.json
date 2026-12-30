@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R167",
+  "last_completed_experiment": "R168",
   "current_hypotheses": [
-    "R168: use other prediction worlds for unsupervised calibration"
+    "R169: separate peer context from weight bias"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -168,7 +168,8 @@
     "Conditional selection gains .002702 vs matched search, mainly at .9.",
     "Known intermediate strengths gain .001249 vs common, advantage over fixed 4x5 uncertain.",
     "Hidden strength routing .987 at 64 diagnostics, excess .000687. Estimated fixed has lower mean MSE.",
-    "Own interpolation fails, excess .009089 over midpoint, strong dependence on latent law."
+    "Own interpolation fails, excess .009089 over midpoint, strong dependence on latent law.",
+    "63 homogeneous peers improve MSE .004041 over midpoint. Mixed benefit smaller, four-world groups harmful."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -205,7 +206,7 @@
     "R167: own equality beats midpoint by .0005"
   ],
   "unresolved_questions": [
-    "R168: use other prediction worlds for unsupervised calibration"
+    "R169: separate peer context from weight bias"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -226,7 +227,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R168: use other prediction worlds for unsupervised calibration"
+    "R169: separate peer context from weight bias"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -391,7 +392,8 @@
     "experiments/R164/report.md",
     "experiments/R165/report.md",
     "experiments/R166/report.md",
-    "experiments/R167/report.md"
+    "experiments/R167/report.md",
+    "experiments/R168/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -556,7 +558,8 @@
     "cd experiments/R164 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R165 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R166 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R167 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R167 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R168 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

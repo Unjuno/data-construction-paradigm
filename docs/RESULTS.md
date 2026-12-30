@@ -274,3 +274,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R166](../experiments/R166/report.md) Hidden strength routing .987 at 64 diagnostics, excess .000687. Estimated fixed has lower mean MSE.
 
 [R167](../experiments/R167/report.md) Own interpolation fails, excess .009089 over midpoint, strong dependence on latent law.
+
+[R168](../experiments/R168/report.md) 63 homogeneous peers improve MSE .004041 over midpoint. Mixed benefit smaller, four-world groups harmful.
