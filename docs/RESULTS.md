@@ -774,3 +774,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R416](../experiments/R416/report.md) At 16 probes per state empirical transitions lost to the privileged binary oracle at weak contrast and won at strong contrast.
 
 [R417](../experiments/R417/report.md) Matched destination sensing gained .004338 at 16, pooled empirical gained .000961 at 64.
+
+[R418](../experiments/R418/report.md) All 512 one-bit searches found jump-type indicators, reducing MAE by .003520 on new strengths.
