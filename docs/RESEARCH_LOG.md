@@ -280,3 +280,5 @@ R77 motivates using the observations within the label-generation process while m
 [R173](../experiments/R173/report.md) Variance bound never triggered, no empirical benefit, zero-variance t decision undefined.
 
 [R174](../experiments/R174/report.md) Lower-tail screen rejects 32/32 law deployments and 0/32 persistence, empirical law gain .026817.
+
+[R175](../experiments/R175/report.md) Lower-tail screen misses all 25% flip deployments, excess .007698. Initial invalid data retained.
