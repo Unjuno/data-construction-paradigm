@@ -368,3 +368,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R213](../experiments/R213/report.md) Source-only automatic codes classify shifted clocks at .59256 and .56958, both above .55.
 
 [R214](../experiments/R214/report.md) Strength shift .60 to .75 widens automatic transfer gap .07050 at L32 and 256 views.
+
+[R215](../experiments/R215/report.md) Classifier diversity failed on automatic code, shifted change −.00287, while equality gained .01707.
