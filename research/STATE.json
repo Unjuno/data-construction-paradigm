@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R455",
+  "last_completed_experiment": "R456",
   "current_hypotheses": [
-    "R456: Compare target-neutral one-bit schedules and full reports under 640 bits."
+    "R457: Learn sharing with uniform from short transitions for binary schedules."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -456,7 +456,8 @@
     "Root orientation beat ridge by .050168 at 32 and .025114 at 512 paths per length.",
     "Root recovery transferred to 8 and 16 states, saving .032753 and .028087 MAE under sparse tails.",
     "On diffuse size-16 laws root lost .002792 MAE to uniform, with jump TV .440132 versus .355722.",
-    "Zero-event bit gained .008845 on return but only .000048 on average over other destinations."
+    "Zero-event bit gained .008845 on return but only .000048 on average over other destinations.",
+    "Cycling binary questions beat fixed zero by .031358 endpoint TV but lost .032377 to equal-bit full reports."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -549,7 +550,7 @@
     "R447: graded choice did worse than matched-frequency reassignment on new targets."
   ],
   "unresolved_questions": [
-    "R456: Compare target-neutral one-bit schedules and full reports under 640 bits."
+    "R457: Learn sharing with uniform from short transitions for binary schedules."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -579,7 +580,7 @@
     "R450\u2013453: controlled active-clock endpoints, iid cyclic jumps and known global activation rate. Sparse Dirichlet tails do not establish diffuse-law transfer."
   ],
   "next_experiments": [
-    "R456: Compare target-neutral one-bit schedules and full reports under 640 bits."
+    "R457: Learn sharing with uniform from short transitions for binary schedules."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -1032,7 +1033,8 @@
     "experiments/R452/report.md",
     "experiments/R453/report.md",
     "experiments/R454/report.md",
-    "experiments/R455/report.md"
+    "experiments/R455/report.md",
+    "experiments/R456/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1485,7 +1487,8 @@
     "cd experiments/R452 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R453 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R454 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R455 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R455 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R456 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

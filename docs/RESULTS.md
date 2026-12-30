@@ -850,3 +850,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R454](../experiments/R454/report.md) On diffuse size-16 laws root lost .002792 MAE to uniform, with jump TV .440132 versus .355722.
 
 [R455](../experiments/R455/report.md) Zero-event bit gained .008845 on return but only .000048 on average over other destinations.
+
+[R456](../experiments/R456/report.md) Cycling binary questions beat fixed zero by .031358 endpoint TV but lost .032377 to equal-bit full reports.
