@@ -440,3 +440,5 @@ R77 motivates using the observations within the label-generation process while m
 [R253](../experiments/R253/report.md) Shared rates restored 169/178 of continuous-path TV at fixed transition budget.
 
 [R254](../experiments/R254/report.md) Parity preserved single-group TV exactly but lost two-group evidence.
+
+[R255](../experiments/R255/report.md) Pattern learning retained .883 of optimal separation but recovered exact parity in 24/64 fits.

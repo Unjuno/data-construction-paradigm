@@ -1,0 +1,4 @@
+## R255 — PASS
+Cloud CPU NumPy/SciPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+At 1024/8192/65536 groups per law, fractions of optimal signed separation were raw .013/.074/.248, patterns .127/.400/.883, counts .381/.756/.965, shuffled −.029/.010/.055. Pattern final 95% CI .851 to .915. Exact parity up to orientation at largest budget occurred in 24/64 pattern and 50/64 count fits. Generation .061 s via multinomial sufficient counts. Raw/pattern/count/shuffled fitting .0034/.0015/.0018/.0635 s excluding evaluation.
+These ratios are not accuracies. Pattern mean accuracy is about .50683. Code hex stores packed decisions in increasing bin order. Labels are available in training, population signs only in the audit. Grouping by transitions supplies substantial prior knowledge. Higher recovery with fewer bins may come from variance reduction. Next hide temporal connectivity and measure discovery cost.
