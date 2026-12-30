@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R389",
+  "last_completed_experiment": "R390",
   "current_hypotheses": [
-    "R390: Test subgroup selection under weak symmetry breaking and variable sample size."
+    "R391: Test partial averaging on matched weak-bias scans."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -390,7 +390,8 @@
     "R386: Validation gained .005549 at zero bias but lost .001408 averaged over five laws.",
     "R387: Maximum-count gate gained .001322 over five laws with 524288 null scans, still lost at weak bias.",
     "R388: All marginal probabilities 15/64 yet the gate incurred .065726 harm under even starts. Known even shifts retained low regret.",
-    "R389: Pair tests selected even shifts in 255/256 paths under parity, all shifts on uniform and identity at quarter bias."
+    "R389: Pair tests selected even shifts in 255/256 paths under parity, all shifts on uniform and identity at quarter bias.",
+    "R390: At weak 1/16 bias and 512 scans coincidence selection lost .012358 vs raw, outside tolerance."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -469,10 +470,11 @@
     "R371: Some single prior requires three symbols for the gap-4/gap-8 family.",
     "R375: Brier-optimal minimal source codes always transfer optimally.",
     "R377: Brier reoptimization preserves or improves all withheld values as capacity increases.",
-    "R386: Within-budget validation beats raw across five query laws."
+    "R386: Within-budget validation beats raw across five query laws.",
+    "R390: Coincidence selection stays within .003 at weak bias and 512 scans."
   ],
   "unresolved_questions": [
-    "R390: Test subgroup selection under weak symmetry breaking and variable sample size."
+    "R391: Test partial averaging on matched weak-bias scans."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -496,7 +498,7 @@
     "R367\u2013371: Exact conditional two-panel ring, known wide state, known law. Symbol counts refer to transmission after observation."
   ],
   "next_experiments": [
-    "R390: Test subgroup selection under weak symmetry breaking and variable sample size."
+    "R391: Test partial averaging on matched weak-bias scans."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -883,7 +885,8 @@
     "experiments/R386/report.md",
     "experiments/R387/report.md",
     "experiments/R388/report.md",
-    "experiments/R389/report.md"
+    "experiments/R389/report.md",
+    "experiments/R390/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1270,7 +1273,8 @@
     "cd experiments/R386 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R387 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R388 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R389 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R389 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R390 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
