@@ -802,3 +802,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R430](../experiments/R430/report.md) Unknown-rate online MAE .039256 exceeded local full counts by .017215 and also exceeded change-only.
 
 [R431](../experiments/R431/report.md) 48 change plus 16 jump-two bits worsened MAE by .010872 over pure change.
+
+[R432](../experiments/R432/report.md) Jump-one beat jump-two by .011048 at 48/16, with lower rate sensitivity.
