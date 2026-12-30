@@ -1,0 +1,4 @@
+## R263 — PASS
+Cloud CPU NumPy. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. Generation .650 s.
+Across 5760 equally weighted cases, fixed universal mean 2.0625, maximum 3. Conditional mean 1.03125, maximum 2. Conditional costs 0/1/2 occurred 1260/3060/1440 times. Sequential minimax depth matched the conditional cost in every initial class. Its reported mean averages class worst cases, not realized path lengths.
+Selection depends only on design and initial signature. Single-upgrade signatures combine by union because one additional bit reveals all incident missing pairs. Recursion discards non-splitting actions and terminates at singletons. Full population observations are an idealization. Test noisy initial estimates with fresh acquisition data and charge for both stages.

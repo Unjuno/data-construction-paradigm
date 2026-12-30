@@ -464,3 +464,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R261](../experiments/R261/report.md) 50/64 balanced projections made graph identity ambiguous even with full joint laws.
 
 [R262](../experiments/R262/report.md) Universal pair identification required three upgrades for 20/64 designs.
+
+[R263](../experiments/R263/report.md) Conditional population plans reduced worst-case upgrades from three to two and mean from 2.0625 to 1.03125.
