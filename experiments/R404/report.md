@@ -1,0 +1,4 @@
+## R404 — FAIL
+Cloud CPU Python NumPy SciPy scikit-learn. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv. Initial separation.csv is header-only because the mean helper import was missing. Fixed the import and ran all 1280 rows in complete.csv.
+At distance seven, raw and gate .023483, forced half .070405, validation .026745. Chosen minus raw .003262 [.002658,.003866], exceeding tolerance. Validation chose half in 8.67% of episodes. At 6:2 the rate was 15.23% and excess regret .004615. The raw gate comparator did not require learning the correct separation.
+Verified exact scan values, endpoint, schedule keys and decision mapping. 256 policies, 8192 source labels per policy and 512 scans per law. Selection cost 11.67 s validation, 1.73 s gate. This shows a failure under new separation on this grid. Check whether demanding stronger validation gains preserves prior benefits.
