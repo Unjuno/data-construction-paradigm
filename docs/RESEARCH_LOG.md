@@ -372,3 +372,5 @@ R77 motivates using the observations within the label-generation process while m
 [R219](../experiments/R219/report.md) Proved two-view TV factorization, peak .59307, R218 mixture retains .4555 of single signal.
 
 [R220](../experiments/R220/report.md) Three-view objective breaks proportionality, 12753 sampled map pairs reverse at .3 vs .9.
+
+[R221](../experiments/R221/report.md) At .85 the short-view reversal survives 8 but not 16 views. Both individual accuracies increase.
