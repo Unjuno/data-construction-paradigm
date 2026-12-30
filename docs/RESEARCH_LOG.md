@@ -342,3 +342,5 @@ R77 motivates using the observations within the label-generation process while m
 [R204](../experiments/R204/report.md) Two equality bits lose .00465 and .00114 at 256. One bit or unordered sum gives chance.
 
 [R205](../experiments/R205/report.md) Greedy codes beat matched random by .037/.036 but trail hand equality by .030/.031.
+
+[R206](../experiments/R206/report.md) Empirical two-view search fails .03 margin at 131072 pairs per class, apparent TV .01144 vs true .00061.

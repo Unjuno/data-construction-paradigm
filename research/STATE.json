@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R205",
+  "last_completed_experiment": "R206",
   "current_hypotheses": [
-    "R206: replace population objective with finite two-view samples"
+    "R207: redistribute fixed exposure across repeated views"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -206,7 +206,8 @@
     "Shared ordered schedule is identifiable but Bayes accuracy only .5013 or less for two views. Removing order restores equality.",
     "Bayes accuracy .699 and .726 at 256 views, analytic limit .75 from global ambiguity.",
     "Two equality bits lose .00465 and .00114 at 256. One bit or unordered sum gives chance.",
-    "Greedy codes beat matched random by .037/.036 but trail hand equality by .030/.031."
+    "Greedy codes beat matched random by .037/.036 but trail hand equality by .030/.031.",
+    "Empirical two-view search fails .03 margin at 131072 pairs per class, apparent TV .01144 vs true .00061."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -245,10 +246,11 @@
     "R188: clock identification improves prediction over fixed five",
     "R191: explicit identity improves over random partition by .0005",
     "R195: unique sign crossing at all five strengths",
-    "R198: target-only change explains spacing-four reversal"
+    "R198: target-only change explains spacing-four reversal",
+    "R206: empirical greedy gain >.03 with 131072 pairs per class"
   ],
   "unresolved_questions": [
-    "R206: replace population objective with finite two-view samples"
+    "R207: redistribute fixed exposure across repeated views"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -269,7 +271,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R206: replace population objective with finite two-view samples"
+    "R207: redistribute fixed exposure across repeated views"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -472,7 +474,8 @@
     "experiments/R202/report.md",
     "experiments/R203/report.md",
     "experiments/R204/report.md",
-    "experiments/R205/report.md"
+    "experiments/R205/report.md",
+    "experiments/R206/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -675,7 +678,8 @@
     "cd experiments/R202 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R203 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R204 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R205 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R205 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R206 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
