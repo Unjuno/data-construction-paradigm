@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R435",
+  "last_completed_experiment": "R436",
   "current_hypotheses": [
-    "R436: Compare label repetition and source-law diversity under fixed event budget."
+    "R437: Replicate the matched-budget comparison with more independent searches."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -436,7 +436,8 @@
     "Jump-one beat jump-two by .011048 at 48/16, with lower rate sensitivity.",
     "Eight-step search chose 32/32 jump-one, matching manual and gaining .003817 over pure change at 2^32.",
     "Matching expected activations instead of holding the slow clock fixed reduced MAE by .003765 across 32 searches.",
-    "Sixteen short trajectories per law beat pure change by .002314 while single-path search worsened mean MAE."
+    "Sixteen short trajectories per law beat pure change by .002314 while single-path search worsened mean MAE.",
+    "At matched source event counts breadth minus repetition .001833 with interval spanning .001."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -526,7 +527,7 @@
     "R431: direct 48/16 jump-two split failed against pure change."
   ],
   "unresolved_questions": [
-    "R436: Compare label repetition and source-law diversity under fixed event budget."
+    "R437: Replicate the matched-budget comparison with more independent searches."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -551,7 +552,7 @@
     "R390\u2013402: Simulated query distributions, known cyclic candidate family and fixed source constraints. Selector improvements depend on mixture prevalence and compute."
   ],
   "next_experiments": [
-    "R436: Compare label repetition and source-law diversity under fixed event budget."
+    "R437: Replicate the matched-budget comparison with more independent searches."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -984,7 +985,8 @@
     "experiments/R432/report.md",
     "experiments/R433/report.md",
     "experiments/R434/report.md",
-    "experiments/R435/report.md"
+    "experiments/R435/report.md",
+    "experiments/R436/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1417,7 +1419,8 @@
     "cd experiments/R432 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R433 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R434 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R435 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R435 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R436 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
