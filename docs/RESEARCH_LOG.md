@@ -368,3 +368,5 @@ R77 motivates using the observations within the label-generation process while m
 [R217](../experiments/R217/report.md) Oracle exchange recovers .01619 uncertain vs .02, still trails single discovery by .02814.
 
 [R218](../experiments/R218/report.md) Population objective removes .05307 empirical diversity penalty. Exact source TV falls by more than half.
+
+[R219](../experiments/R219/report.md) Proved two-view TV factorization, peak .59307, R218 mixture retains .4555 of single signal.
