@@ -1,0 +1,5 @@
+## R356 — PASS on replay
+Cloud CPU NumPy SciPy scikit-learn, three workers. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+All eight validations chose unit mass. Mean success by ascending mass .57588/.60757/.59460/.58162/.55440/.47978. All 4032 target schedules matched the fixed unit arm. MAE .068233. Half-recovery contrast .008797 [.007535,.010059]. Unit minus selected zero for all fits, a degenerate empirical interval. This satisfies the registered sample criterion but supplies no variance estimate for future selections.
+
+Source-only selection added 128 × (1920 + 64 × 120) = 1228800 readings per fit shared across six strengths beyond 3932160 for fitting. Worker seconds 19.76 source and fit, 94.70 search, 48.23 deployment excluding verification and target simulation. The candidate grid contained the previously successful arm. The known sensor was simulated at validation. No unrestricted discovery or unseen sensor claim. Next test label-free selection with an independent deployment.

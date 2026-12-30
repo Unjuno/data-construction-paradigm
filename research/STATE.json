@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R355",
+  "last_completed_experiment": "R356",
   "current_hypotheses": [
-    "R356: Select expansion strength by small-world validation."
+    "R357: Test label-free selection by preserving fine forest leaf assignments."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -356,7 +356,8 @@
     "R352: Unseen pair OR incurred .001086 MAE loss within .003 tolerance, retaining .010079 joint gain.",
     "R353: Width three already exceeded tolerance at +.007442 MAE. Width six +.026215.",
     "R354: Unit mass recovered 82.62% of width-six duplicate loss using identical 160 bits.",
-    "R355: Staggering gain .000471 uncertain. Fixed unit MAE .068233 vs duplicate .089974 on fresh draws."
+    "R355: Staggering gain .000471 uncertain. Fixed unit MAE .068233 vs duplicate .089974 on fresh draws.",
+    "R356: All eight source validations selected unit mass, reproducing fixed unit schedules at 1228800 extra readings per fit."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -429,7 +430,7 @@
     "R353: Triplet duplication stays within .003 MAE of fine calibration."
   ],
   "unresolved_questions": [
-    "R356: Select expansion strength by small-world validation."
+    "R357: Test label-free selection by preserving fine forest leaf assignments."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -452,7 +453,7 @@
     "R349\u2013351: Fixed two-hit objective and wide source scan labels. Direct learned layouts use greedy subset search and matched source pooling."
   ],
   "next_experiments": [
-    "R356: Select expansion strength by small-world validation."
+    "R357: Test label-free selection by preserving fine forest leaf assignments."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -805,7 +806,8 @@
     "experiments/R352/report.md",
     "experiments/R353/report.md",
     "experiments/R354/report.md",
-    "experiments/R355/report.md"
+    "experiments/R355/report.md",
+    "experiments/R356/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1158,7 +1160,8 @@
     "cd experiments/R352 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R353 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R354 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R355 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R355 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R356 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
