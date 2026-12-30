@@ -540,3 +540,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R299](../experiments/R299/report.md) With b correct location bits controlled target-clock cost scales as Theta(2^(L+1−b)).
 
 [R300](../experiments/R300/report.md) At .8 metadata reliability the localized 22-reading rule reached .03546 exact risk, simulation .03464.
+
+[R301](../experiments/R301/report.md) Greedy placement exceeded contiguous MAE by .03334 and failed under a hidden coordinate shift.

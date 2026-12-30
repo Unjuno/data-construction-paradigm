@@ -532,3 +532,5 @@ R77 motivates using the observations within the label-generation process while m
 [R299](../experiments/R299/report.md) With b correct location bits controlled target-clock cost scales as Theta(2^(L+1−b)).
 
 [R300](../experiments/R300/report.md) At .8 metadata reliability the localized 22-reading rule reached .03546 exact risk, simulation .03464.
+
+[R301](../experiments/R301/report.md) Greedy placement exceeded contiguous MAE by .03334 and failed under a hidden coordinate shift.
