@@ -849,3 +849,5 @@ The sensor decision moved from choosing among supplied endpoints to estimating u
 [R456](../experiments/R456/report.md) Cycling binary questions beat fixed zero by .031358 endpoint TV but lost .032377 to equal-bit full reports.
 
 [R457](../experiments/R457/report.md) After calibration Hadamard retained a .000786 diffuse gain but shifted sparse MAE in endpoint TV more than doubled for both binary arms.
+
+[R458](../experiments/R458/report.md) Count-based shrinkage saved .102341 sparse endpoint TV at .000890 diffuse penalty versus fixed tuning, still lost to no shrinkage on sparse.

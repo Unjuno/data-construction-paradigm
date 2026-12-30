@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R457",
+  "last_completed_experiment": "R458",
   "current_hypotheses": [
-    "R458: Adapt shrinkage without sparse labels using estimated concentration."
+    "R459: Test equal concentration with different spatial arrangement."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -458,7 +458,8 @@
     "On diffuse size-16 laws root lost .002792 MAE to uniform, with jump TV .440132 versus .355722.",
     "Zero-event bit gained .008845 on return but only .000048 on average over other destinations.",
     "Cycling binary questions beat fixed zero by .031358 endpoint TV but lost .032377 to equal-bit full reports.",
-    "After calibration Hadamard retained a .000786 diffuse gain but shifted sparse MAE in endpoint TV more than doubled for both binary arms."
+    "After calibration Hadamard retained a .000786 diffuse gain but shifted sparse MAE in endpoint TV more than doubled for both binary arms.",
+    "Count-based shrinkage saved .102341 sparse endpoint TV at .000890 diffuse penalty versus fixed tuning, still lost to no shrinkage on sparse."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -551,7 +552,7 @@
     "R447: graded choice did worse than matched-frequency reassignment on new targets."
   ],
   "unresolved_questions": [
-    "R458: Adapt shrinkage without sparse labels using estimated concentration."
+    "R459: Test equal concentration with different spatial arrangement."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -581,7 +582,7 @@
     "R450\u2013453: controlled active-clock endpoints, iid cyclic jumps and known global activation rate. Sparse Dirichlet tails do not establish diffuse-law transfer."
   ],
   "next_experiments": [
-    "R458: Adapt shrinkage without sparse labels using estimated concentration."
+    "R459: Test equal concentration with different spatial arrangement."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -1036,7 +1037,8 @@
     "experiments/R454/report.md",
     "experiments/R455/report.md",
     "experiments/R456/report.md",
-    "experiments/R457/report.md"
+    "experiments/R457/report.md",
+    "experiments/R458/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1491,7 +1493,8 @@
     "cd experiments/R454 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R455 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R456 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R457 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R457 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R458 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
