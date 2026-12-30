@@ -466,3 +466,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R262](../experiments/R262/report.md) Universal pair identification required three upgrades for 20/64 designs.
 
 [R263](../experiments/R263/report.md) Conditional population plans reduced worst-case upgrades from three to two and mean from 2.0625 to 1.03125.
+
+[R264](../experiments/R264/report.md) Noisy conditional acquisition recovered 501/512 graphs, but fixed plans can skip initial acquisition.
