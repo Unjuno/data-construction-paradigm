@@ -546,3 +546,5 @@ R77 motivates using the observations within the label-generation process while m
 [R306](../experiments/R306/report.md) Exact local optimization gained .01347 intermediate MAE and selected population optima on 128/128 seeds.
 
 [R307](../experiments/R307/report.md) Spectral ordering matched known-order placement within .005 while dropping .175 percent of informative rows.
+
+[R308](../experiments/R308/report.md) Centering gain at 1 percent spurious detections was uncertain and reversed at 5 percent.

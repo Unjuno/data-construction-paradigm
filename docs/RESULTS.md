@@ -554,3 +554,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R306](../experiments/R306/report.md) Exact local optimization gained .01347 intermediate MAE and selected population optima on 128/128 seeds.
 
 [R307](../experiments/R307/report.md) Spectral ordering matched known-order placement within .005 while dropping .175 percent of informative rows.
+
+[R308](../experiments/R308/report.md) Centering gain at 1 percent spurious detections was uncertain and reversed at 5 percent.

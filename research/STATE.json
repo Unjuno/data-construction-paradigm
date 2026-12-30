@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R307",
+  "last_completed_experiment": "R308",
   "current_hypotheses": [
-    "R308: stress inferred geometry under independent spurious detections"
+    "R309: remove clean panel privilege under independent spurious changes"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -308,7 +308,8 @@
     "Mixed conventions improved mean unseen shift MAE by .02844 but harmed +2 and \u22124.",
     "Two population minimizers had identical intermediate MAE .052436 across all 735471 candidate schedules.",
     "Exact local optimization gained .01347 intermediate MAE and selected population optima on 128/128 seeds.",
-    "Spectral ordering matched known-order placement within .005 while dropping .175 percent of informative rows."
+    "Spectral ordering matched known-order placement within .005 while dropping .175 percent of informative rows.",
+    "Centering gain at 1 percent spurious detections was uncertain and reversed at 5 percent."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -372,7 +373,7 @@
     "R301: greedy placement within .01 of first eight"
   ],
   "unresolved_questions": [
-    "R308: stress inferred geometry under independent spurious detections"
+    "R309: remove clean panel privilege under independent spurious changes"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -393,7 +394,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R308: stress inferred geometry under independent spurious detections"
+    "R309: remove clean panel privilege under independent spurious changes"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -698,7 +699,8 @@
     "experiments/R304/report.md",
     "experiments/R305/report.md",
     "experiments/R306/report.md",
-    "experiments/R307/report.md"
+    "experiments/R307/report.md",
+    "experiments/R308/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1003,7 +1005,8 @@
     "cd experiments/R304 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R305 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R306 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R307 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R307 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R308 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
