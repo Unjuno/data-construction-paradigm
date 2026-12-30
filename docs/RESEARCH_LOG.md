@@ -646,3 +646,5 @@ R77 motivates using the observations within the label-generation process while m
 [R356](../experiments/R356/report.md) R356: All eight source validations selected unit mass, reproducing fixed unit schedules at 1228800 extra readings per fit.
 
 [R357](../experiments/R357/report.md) R357: Leaf agreement chose 1.5 in eight fits and lost .002250 MAE to unit, failing noninferiority.
+
+[R358](../experiments/R358/report.md) R358: Estimated source utility selected unit in all eight replays and beat leaf agreement by .002250.
