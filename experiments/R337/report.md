@@ -1,0 +1,5 @@
+## R337 — UNCERTAIN
+Cloud CPU NumPy SciPy scikit-learn 1.8.0. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+Primary fine-trained classifier achieved .74851 direction accuracy, MAE .068644, gain .000779 [.000520,.001039] crossing the .001 criterion. Centered control .85896 accuracy, .067746 MAE and exploratory gain .001677 [.001430,.001925]. Designed rule .067711. Similar means do not demonstrate equivalence.
+
+All 6048 paired directions matched the prior replay. Extra source cost 1966080 readings per fit, reflections reused. Across 12 fits setup 1.581 s once, uncentered/centered training 8.366/8.044 s and inference .221/.459 s in addition to R336 acquisition and ranking. No target refit or extra sensing. Median centering is a supplied transform. Rolling can introduce boundary cues and concentrates positive bits at repeated locations. Better transfer could follow reduced sparsity effects rather than reduced dependence on absolute position. Compare choices under a nuisance shift independently.
