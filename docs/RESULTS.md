@@ -542,3 +542,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R300](../experiments/R300/report.md) At .8 metadata reliability the localized 22-reading rule reached .03546 exact risk, simulation .03464.
 
 [R301](../experiments/R301/report.md) Greedy placement exceeded contiguous MAE by .03334 and failed under a hidden coordinate shift.
+
+[R302](../experiments/R302/report.md) Pair gain .00799 over restarts with interval spanning .005, shifted risk .16430.
