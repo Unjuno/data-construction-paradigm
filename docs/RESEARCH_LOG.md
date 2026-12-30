@@ -590,3 +590,5 @@ R77 motivates using the observations within the label-generation process while m
 [R328](../experiments/R328/report.md) Source-only learned ranking gained .002669 vs span across disjoint target supports and shifts.
 
 [R329](../experiments/R329/report.md) R329: Three-panel routing closed only 4.75% of the learned advantage in replay.
+
+[R330](../experiments/R330/report.md) R330: Independent conditional ranking reduced MAE by .011761 vs marginal and .002645 vs threshold two.

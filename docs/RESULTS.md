@@ -598,3 +598,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R328](../experiments/R328/report.md) Source-only learned ranking gained .002669 vs span across disjoint target supports and shifts.
 
 [R329](../experiments/R329/report.md) R329: Three-panel routing closed only 4.75% of the learned advantage in replay.
+
+[R330](../experiments/R330/report.md) R330: Independent conditional ranking reduced MAE by .011761 vs marginal and .002645 vs threshold two.

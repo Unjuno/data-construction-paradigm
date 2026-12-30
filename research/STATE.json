@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R329",
+  "last_completed_experiment": "R330",
   "current_hypotheses": [
-    "R330: Does matching learned layouts to calibration matter beyond marginal frequencies?"
+    "R331: Decompose ranking benefit within identical geometry."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -330,7 +330,8 @@
     "At .001 contamination strict fallback .50050 uncertain, filtering limited query error to .06002.",
     "Joint noise model gained .00249 over filtering, reaching .06006 under .005 contamination.",
     "Source-only learned ranking gained .002669 vs span across disjoint target supports and shifts.",
-    "R329: Three-panel routing closed only 4.75% of the learned advantage in replay."
+    "R329: Three-panel routing closed only 4.75% of the learned advantage in replay.",
+    "R330: Independent conditional ranking reduced MAE by .011761 vs marginal and .002645 vs threshold two."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -399,7 +400,7 @@
     "R329: Three-panel routing closes half the learned advantage."
   ],
   "unresolved_questions": [
-    "R330: Does matching learned layouts to calibration matter beyond marginal frequencies?"
+    "R331: Decompose ranking benefit within identical geometry."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -420,7 +421,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R330: Does matching learned layouts to calibration matter beyond marginal frequencies?"
+    "R331: Decompose ranking benefit within identical geometry."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -747,7 +748,8 @@
     "experiments/R326/report.md",
     "experiments/R327/report.md",
     "experiments/R328/report.md",
-    "experiments/R329/report.md"
+    "experiments/R329/report.md",
+    "experiments/R330/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1074,7 +1076,8 @@
     "cd experiments/R326 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R327 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R328 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R329 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R329 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R330 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
