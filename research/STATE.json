@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R385",
+  "last_completed_experiment": "R386",
   "current_hypotheses": [
-    "R386: Choose whether to average using within-budget scan validation."
+    "R387: Select averaging by testing position concentration."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -386,7 +386,8 @@
     "R382: With 512 independent readout labels nested beat free by .00018701 but trailed five.",
     "R383: Scan-only action fitting retained .00016550 nested gain at 8192 examples, uncertain at 512.",
     "R384: At 512 uniform-start scans, translation averaging reduced nested regret by .009500 and restored a positive nested advantage.",
-    "R385: A quarter point-mass mixture reversed the augmentation gain into .127037 excess regret."
+    "R385: A quarter point-mass mixture reversed the augmentation gain into .127037 excess regret.",
+    "R386: Validation gained .005549 at zero bias but lost .001408 averaged over five laws."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -464,10 +465,11 @@
     "R367: Histogram information loss strictly reduces two-hit utility in this ring.",
     "R371: Some single prior requires three symbols for the gap-4/gap-8 family.",
     "R375: Brier-optimal minimal source codes always transfer optimally.",
-    "R377: Brier reoptimization preserves or improves all withheld values as capacity increases."
+    "R377: Brier reoptimization preserves or improves all withheld values as capacity increases.",
+    "R386: Within-budget validation beats raw across five query laws."
   ],
   "unresolved_questions": [
-    "R386: Choose whether to average using within-budget scan validation."
+    "R387: Select averaging by testing position concentration."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -491,7 +493,7 @@
     "R367\u2013371: Exact conditional two-panel ring, known wide state, known law. Symbol counts refer to transmission after observation."
   ],
   "next_experiments": [
-    "R386: Choose whether to average using within-budget scan validation."
+    "R387: Select averaging by testing position concentration."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -874,7 +876,8 @@
     "experiments/R382/report.md",
     "experiments/R383/report.md",
     "experiments/R384/report.md",
-    "experiments/R385/report.md"
+    "experiments/R385/report.md",
+    "experiments/R386/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1257,7 +1260,8 @@
     "cd experiments/R382 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R383 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R384 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R385 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R385 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R386 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
