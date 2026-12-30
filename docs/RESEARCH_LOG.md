@@ -516,3 +516,5 @@ R77 motivates using the observations within the label-generation process while m
 [R291](../experiments/R291/report.md) Unknown amplitude broke clock 7, split 4+7 lowered MAE .12397 to .01900 at equal budget.
 
 [R292](../experiments/R292/report.md) Continuous hidden factors raised clipped 4+7 MAE to .10380, above .05.
+
+[R293](../experiments/R293/report.md) With controlled clocks and known scaling O(L²) observations suffice for fixed endpoint error and confidence.
