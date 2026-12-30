@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R169",
+  "last_completed_experiment": "R170",
   "current_hypotheses": [
-    "R170: separate exact balancing from random mixtures"
+    "R171: learn peer shrinkage from unlabelled group variance"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -170,7 +170,8 @@
     "Hidden strength routing .987 at 64 diagnostics, excess .000687. Estimated fixed has lower mean MSE.",
     "Own interpolation fails, excess .009089 over midpoint, strong dependence on latent law.",
     "63 homogeneous peers improve MSE .004041 over midpoint. Mixed benefit smaller, four-world groups harmful.",
-    "Matched context beats mean weight .002695 in homogeneous groups but loses .000609 in balanced groups."
+    "Matched context beats mean weight .002695 in homogeneous groups but loses .000609 in balanced groups.",
+    "Exact balance shifts permutation gain downward by .000108 vs iid. Both trail pooled constant."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -207,7 +208,7 @@
     "R167: own equality beats midpoint by .0005"
   ],
   "unresolved_questions": [
-    "R170: separate exact balancing from random mixtures"
+    "R171: learn peer shrinkage from unlabelled group variance"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -228,7 +229,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R170: separate exact balancing from random mixtures"
+    "R171: learn peer shrinkage from unlabelled group variance"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -395,7 +396,8 @@
     "experiments/R166/report.md",
     "experiments/R167/report.md",
     "experiments/R168/report.md",
-    "experiments/R169/report.md"
+    "experiments/R169/report.md",
+    "experiments/R170/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -562,7 +564,8 @@
     "cd experiments/R166 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R167 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R168 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R169 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R169 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R170 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

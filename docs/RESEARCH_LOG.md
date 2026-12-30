@@ -270,3 +270,5 @@ R77 motivates using the observations within the label-generation process while m
 [R168](../experiments/R168/report.md) 63 homogeneous peers improve MSE .004041 over midpoint. Mixed benefit smaller, four-world groups harmful.
 
 [R169](../experiments/R169/report.md) Matched context beats mean weight .002695 in homogeneous groups but loses .000609 in balanced groups.
+
+[R170](../experiments/R170/report.md) Exact balance shifts permutation gain downward by .000108 vs iid. Both trail pooled constant.
