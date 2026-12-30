@@ -482,3 +482,5 @@ R77 motivates using the observations within the label-generation process while m
 [R274](../experiments/R274/report.md) Unique fixed-policy crossover certified between .51949739456 and .51949740947.
 
 [R275](../experiments/R275/report.md) Conditional observation gained .000171 TV at .5, below the .0005 criterion.
+
+[R276](../experiments/R276/report.md) At .52 causal whole-group TV matched fixed but missed buffered by .000274.

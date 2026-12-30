@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R275",
+  "last_completed_experiment": "R276",
   "current_hypotheses": [
-    "R276: compare causal scheduling to buffered observation"
+    "R277: choose second path observations using first path evidence"
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -276,7 +276,8 @@
     "Unlabeled calibration recovered 507/512 joint switches, gaining .001423 signed separation over endpoints.",
     "Middle observations at .75 improve two-group evidence, but three endpoint groups win at equal readings.",
     "Unique fixed-policy crossover certified between .51949739456 and .51949740947.",
-    "Conditional observation gained .000171 TV at .5, below the .0005 criterion."
+    "Conditional observation gained .000171 TV at .5, below the .0005 criterion.",
+    "At .52 causal whole-group TV matched fixed but missed buffered by .000274."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -331,10 +332,11 @@
     "R248: source-selected event gains >.002",
     "R259: absolute correlation recovery above 90 percent",
     "R262: two universal upgrades suffice for every design",
-    "R275: conditional gain exceeds .0005 TV at .5"
+    "R275: conditional gain exceeds .0005 TV at .5",
+    "R276: causal whole-group scheduling matches buffered at .52"
   ],
   "unresolved_questions": [
-    "R276: compare causal scheduling to buffered observation"
+    "R277: choose second path observations using first path evidence"
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -355,7 +357,7 @@
     "R76 uses exact probability labels and known-model posterior predictors, same target as R75"
   ],
   "next_experiments": [
-    "R276: compare causal scheduling to buffered observation"
+    "R277: choose second path observations using first path evidence"
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -628,7 +630,8 @@
     "experiments/R272/report.md",
     "experiments/R273/report.md",
     "experiments/R274/report.md",
-    "experiments/R275/report.md"
+    "experiments/R275/report.md",
+    "experiments/R276/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -901,7 +904,8 @@
     "cd experiments/R272 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R273 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R274 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R275 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R275 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R276 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

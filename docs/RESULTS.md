@@ -490,3 +490,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R274](../experiments/R274/report.md) Unique fixed-policy crossover certified between .51949739456 and .51949740947.
 
 [R275](../experiments/R275/report.md) Conditional observation gained .000171 TV at .5, below the .0005 criterion.
+
+[R276](../experiments/R276/report.md) At .52 causal whole-group TV matched fixed but missed buffered by .000274.
