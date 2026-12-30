@@ -254,3 +254,5 @@ R77 motivates using the observations within the label-generation process while m
 [R160](../experiments/R160/report.md) At .9 informed raw-view floor .041086 at 16, .015672 at 64.
 
 [R161](../experiments/R161/report.md) At 96 transitions, four spaced views reduce posterior risk by .013782 vs sixteen adjacent views.
+
+[R162](../experiments/R162/report.md) Short labels select spacing 11 in 30/32 runs. Gain .016314 over adjacent 16 but trails fixed widest.
