@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R374",
+  "last_completed_experiment": "R375",
   "current_hypotheses": [
-    "R375: Test posterior squared-error tie breaking."
+    "R376: Test one extra source symbol against withheld losses."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -375,7 +375,8 @@
     "R371: All relevant task boundaries coincide at p=2/3. No individual prior requires three symbols.",
     "R372: 87/147 geometry-prior cells need more than two symbols, including 47/91 with exactly three likelihood groups.",
     "R373: Unrestricted enumeration confirmed all R372 values. Late task disclosure increased required alphabet in 47/147 cases.",
-    "R374: Nine of 588 withheld-task folds had unequal transfer among minimum source codes, six with a lossless choice."
+    "R374: Nine of 588 withheld-task folds had unequal transfer among minimum source codes, six with a lossless choice.",
+    "R375: Brier minimization missed the best withheld value in five folds, four strictly."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -451,10 +452,11 @@
     "R361: Cycling stays within .005 of full-read pooled MAE.",
     "R366: Contiguous windows gain >.002 over randomized masks preserving exposure.",
     "R367: Histogram information loss strictly reduces two-hit utility in this ring.",
-    "R371: Some single prior requires three symbols for the gap-4/gap-8 family."
+    "R371: Some single prior requires three symbols for the gap-4/gap-8 family.",
+    "R375: Brier-optimal minimal source codes always transfer optimally."
   ],
   "unresolved_questions": [
-    "R375: Test posterior squared-error tie breaking."
+    "R376: Test one extra source symbol against withheld losses."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -478,7 +480,7 @@
     "R367\u2013371: Exact conditional two-panel ring, known wide state, known law. Symbol counts refer to transmission after observation."
   ],
   "next_experiments": [
-    "R375: Test posterior squared-error tie breaking."
+    "R376: Test one extra source symbol against withheld losses."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -850,7 +852,8 @@
     "experiments/R371/report.md",
     "experiments/R372/report.md",
     "experiments/R373/report.md",
-    "experiments/R374/report.md"
+    "experiments/R374/report.md",
+    "experiments/R375/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1222,7 +1225,8 @@
     "cd experiments/R371 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R372 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R373 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R374 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R374 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R375 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"

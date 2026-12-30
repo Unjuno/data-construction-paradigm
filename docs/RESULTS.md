@@ -688,3 +688,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R373](../experiments/R373/report.md) R373: Unrestricted enumeration confirmed all R372 values. Late task disclosure increased required alphabet in 47/147 cases.
 
 [R374](../experiments/R374/report.md) R374: Nine of 588 withheld-task folds had unequal transfer among minimum source codes, six with a lossless choice.
+
+[R375](../experiments/R375/report.md) R375: Brier minimization missed the best withheld value in five folds, four strictly.
