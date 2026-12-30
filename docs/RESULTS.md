@@ -816,3 +816,5 @@ To reproduce R-series, use Python 3.12 and NumPy 2.3.5 on Linux (fork multiproce
 [R437](../experiments/R437/report.md) Independent matched-event breadth minus repetition .002575 [.001916,.003235] over 256 searches.
 
 [R438](../experiments/R438/report.md) Pooled displacement ambiguity floor .086705 for fixed start, row MAE .014501 at 256 per state.
+
+[R439](../experiments/R439/report.md) Opposite-state grouping won every search and beat separate rows even under adjacent symmetry at 16 probes.
