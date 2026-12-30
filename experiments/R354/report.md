@@ -1,0 +1,5 @@
+## R354 — PASS (exploratory)
+Cloud CPU NumPy SciPy scikit-learn, three workers. OPENBLAS_NUM_THREADS=1 python run.py fresh.csv then python analyze.py fresh.csv.
+All duplicate risks reproduced. Fine MAE .063421, duplicate .089636, unit mass .067977, two units .073168, random location .072616. Unit mass recovered 82.62% of the duplicate loss. Contrast .008551 [.007343,.009759]. Mean fine total 34.66 versus 145.30 duplicated and 24.22 for both unit and random. Matching total mass alone does not explain the difference between fractional and random expansion.
+
+Same 160 transmitted bits and 1920 calibration readings plus 16 binary readings per query. Every representation pooled back exactly. Source readings 3932160 per fit. Summed worker seconds source 8.56, fitting 10.34, shared stages 19.90, search 131.60 excluding target generation, expansion and audit. Fractional counts change split traversal. Results concern this frozen model. To probe the residual gap, vary partition origin across calibration panels.

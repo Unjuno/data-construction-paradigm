@@ -638,3 +638,5 @@ R77 motivates using the observations within the label-generation process while m
 [R352](../experiments/R352/report.md) R352: Unseen pair OR incurred .001086 MAE loss within .003 tolerance, retaining .010079 joint gain.
 
 [R353](../experiments/R353/report.md) R353: Width three already exceeded tolerance at +.007442 MAE. Width six +.026215.
+
+[R354](../experiments/R354/report.md) R354: Unit mass recovered 82.62% of width-six duplicate loss using identical 160 bits.
