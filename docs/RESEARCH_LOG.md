@@ -821,3 +821,5 @@ The sensor decision moved from choosing among supplied endpoints to estimating u
 [R442](../experiments/R442/report.md) Crossed mechanisms favored separate group discovery by .005017 over rows and .116670 over joint pooling at 256.
 
 [R443](../experiments/R443/report.md) At .12 deviations separate pooling lost .014016 to rows, reversing its .004805 gain at exact symmetry.
+
+[R444](../experiments/R444/report.md) Component-specific grouping saved .013610 under rate-only and .001502 under jump-only deviations versus grouping both.

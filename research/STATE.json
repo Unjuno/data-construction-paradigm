@@ -1,9 +1,9 @@
 {
   "research_goal": "Study construction, transfer, unseen mechanisms and extrapolation to targets with superpolynomial specified generation costs.",
   "current_phase": "F-G: short process observations and exhaustive aggregate targets",
-  "last_completed_experiment": "R443",
+  "last_completed_experiment": "R444",
   "current_hypotheses": [
-    "R444: Separate rate and jump perturbations and pool one component at a time."
+    "R445: Learn pooling strength on short tasks and transfer to unseen amplitudes."
   ],
   "supported_findings": [
     "Encoding affects fixed-update error in R01",
@@ -444,7 +444,8 @@
     "Frozen grouping won at 16 and lost at 1024 on adjacent laws, population MAE .016544 concentrated at phase one.",
     "Unlabeled regrouping beat frozen and separate rows at 256, factorized pooling helped when rates were shared.",
     "Crossed mechanisms favored separate group discovery by .005017 over rows and .116670 over joint pooling at 256.",
-    "At .12 deviations separate pooling lost .014016 to rows, reversing its .004805 gain at exact symmetry."
+    "At .12 deviations separate pooling lost .014016 to rows, reversing its .004805 gain at exact symmetry.",
+    "Component-specific grouping saved .013610 under rate-only and .001502 under jump-only deviations versus grouping both."
   ],
   "failed_hypotheses": [
     "R05 greedy switching beats full fixed search",
@@ -535,7 +536,7 @@
     "R439: adjacent symmetry did not make transferred grouping worse than separate rows at 16 probes."
   ],
   "unresolved_questions": [
-    "R444: Separate rate and jump perturbations and pool one component at a time."
+    "R445: Learn pooling strength on short tasks and transfer to unseen amplitudes."
   ],
   "known_limitations": [
     "R05 uses one scene split",
@@ -564,7 +565,7 @@
     "R438\u2013442: fixed four-state return, controlled row access and three balanced partitions. Strong contrasts and exact within-group symmetry favor regrouping."
   ],
   "next_experiments": [
-    "R444: Separate rate and jump perturbations and pool one component at a time."
+    "R445: Learn pooling strength on short tasks and transfer to unseen amplitudes."
   ],
   "artifacts": [
     "docs/RESULTS.md",
@@ -1005,7 +1006,8 @@
     "experiments/R440/report.md",
     "experiments/R441/report.md",
     "experiments/R442/report.md",
-    "experiments/R443/report.md"
+    "experiments/R443/report.md",
+    "experiments/R444/report.md"
   ],
   "reproduction_commands": [
     "See individual archived READMEs, use scratch copies",
@@ -1446,7 +1448,8 @@
     "cd experiments/R440 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R441 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
     "cd experiments/R442 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
-    "cd experiments/R443 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
+    "cd experiments/R443 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv",
+    "cd experiments/R444 && OPENBLAS_NUM_THREADS=1 python run.py fresh.csv && python analyze.py fresh.csv"
   ],
   "remaining_work": [
     "Unseen mechanisms, autonomous construction, temporal and computational extrapolation"
